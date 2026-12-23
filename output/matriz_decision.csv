@@ -1,0 +1,5 @@
+﻿Palanca;Tipo;Evidencia;Días ahorrados por caso;Esfuerzo;Prioridad;% del lead time
+Disparar ERP Bot por evento (no por lote);Automatización;El bot espera ~25 h igual que el analista (p = 0.51);1,52;Baja;Alta (quick win);15,28
+Extender el bot a todas las OC y cierres;Automatización;El analista emite el 52 % de las OC con 0 min de trabajo;2,06;Media;Alta;20,66
+Checklist de solicitud y criterios de aprobación;Estandarización;"30 % de casos con reproceso; re-aprobación en el 17 %";0,35;Media;Media;3,5
+SLA de 12 h por traspaso + alertas (escenario);Gestión de colas;La espera explica el 95 % del lead time;4,08;Media;Alta;40,87

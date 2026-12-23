@@ -1,0 +1,1859 @@
+﻿Case ID,Activity,variant-index,variant,Resource,start_timestamp,end_timestamp
+10001,Solicitud de Compra,1,Variant 1,Solicitante A,2025-01-30 16:00:00,2025-01-30 16:00:00
+10001,Aprobación Jefe,1,Variant 1,Jefe Compras,2025-02-01 15:00:00,2025-02-01 17:55:00
+10001,Cotización,1,Variant 1,Analista Compras,2025-02-02 20:55:00,2025-02-02 23:28:00
+10001,Seleccionar Proveedor,1,Variant 1,Comprador Senior,2025-02-03 04:28:00,2025-02-03 04:37:00
+10001,Cotización,1,Variant 1,Analista Compras,2025-02-04 12:37:00,2025-02-04 13:38:00
+10001,Emitir Orden de Compra,1,Variant 1,ERP Bot,2025-02-06 00:38:00,2025-02-06 00:38:00
+10001,Recepción Material,1,Variant 1,Bodega Sur,2025-02-07 20:38:00,2025-02-07 23:26:00
+10001,Recepción Factura,1,Variant 1,Contabilidad,2025-02-09 03:26:00,2025-02-09 04:24:00
+10001,Validación Factura,1,Variant 1,Analista Finanzas,2025-02-11 04:24:00,2025-02-11 04:27:00
+10001,Pago Proveedor,1,Variant 1,Tesorería,2025-02-12 07:27:00,2025-02-12 10:27:00
+10001,Cerrar Orden,1,Variant 1,ERP Bot,2025-02-13 03:27:00,2025-02-13 03:27:00
+10002,Solicitud de Compra,2,Variant 2,Solicitante B,2025-02-19 14:00:00,2025-02-19 14:00:00
+10002,Aprobación Jefe,2,Variant 2,Jefe Operaciones,2025-02-21 04:00:00,2025-02-21 05:30:00
+10002,Cotización,2,Variant 2,Comprador Senior,2025-02-23 03:30:00,2025-02-23 03:43:00
+10002,Seleccionar Proveedor,2,Variant 2,Comprador Senior,2025-02-23 10:43:00,2025-02-23 13:02:00
+10002,Emitir Orden de Compra,2,Variant 2,Analista Compras,2025-02-23 18:02:00,2025-02-23 18:02:00
+10002,Recepción Material,2,Variant 2,Bodega Sur,2025-02-25 09:02:00,2025-02-25 11:44:00
+10002,Recepción Factura,2,Variant 2,Contabilidad,2025-02-25 23:44:00,2025-02-26 02:13:00
+10002,Validación Factura,2,Variant 2,Analista Finanzas,2025-02-27 20:13:00,2025-02-27 20:26:00
+10002,Pago Proveedor,2,Variant 2,Tesorería,2025-02-28 01:26:00,2025-02-28 02:42:00
+10002,Cerrar Orden,2,Variant 2,ERP Bot,2025-02-28 08:42:00,2025-02-28 08:42:00
+10003,Solicitud de Compra,2,Variant 2,Solicitante A,2025-02-19 06:00:00,2025-02-19 06:00:00
+10003,Aprobación Jefe,2,Variant 2,Jefe Compras,2025-02-19 23:00:00,2025-02-20 01:53:00
+10003,Cotización,2,Variant 2,Analista Compras,2025-02-21 17:53:00,2025-02-21 20:30:00
+10003,Seleccionar Proveedor,2,Variant 2,Comprador Senior,2025-02-23 18:30:00,2025-02-23 20:48:00
+10003,Emitir Orden de Compra,2,Variant 2,Analista Compras,2025-02-24 06:48:00,2025-02-24 06:48:00
+10003,Recepción Material,2,Variant 2,Bodega Norte,2025-02-24 23:48:00,2025-02-25 01:27:00
+10003,Recepción Factura,2,Variant 2,Contabilidad,2025-02-25 21:27:00,2025-02-26 00:24:00
+10003,Validación Factura,2,Variant 2,Supervisor Finanzas,2025-02-26 02:24:00,2025-02-26 03:24:00
+10003,Pago Proveedor,2,Variant 2,Tesorería,2025-02-26 20:24:00,2025-02-26 22:08:00
+10003,Cerrar Orden,2,Variant 2,ERP Bot,2025-02-27 11:08:00,2025-02-27 11:08:00
+10004,Solicitud de Compra,2,Variant 2,Solicitante A,2025-03-26 13:00:00,2025-03-26 13:00:00
+10004,Aprobación Jefe,2,Variant 2,Jefe Compras,2025-03-26 21:00:00,2025-03-26 22:09:00
+10004,Cotización,2,Variant 2,Comprador Senior,2025-03-28 08:09:00,2025-03-28 10:34:00
+10004,Seleccionar Proveedor,2,Variant 2,Comprador Senior,2025-03-29 13:34:00,2025-03-29 16:05:00
+10004,Emitir Orden de Compra,2,Variant 2,ERP Bot,2025-03-30 15:05:00,2025-03-30 15:05:00
+10004,Recepción Material,2,Variant 2,Bodega Sur,2025-03-31 23:05:00,2025-03-31 23:42:00
+10004,Recepción Factura,2,Variant 2,Contabilidad,2025-04-02 23:42:00,2025-04-03 00:07:00
+10004,Validación Factura,2,Variant 2,Analista Finanzas,2025-04-03 09:07:00,2025-04-03 09:37:00
+10004,Pago Proveedor,2,Variant 2,Tesorería,2025-04-04 12:37:00,2025-04-04 15:33:00
+10004,Cerrar Orden,2,Variant 2,ERP Bot,2025-04-05 15:33:00,2025-04-05 15:33:00
+10005,Solicitud de Compra,2,Variant 2,Solicitante A,2025-03-13 08:00:00,2025-03-13 08:00:00
+10005,Aprobación Jefe,2,Variant 2,Jefe Operaciones,2025-03-14 18:00:00,2025-03-14 20:56:00
+10005,Cotización,2,Variant 2,Analista Compras,2025-03-15 17:56:00,2025-03-15 20:42:00
+10005,Seleccionar Proveedor,2,Variant 2,Comprador Senior,2025-03-16 23:42:00,2025-03-17 00:59:00
+10005,Emitir Orden de Compra,2,Variant 2,ERP Bot,2025-03-18 05:59:00,2025-03-18 05:59:00
+10005,Recepción Material,2,Variant 2,Bodega Norte,2025-03-19 13:59:00,2025-03-19 15:08:00
+10005,Recepción Factura,2,Variant 2,Contabilidad,2025-03-19 21:08:00,2025-03-19 23:19:00
+10005,Validación Factura,2,Variant 2,Analista Finanzas,2025-03-21 07:19:00,2025-03-21 10:04:00
+10005,Pago Proveedor,2,Variant 2,Tesorería,2025-03-22 09:04:00,2025-03-22 09:45:00
+10005,Cerrar Orden,2,Variant 2,ERP Bot,2025-03-23 19:45:00,2025-03-23 19:45:00
+10006,Solicitud de Compra,2,Variant 2,Solicitante A,2025-02-18 03:00:00,2025-02-18 03:00:00
+10006,Aprobación Jefe,2,Variant 2,Jefe Compras,2025-02-18 18:00:00,2025-02-18 18:16:00
+10006,Cotización,2,Variant 2,Comprador Senior,2025-02-20 16:16:00,2025-02-20 16:39:00
+10006,Seleccionar Proveedor,2,Variant 2,Comprador Senior,2025-02-22 16:39:00,2025-02-22 16:58:00
+10006,Emitir Orden de Compra,2,Variant 2,Analista Compras,2025-02-23 00:58:00,2025-02-23 00:58:00
+10006,Recepción Material,2,Variant 2,Bodega Sur,2025-02-23 10:58:00,2025-02-23 13:20:00
+10006,Recepción Factura,2,Variant 2,Contabilidad,2025-02-25 03:20:00,2025-02-25 05:37:00
+10006,Validación Factura,2,Variant 2,Analista Finanzas,2025-02-26 15:37:00,2025-02-26 16:33:00
+10006,Pago Proveedor,2,Variant 2,Tesorería,2025-02-27 17:33:00,2025-02-27 18:54:00
+10006,Cerrar Orden,2,Variant 2,ERP Bot,2025-02-28 22:54:00,2025-02-28 22:54:00
+10007,Solicitud de Compra,3,Variant 3,Solicitante A,2025-03-19 19:00:00,2025-03-19 19:00:00
+10007,Aprobación Jefe,3,Variant 3,Jefe Compras,2025-03-20 09:00:00,2025-03-20 11:32:00
+10007,Aprobación Jefe,3,Variant 3,Jefe Compras,2025-03-22 08:32:00,2025-03-22 08:52:00
+10007,Cotización,3,Variant 3,Analista Compras,2025-03-22 12:52:00,2025-03-22 13:52:00
+10007,Seleccionar Proveedor,3,Variant 3,Comprador Senior,2025-03-22 17:52:00,2025-03-22 19:18:00
+10007,Emitir Orden de Compra,3,Variant 3,Analista Compras,2025-03-23 12:18:00,2025-03-23 12:18:00
+10007,Recepción Material,3,Variant 3,Bodega Norte,2025-03-24 22:18:00,2025-03-24 23:14:00
+10007,Recepción Factura,3,Variant 3,Contabilidad,2025-03-26 11:14:00,2025-03-26 13:42:00
+10007,Validación Factura,3,Variant 3,Supervisor Finanzas,2025-03-27 19:42:00,2025-03-27 20:46:00
+10007,Pago Proveedor,3,Variant 3,Tesorería,2025-03-28 02:46:00,2025-03-28 03:36:00
+10007,Cerrar Orden,3,Variant 3,ERP Bot,2025-03-29 21:36:00,2025-03-29 21:36:00
+10008,Solicitud de Compra,2,Variant 2,Solicitante A,2025-01-10 03:00:00,2025-01-10 03:00:00
+10008,Aprobación Jefe,2,Variant 2,Jefe Operaciones,2025-01-11 04:00:00,2025-01-11 04:17:00
+10008,Cotización,2,Variant 2,Analista Compras,2025-01-11 19:17:00,2025-01-11 19:46:00
+10008,Seleccionar Proveedor,2,Variant 2,Comprador Senior,2025-01-13 05:46:00,2025-01-13 06:36:00
+10008,Emitir Orden de Compra,2,Variant 2,Analista Compras,2025-01-13 14:36:00,2025-01-13 14:36:00
+10008,Recepción Material,2,Variant 2,Bodega Sur,2025-01-14 07:36:00,2025-01-14 08:24:00
+10008,Recepción Factura,2,Variant 2,Contabilidad,2025-01-14 12:24:00,2025-01-14 13:29:00
+10008,Validación Factura,2,Variant 2,Analista Finanzas,2025-01-14 19:29:00,2025-01-14 21:51:00
+10008,Pago Proveedor,2,Variant 2,Tesorería,2025-01-16 07:51:00,2025-01-16 10:39:00
+10008,Cerrar Orden,2,Variant 2,ERP Bot,2025-01-16 15:39:00,2025-01-16 15:39:00
+10009,Solicitud de Compra,2,Variant 2,Solicitante A,2025-02-22 11:00:00,2025-02-22 11:00:00
+10009,Aprobación Jefe,2,Variant 2,Jefe Operaciones,2025-02-22 11:00:00,2025-02-22 12:39:00
+10009,Cotización,2,Variant 2,Comprador Senior,2025-02-23 17:39:00,2025-02-23 18:48:00
+10009,Seleccionar Proveedor,2,Variant 2,Comprador Senior,2025-02-25 14:48:00,2025-02-25 16:38:00
+10009,Emitir Orden de Compra,2,Variant 2,ERP Bot,2025-02-26 01:38:00,2025-02-26 01:38:00
+10009,Recepción Material,2,Variant 2,Bodega Norte,2025-02-26 14:38:00,2025-02-26 15:55:00
+10009,Recepción Factura,2,Variant 2,Contabilidad,2025-02-28 14:55:00,2025-02-28 17:25:00
+10009,Validación Factura,2,Variant 2,Analista Finanzas,2025-02-28 20:25:00,2025-02-28 21:47:00
+10009,Pago Proveedor,2,Variant 2,Tesorería,2025-03-02 03:47:00,2025-03-02 06:18:00
+10009,Cerrar Orden,2,Variant 2,ERP Bot,2025-03-02 09:18:00,2025-03-02 09:18:00
+10010,Solicitud de Compra,1,Variant 1,Solicitante B,2025-04-22 23:00:00,2025-04-22 23:00:00
+10010,Aprobación Jefe,1,Variant 1,Jefe Compras,2025-04-24 11:00:00,2025-04-24 11:32:00
+10010,Cotización,1,Variant 1,Analista Compras,2025-04-26 01:32:00,2025-04-26 04:02:00
+10010,Seleccionar Proveedor,1,Variant 1,Comprador Senior,2025-04-26 09:02:00,2025-04-26 11:42:00
+10010,Cotización,1,Variant 1,Comprador Senior,2025-04-28 00:42:00,2025-04-28 03:32:00
+10010,Emitir Orden de Compra,1,Variant 1,ERP Bot,2025-04-28 19:32:00,2025-04-28 19:32:00
+10010,Recepción Material,1,Variant 1,Bodega Sur,2025-04-30 16:32:00,2025-04-30 19:25:00
+10010,Recepción Factura,1,Variant 1,Contabilidad,2025-05-01 11:25:00,2025-05-01 12:28:00
+10010,Validación Factura,1,Variant 1,Supervisor Finanzas,2025-05-03 06:28:00,2025-05-03 07:03:00
+10010,Pago Proveedor,1,Variant 1,Tesorería,2025-05-04 03:03:00,2025-05-04 05:02:00
+10010,Cerrar Orden,1,Variant 1,ERP Bot,2025-05-04 05:02:00,2025-05-04 05:02:00
+10011,Solicitud de Compra,2,Variant 2,Solicitante B,2025-03-11 21:00:00,2025-03-11 21:00:00
+10011,Aprobación Jefe,2,Variant 2,Jefe Compras,2025-03-12 19:00:00,2025-03-12 19:35:00
+10011,Cotización,2,Variant 2,Comprador Senior,2025-03-13 18:35:00,2025-03-13 19:39:00
+10011,Seleccionar Proveedor,2,Variant 2,Comprador Senior,2025-03-14 23:39:00,2025-03-15 00:21:00
+10011,Emitir Orden de Compra,2,Variant 2,ERP Bot,2025-03-16 15:21:00,2025-03-16 15:21:00
+10011,Recepción Material,2,Variant 2,Bodega Sur,2025-03-18 02:21:00,2025-03-18 05:13:00
+10011,Recepción Factura,2,Variant 2,Contabilidad,2025-03-18 11:13:00,2025-03-18 14:04:00
+10011,Validación Factura,2,Variant 2,Analista Finanzas,2025-03-18 21:04:00,2025-03-18 22:13:00
+10011,Pago Proveedor,2,Variant 2,Tesorería,2025-03-19 07:13:00,2025-03-19 09:36:00
+10011,Cerrar Orden,2,Variant 2,ERP Bot,2025-03-20 03:36:00,2025-03-20 03:36:00
+10012,Solicitud de Compra,2,Variant 2,Solicitante B,2025-02-05 16:00:00,2025-02-05 16:00:00
+10012,Aprobación Jefe,2,Variant 2,Jefe Compras,2025-02-05 19:00:00,2025-02-05 20:06:00
+10012,Cotización,2,Variant 2,Comprador Senior,2025-02-06 23:06:00,2025-02-07 01:50:00
+10012,Seleccionar Proveedor,2,Variant 2,Comprador Senior,2025-02-07 01:50:00,2025-02-07 02:03:00
+10012,Emitir Orden de Compra,2,Variant 2,Analista Compras,2025-02-07 10:03:00,2025-02-07 10:03:00
+10012,Recepción Material,2,Variant 2,Bodega Sur,2025-02-09 09:03:00,2025-02-09 09:46:00
+10012,Recepción Factura,2,Variant 2,Contabilidad,2025-02-11 06:46:00,2025-02-11 09:09:00
+10012,Validación Factura,2,Variant 2,Analista Finanzas,2025-02-11 09:09:00,2025-02-11 11:34:00
+10012,Pago Proveedor,2,Variant 2,Tesorería,2025-02-13 07:34:00,2025-02-13 07:55:00
+10012,Cerrar Orden,2,Variant 2,ERP Bot,2025-02-14 17:55:00,2025-02-14 17:55:00
+10013,Solicitud de Compra,2,Variant 2,Solicitante B,2025-01-18 10:00:00,2025-01-18 10:00:00
+10013,Aprobación Jefe,2,Variant 2,Jefe Operaciones,2025-01-18 12:00:00,2025-01-18 13:35:00
+10013,Cotización,2,Variant 2,Analista Compras,2025-01-20 08:35:00,2025-01-20 09:30:00
+10013,Seleccionar Proveedor,2,Variant 2,Comprador Senior,2025-01-20 15:30:00,2025-01-20 18:22:00
+10013,Emitir Orden de Compra,2,Variant 2,Analista Compras,2025-01-22 05:22:00,2025-01-22 05:22:00
+10013,Recepción Material,2,Variant 2,Bodega Norte,2025-01-24 04:22:00,2025-01-24 07:02:00
+10013,Recepción Factura,2,Variant 2,Contabilidad,2025-01-24 17:02:00,2025-01-24 18:04:00
+10013,Validación Factura,2,Variant 2,Analista Finanzas,2025-01-24 19:04:00,2025-01-24 20:51:00
+10013,Pago Proveedor,2,Variant 2,Tesorería,2025-01-25 22:51:00,2025-01-26 00:18:00
+10013,Cerrar Orden,2,Variant 2,ERP Bot,2025-01-26 17:18:00,2025-01-26 17:18:00
+10014,Solicitud de Compra,2,Variant 2,Solicitante A,2025-04-22 14:00:00,2025-04-22 14:00:00
+10014,Aprobación Jefe,2,Variant 2,Jefe Operaciones,2025-04-23 19:00:00,2025-04-23 19:53:00
+10014,Cotización,2,Variant 2,Analista Compras,2025-04-24 09:53:00,2025-04-24 11:13:00
+10014,Seleccionar Proveedor,2,Variant 2,Comprador Senior,2025-04-26 05:13:00,2025-04-26 05:21:00
+10014,Emitir Orden de Compra,2,Variant 2,Analista Compras,2025-04-27 06:21:00,2025-04-27 06:21:00
+10014,Recepción Material,2,Variant 2,Bodega Sur,2025-04-27 10:21:00,2025-04-27 11:34:00
+10014,Recepción Factura,2,Variant 2,Contabilidad,2025-04-29 04:34:00,2025-04-29 06:05:00
+10014,Validación Factura,2,Variant 2,Supervisor Finanzas,2025-04-30 16:05:00,2025-04-30 19:00:00
+10014,Pago Proveedor,2,Variant 2,Tesorería,2025-05-01 02:00:00,2025-05-01 02:09:00
+10014,Cerrar Orden,2,Variant 2,ERP Bot,2025-05-01 13:09:00,2025-05-01 13:09:00
+10015,Solicitud de Compra,3,Variant 3,Solicitante B,2025-04-13 04:00:00,2025-04-13 04:00:00
+10015,Aprobación Jefe,3,Variant 3,Jefe Compras,2025-04-14 12:00:00,2025-04-14 14:37:00
+10015,Aprobación Jefe,3,Variant 3,Jefe Compras,2025-04-16 02:37:00,2025-04-16 04:17:00
+10015,Cotización,3,Variant 3,Comprador Senior,2025-04-16 06:17:00,2025-04-16 07:24:00
+10015,Seleccionar Proveedor,3,Variant 3,Comprador Senior,2025-04-17 16:24:00,2025-04-17 16:26:00
+10015,Emitir Orden de Compra,3,Variant 3,Analista Compras,2025-04-18 15:26:00,2025-04-18 15:26:00
+10015,Recepción Material,3,Variant 3,Bodega Sur,2025-04-20 09:26:00,2025-04-20 09:45:00
+10015,Recepción Factura,3,Variant 3,Contabilidad,2025-04-21 05:45:00,2025-04-21 08:26:00
+10015,Validación Factura,3,Variant 3,Supervisor Finanzas,2025-04-22 16:26:00,2025-04-22 17:44:00
+10015,Pago Proveedor,3,Variant 3,Tesorería,2025-04-23 19:44:00,2025-04-23 22:36:00
+10015,Cerrar Orden,3,Variant 3,ERP Bot,2025-04-24 23:36:00,2025-04-24 23:36:00
+10016,Solicitud de Compra,2,Variant 2,Solicitante A,2025-02-21 03:00:00,2025-02-21 03:00:00
+10016,Aprobación Jefe,2,Variant 2,Jefe Operaciones,2025-02-22 15:00:00,2025-02-22 17:39:00
+10016,Cotización,2,Variant 2,Analista Compras,2025-02-24 04:39:00,2025-02-24 06:24:00
+10016,Seleccionar Proveedor,2,Variant 2,Comprador Senior,2025-02-25 00:24:00,2025-02-25 01:43:00
+10016,Emitir Orden de Compra,2,Variant 2,Analista Compras,2025-02-26 04:43:00,2025-02-26 04:43:00
+10016,Recepción Material,2,Variant 2,Bodega Sur,2025-02-27 08:43:00,2025-02-27 10:44:00
+10016,Recepción Factura,2,Variant 2,Contabilidad,2025-02-27 23:44:00,2025-02-28 02:38:00
+10016,Validación Factura,2,Variant 2,Analista Finanzas,2025-03-01 20:38:00,2025-03-01 21:23:00
+10016,Pago Proveedor,2,Variant 2,Tesorería,2025-03-03 05:23:00,2025-03-03 06:37:00
+10016,Cerrar Orden,2,Variant 2,ERP Bot,2025-03-03 11:37:00,2025-03-03 11:37:00
+10017,Solicitud de Compra,2,Variant 2,Solicitante A,2025-01-05 10:00:00,2025-01-05 10:00:00
+10017,Aprobación Jefe,2,Variant 2,Jefe Compras,2025-01-07 01:00:00,2025-01-07 03:03:00
+10017,Cotización,2,Variant 2,Analista Compras,2025-01-08 05:03:00,2025-01-08 07:01:00
+10017,Seleccionar Proveedor,2,Variant 2,Comprador Senior,2025-01-09 07:01:00,2025-01-09 10:01:00
+10017,Emitir Orden de Compra,2,Variant 2,ERP Bot,2025-01-10 11:01:00,2025-01-10 11:01:00
+10017,Recepción Material,2,Variant 2,Bodega Norte,2025-01-12 04:01:00,2025-01-12 04:40:00
+10017,Recepción Factura,2,Variant 2,Contabilidad,2025-01-13 07:40:00,2025-01-13 08:09:00
+10017,Validación Factura,2,Variant 2,Supervisor Finanzas,2025-01-15 04:09:00,2025-01-15 04:56:00
+10017,Pago Proveedor,2,Variant 2,Tesorería,2025-01-16 15:56:00,2025-01-16 16:10:00
+10017,Cerrar Orden,2,Variant 2,ERP Bot,2025-01-16 23:10:00,2025-01-16 23:10:00
+10018,Solicitud de Compra,3,Variant 3,Solicitante B,2025-03-15 22:00:00,2025-03-15 22:00:00
+10018,Aprobación Jefe,3,Variant 3,Jefe Operaciones,2025-03-17 13:00:00,2025-03-17 14:55:00
+10018,Aprobación Jefe,3,Variant 3,Jefe Compras,2025-03-18 18:55:00,2025-03-18 21:17:00
+10018,Cotización,3,Variant 3,Comprador Senior,2025-03-20 01:17:00,2025-03-20 03:20:00
+10018,Seleccionar Proveedor,3,Variant 3,Comprador Senior,2025-03-21 19:20:00,2025-03-21 20:25:00
+10018,Emitir Orden de Compra,3,Variant 3,Analista Compras,2025-03-23 05:25:00,2025-03-23 05:25:00
+10018,Recepción Material,3,Variant 3,Bodega Sur,2025-03-23 20:25:00,2025-03-23 23:07:00
+10018,Recepción Factura,3,Variant 3,Contabilidad,2025-03-24 03:07:00,2025-03-24 05:01:00
+10018,Validación Factura,3,Variant 3,Supervisor Finanzas,2025-03-24 22:01:00,2025-03-24 23:03:00
+10018,Pago Proveedor,3,Variant 3,Tesorería,2025-03-26 09:03:00,2025-03-26 10:26:00
+10018,Cerrar Orden,3,Variant 3,ERP Bot,2025-03-26 18:26:00,2025-03-26 18:26:00
+10019,Solicitud de Compra,2,Variant 2,Solicitante B,2025-01-11 10:00:00,2025-01-11 10:00:00
+10019,Aprobación Jefe,2,Variant 2,Jefe Operaciones,2025-01-12 20:00:00,2025-01-12 21:26:00
+10019,Cotización,2,Variant 2,Analista Compras,2025-01-13 00:26:00,2025-01-13 02:14:00
+10019,Seleccionar Proveedor,2,Variant 2,Comprador Senior,2025-01-14 02:14:00,2025-01-14 04:03:00
+10019,Emitir Orden de Compra,2,Variant 2,Analista Compras,2025-01-16 04:03:00,2025-01-16 04:03:00
+10019,Recepción Material,2,Variant 2,Bodega Sur,2025-01-16 04:03:00,2025-01-16 06:07:00
+10019,Recepción Factura,2,Variant 2,Contabilidad,2025-01-18 06:07:00,2025-01-18 07:25:00
+10019,Validación Factura,2,Variant 2,Analista Finanzas,2025-01-19 17:25:00,2025-01-19 19:14:00
+10019,Pago Proveedor,2,Variant 2,Tesorería,2025-01-20 09:14:00,2025-01-20 11:20:00
+10019,Cerrar Orden,2,Variant 2,ERP Bot,2025-01-21 14:20:00,2025-01-21 14:20:00
+10020,Solicitud de Compra,3,Variant 3,Solicitante A,2025-02-24 06:00:00,2025-02-24 06:00:00
+10020,Aprobación Jefe,3,Variant 3,Jefe Compras,2025-02-24 14:00:00,2025-02-24 16:01:00
+10020,Aprobación Jefe,3,Variant 3,Jefe Compras,2025-02-26 05:01:00,2025-02-26 06:43:00
+10020,Cotización,3,Variant 3,Comprador Senior,2025-02-27 23:43:00,2025-02-28 00:06:00
+10020,Seleccionar Proveedor,3,Variant 3,Comprador Senior,2025-03-01 05:06:00,2025-03-01 05:42:00
+10020,Emitir Orden de Compra,3,Variant 3,Analista Compras,2025-03-01 08:42:00,2025-03-01 08:42:00
+10020,Recepción Material,3,Variant 3,Bodega Norte,2025-03-02 04:42:00,2025-03-02 06:21:00
+10020,Recepción Factura,3,Variant 3,Contabilidad,2025-03-03 02:21:00,2025-03-03 04:19:00
+10020,Validación Factura,3,Variant 3,Supervisor Finanzas,2025-03-03 21:19:00,2025-03-03 22:58:00
+10020,Pago Proveedor,3,Variant 3,Tesorería,2025-03-04 03:58:00,2025-03-04 05:04:00
+10020,Cerrar Orden,3,Variant 3,ERP Bot,2025-03-04 06:04:00,2025-03-04 06:04:00
+10021,Solicitud de Compra,2,Variant 2,Solicitante A,2025-04-13 01:00:00,2025-04-13 01:00:00
+10021,Aprobación Jefe,2,Variant 2,Jefe Compras,2025-04-13 16:00:00,2025-04-13 16:09:00
+10021,Cotización,2,Variant 2,Analista Compras,2025-04-15 07:09:00,2025-04-15 07:16:00
+10021,Seleccionar Proveedor,2,Variant 2,Comprador Senior,2025-04-15 15:16:00,2025-04-15 16:19:00
+10021,Emitir Orden de Compra,2,Variant 2,ERP Bot,2025-04-17 10:19:00,2025-04-17 10:19:00
+10021,Recepción Material,2,Variant 2,Bodega Sur,2025-04-17 23:19:00,2025-04-18 01:45:00
+10021,Recepción Factura,2,Variant 2,Contabilidad,2025-04-19 00:45:00,2025-04-19 01:52:00
+10021,Validación Factura,2,Variant 2,Analista Finanzas,2025-04-20 15:52:00,2025-04-20 18:29:00
+10021,Pago Proveedor,2,Variant 2,Tesorería,2025-04-21 13:29:00,2025-04-21 14:12:00
+10021,Cerrar Orden,2,Variant 2,ERP Bot,2025-04-23 03:12:00,2025-04-23 03:12:00
+10022,Solicitud de Compra,2,Variant 2,Solicitante A,2025-02-20 09:00:00,2025-02-20 09:00:00
+10022,Aprobación Jefe,2,Variant 2,Jefe Compras,2025-02-21 22:00:00,2025-02-21 22:21:00
+10022,Cotización,2,Variant 2,Comprador Senior,2025-02-23 18:21:00,2025-02-23 18:49:00
+10022,Seleccionar Proveedor,2,Variant 2,Comprador Senior,2025-02-25 08:49:00,2025-02-25 11:46:00
+10022,Emitir Orden de Compra,2,Variant 2,ERP Bot,2025-02-26 23:46:00,2025-02-26 23:46:00
+10022,Recepción Material,2,Variant 2,Bodega Sur,2025-02-28 09:46:00,2025-02-28 11:16:00
+10022,Recepción Factura,2,Variant 2,Contabilidad,2025-03-01 10:16:00,2025-03-01 13:07:00
+10022,Validación Factura,2,Variant 2,Supervisor Finanzas,2025-03-03 06:07:00,2025-03-03 08:18:00
+10022,Pago Proveedor,2,Variant 2,Tesorería,2025-03-04 10:18:00,2025-03-04 10:23:00
+10022,Cerrar Orden,2,Variant 2,ERP Bot,2025-03-04 16:23:00,2025-03-04 16:23:00
+10023,Solicitud de Compra,2,Variant 2,Solicitante B,2025-04-02 17:00:00,2025-04-02 17:00:00
+10023,Aprobación Jefe,2,Variant 2,Jefe Operaciones,2025-04-04 15:00:00,2025-04-04 15:47:00
+10023,Cotización,2,Variant 2,Comprador Senior,2025-04-06 01:47:00,2025-04-06 04:26:00
+10023,Seleccionar Proveedor,2,Variant 2,Comprador Senior,2025-04-07 07:26:00,2025-04-07 09:27:00
+10023,Emitir Orden de Compra,2,Variant 2,ERP Bot,2025-04-08 05:27:00,2025-04-08 05:27:00
+10023,Recepción Material,2,Variant 2,Bodega Sur,2025-04-08 22:27:00,2025-04-08 22:51:00
+10023,Recepción Factura,2,Variant 2,Contabilidad,2025-04-10 22:51:00,2025-04-10 23:55:00
+10023,Validación Factura,2,Variant 2,Supervisor Finanzas,2025-04-12 14:55:00,2025-04-12 17:22:00
+10023,Pago Proveedor,2,Variant 2,Tesorería,2025-04-12 18:22:00,2025-04-12 19:50:00
+10023,Cerrar Orden,2,Variant 2,ERP Bot,2025-04-13 15:50:00,2025-04-13 15:50:00
+10024,Solicitud de Compra,2,Variant 2,Solicitante B,2025-02-07 22:00:00,2025-02-07 22:00:00
+10024,Aprobación Jefe,2,Variant 2,Jefe Compras,2025-02-07 22:00:00,2025-02-08 00:24:00
+10024,Cotización,2,Variant 2,Comprador Senior,2025-02-08 15:24:00,2025-02-08 15:47:00
+10024,Seleccionar Proveedor,2,Variant 2,Comprador Senior,2025-02-10 02:47:00,2025-02-10 04:54:00
+10024,Emitir Orden de Compra,2,Variant 2,Analista Compras,2025-02-12 00:54:00,2025-02-12 00:54:00
+10024,Recepción Material,2,Variant 2,Bodega Sur,2025-02-13 21:54:00,2025-02-14 00:41:00
+10024,Recepción Factura,2,Variant 2,Contabilidad,2025-02-14 01:41:00,2025-02-14 03:37:00
+10024,Validación Factura,2,Variant 2,Supervisor Finanzas,2025-02-14 17:37:00,2025-02-14 18:54:00
+10024,Pago Proveedor,2,Variant 2,Tesorería,2025-02-15 09:54:00,2025-02-15 12:53:00
+10024,Cerrar Orden,2,Variant 2,ERP Bot,2025-02-17 06:53:00,2025-02-17 06:53:00
+10025,Solicitud de Compra,2,Variant 2,Solicitante B,2025-04-08 19:00:00,2025-04-08 19:00:00
+10025,Aprobación Jefe,2,Variant 2,Jefe Operaciones,2025-04-10 15:00:00,2025-04-10 16:32:00
+10025,Cotización,2,Variant 2,Comprador Senior,2025-04-11 11:32:00,2025-04-11 12:43:00
+10025,Seleccionar Proveedor,2,Variant 2,Comprador Senior,2025-04-11 19:43:00,2025-04-11 20:44:00
+10025,Emitir Orden de Compra,2,Variant 2,ERP Bot,2025-04-12 16:44:00,2025-04-12 16:44:00
+10025,Recepción Material,2,Variant 2,Bodega Norte,2025-04-14 16:44:00,2025-04-14 19:03:00
+10025,Recepción Factura,2,Variant 2,Contabilidad,2025-04-15 08:03:00,2025-04-15 08:54:00
+10025,Validación Factura,2,Variant 2,Supervisor Finanzas,2025-04-17 06:54:00,2025-04-17 08:06:00
+10025,Pago Proveedor,2,Variant 2,Tesorería,2025-04-17 20:06:00,2025-04-17 20:33:00
+10025,Cerrar Orden,2,Variant 2,ERP Bot,2025-04-18 10:33:00,2025-04-18 10:33:00
+10026,Solicitud de Compra,1,Variant 1,Solicitante A,2025-02-06 10:00:00,2025-02-06 10:00:00
+10026,Aprobación Jefe,1,Variant 1,Jefe Compras,2025-02-07 04:00:00,2025-02-07 06:23:00
+10026,Cotización,1,Variant 1,Comprador Senior,2025-02-09 06:23:00,2025-02-09 09:08:00
+10026,Seleccionar Proveedor,1,Variant 1,Comprador Senior,2025-02-09 09:08:00,2025-02-09 09:36:00
+10026,Cotización,1,Variant 1,Comprador Senior,2025-02-10 15:36:00,2025-02-10 17:38:00
+10026,Emitir Orden de Compra,1,Variant 1,ERP Bot,2025-02-11 14:38:00,2025-02-11 14:38:00
+10026,Recepción Material,1,Variant 1,Bodega Sur,2025-02-12 06:38:00,2025-02-12 06:53:00
+10026,Recepción Factura,1,Variant 1,Contabilidad,2025-02-12 10:53:00,2025-02-12 11:24:00
+10026,Validación Factura,1,Variant 1,Analista Finanzas,2025-02-12 15:24:00,2025-02-12 17:31:00
+10026,Pago Proveedor,1,Variant 1,Tesorería,2025-02-13 02:31:00,2025-02-13 03:11:00
+10026,Cerrar Orden,1,Variant 1,ERP Bot,2025-02-13 08:11:00,2025-02-13 08:11:00
+10027,Solicitud de Compra,3,Variant 3,Solicitante A,2025-04-14 23:00:00,2025-04-14 23:00:00
+10027,Aprobación Jefe,3,Variant 3,Jefe Operaciones,2025-04-15 23:00:00,2025-04-16 01:15:00
+10027,Aprobación Jefe,3,Variant 3,Jefe Operaciones,2025-04-16 20:15:00,2025-04-16 22:10:00
+10027,Cotización,3,Variant 3,Analista Compras,2025-04-18 10:10:00,2025-04-18 11:30:00
+10027,Seleccionar Proveedor,3,Variant 3,Comprador Senior,2025-04-20 10:30:00,2025-04-20 13:08:00
+10027,Emitir Orden de Compra,3,Variant 3,ERP Bot,2025-04-22 13:08:00,2025-04-22 13:08:00
+10027,Recepción Material,3,Variant 3,Bodega Sur,2025-04-23 02:08:00,2025-04-23 04:50:00
+10027,Recepción Factura,3,Variant 3,Contabilidad,2025-04-23 09:50:00,2025-04-23 12:41:00
+10027,Validación Factura,3,Variant 3,Analista Finanzas,2025-04-23 23:41:00,2025-04-24 00:44:00
+10027,Pago Proveedor,3,Variant 3,Tesorería,2025-04-24 00:44:00,2025-04-24 01:26:00
+10027,Cerrar Orden,3,Variant 3,ERP Bot,2025-04-25 05:26:00,2025-04-25 05:26:00
+10028,Solicitud de Compra,2,Variant 2,Solicitante A,2025-04-02 13:00:00,2025-04-02 13:00:00
+10028,Aprobación Jefe,2,Variant 2,Jefe Operaciones,2025-04-03 03:00:00,2025-04-03 05:57:00
+10028,Cotización,2,Variant 2,Analista Compras,2025-04-04 18:57:00,2025-04-04 21:39:00
+10028,Seleccionar Proveedor,2,Variant 2,Comprador Senior,2025-04-05 04:39:00,2025-04-05 06:29:00
+10028,Emitir Orden de Compra,2,Variant 2,ERP Bot,2025-04-06 23:29:00,2025-04-06 23:29:00
+10028,Recepción Material,2,Variant 2,Bodega Norte,2025-04-07 08:29:00,2025-04-07 09:39:00
+10028,Recepción Factura,2,Variant 2,Contabilidad,2025-04-07 19:39:00,2025-04-07 19:56:00
+10028,Validación Factura,2,Variant 2,Supervisor Finanzas,2025-04-09 18:56:00,2025-04-09 21:30:00
+10028,Pago Proveedor,2,Variant 2,Tesorería,2025-04-10 04:30:00,2025-04-10 06:24:00
+10028,Cerrar Orden,2,Variant 2,ERP Bot,2025-04-12 02:24:00,2025-04-12 02:24:00
+10029,Solicitud de Compra,2,Variant 2,Solicitante A,2025-03-07 12:00:00,2025-03-07 12:00:00
+10029,Aprobación Jefe,2,Variant 2,Jefe Operaciones,2025-03-07 14:00:00,2025-03-07 16:35:00
+10029,Cotización,2,Variant 2,Comprador Senior,2025-03-09 06:35:00,2025-03-09 07:59:00
+10029,Seleccionar Proveedor,2,Variant 2,Comprador Senior,2025-03-09 12:59:00,2025-03-09 13:07:00
+10029,Emitir Orden de Compra,2,Variant 2,ERP Bot,2025-03-11 08:07:00,2025-03-11 08:07:00
+10029,Recepción Material,2,Variant 2,Bodega Norte,2025-03-12 01:07:00,2025-03-12 04:01:00
+10029,Recepción Factura,2,Variant 2,Contabilidad,2025-03-13 10:01:00,2025-03-13 10:47:00
+10029,Validación Factura,2,Variant 2,Supervisor Finanzas,2025-03-13 21:47:00,2025-03-13 23:00:00
+10029,Pago Proveedor,2,Variant 2,Tesorería,2025-03-15 06:00:00,2025-03-15 08:44:00
+10029,Cerrar Orden,2,Variant 2,ERP Bot,2025-03-16 14:44:00,2025-03-16 14:44:00
+10030,Solicitud de Compra,2,Variant 2,Solicitante B,2025-01-23 05:00:00,2025-01-23 05:00:00
+10030,Aprobación Jefe,2,Variant 2,Jefe Operaciones,2025-01-24 12:00:00,2025-01-24 14:59:00
+10030,Cotización,2,Variant 2,Analista Compras,2025-01-25 15:59:00,2025-01-25 18:50:00
+10030,Seleccionar Proveedor,2,Variant 2,Comprador Senior,2025-01-25 23:50:00,2025-01-26 01:48:00
+10030,Emitir Orden de Compra,2,Variant 2,Analista Compras,2025-01-26 17:48:00,2025-01-26 17:48:00
+10030,Recepción Material,2,Variant 2,Bodega Norte,2025-01-27 18:48:00,2025-01-27 19:19:00
+10030,Recepción Factura,2,Variant 2,Contabilidad,2025-01-29 05:19:00,2025-01-29 08:09:00
+10030,Validación Factura,2,Variant 2,Analista Finanzas,2025-01-29 11:09:00,2025-01-29 12:56:00
+10030,Pago Proveedor,2,Variant 2,Tesorería,2025-01-30 11:56:00,2025-01-30 14:10:00
+10030,Cerrar Orden,2,Variant 2,ERP Bot,2025-02-01 06:10:00,2025-02-01 06:10:00
+10031,Solicitud de Compra,2,Variant 2,Solicitante B,2025-05-01 02:00:00,2025-05-01 02:00:00
+10031,Aprobación Jefe,2,Variant 2,Jefe Compras,2025-05-02 09:00:00,2025-05-02 12:00:00
+10031,Cotización,2,Variant 2,Analista Compras,2025-05-04 04:00:00,2025-05-04 04:09:00
+10031,Seleccionar Proveedor,2,Variant 2,Comprador Senior,2025-05-04 23:09:00,2025-05-04 23:51:00
+10031,Emitir Orden de Compra,2,Variant 2,Analista Compras,2025-05-06 10:51:00,2025-05-06 10:51:00
+10031,Recepción Material,2,Variant 2,Bodega Norte,2025-05-07 00:51:00,2025-05-07 01:16:00
+10031,Recepción Factura,2,Variant 2,Contabilidad,2025-05-07 08:16:00,2025-05-07 10:16:00
+10031,Validación Factura,2,Variant 2,Supervisor Finanzas,2025-05-09 07:16:00,2025-05-09 09:25:00
+10031,Pago Proveedor,2,Variant 2,Tesorería,2025-05-11 06:25:00,2025-05-11 08:37:00
+10031,Cerrar Orden,2,Variant 2,ERP Bot,2025-05-12 10:37:00,2025-05-12 10:37:00
+10032,Solicitud de Compra,2,Variant 2,Solicitante A,2025-02-20 20:00:00,2025-02-20 20:00:00
+10032,Aprobación Jefe,2,Variant 2,Jefe Operaciones,2025-02-21 13:00:00,2025-02-21 13:19:00
+10032,Cotización,2,Variant 2,Comprador Senior,2025-02-22 21:19:00,2025-02-22 22:48:00
+10032,Seleccionar Proveedor,2,Variant 2,Comprador Senior,2025-02-23 16:48:00,2025-02-23 16:50:00
+10032,Emitir Orden de Compra,2,Variant 2,Analista Compras,2025-02-25 05:50:00,2025-02-25 05:50:00
+10032,Recepción Material,2,Variant 2,Bodega Sur,2025-02-26 09:50:00,2025-02-26 10:30:00
+10032,Recepción Factura,2,Variant 2,Contabilidad,2025-02-27 07:30:00,2025-02-27 09:00:00
+10032,Validación Factura,2,Variant 2,Analista Finanzas,2025-02-28 05:00:00,2025-02-28 06:58:00
+10032,Pago Proveedor,2,Variant 2,Tesorería,2025-02-28 21:58:00,2025-03-01 00:58:00
+10032,Cerrar Orden,2,Variant 2,ERP Bot,2025-03-01 14:58:00,2025-03-01 14:58:00
+10033,Solicitud de Compra,3,Variant 3,Solicitante B,2025-04-16 08:00:00,2025-04-16 08:00:00
+10033,Aprobación Jefe,3,Variant 3,Jefe Compras,2025-04-18 01:00:00,2025-04-18 03:51:00
+10033,Aprobación Jefe,3,Variant 3,Jefe Compras,2025-04-18 05:51:00,2025-04-18 07:59:00
+10033,Cotización,3,Variant 3,Comprador Senior,2025-04-19 20:59:00,2025-04-19 23:09:00
+10033,Seleccionar Proveedor,3,Variant 3,Comprador Senior,2025-04-21 03:09:00,2025-04-21 03:36:00
+10033,Emitir Orden de Compra,3,Variant 3,Analista Compras,2025-04-22 12:36:00,2025-04-22 12:36:00
+10033,Recepción Material,3,Variant 3,Bodega Norte,2025-04-24 10:36:00,2025-04-24 10:41:00
+10033,Recepción Factura,3,Variant 3,Contabilidad,2025-04-26 03:41:00,2025-04-26 05:27:00
+10033,Validación Factura,3,Variant 3,Supervisor Finanzas,2025-04-27 11:27:00,2025-04-27 11:48:00
+10033,Pago Proveedor,3,Variant 3,Tesorería,2025-04-29 02:48:00,2025-04-29 04:16:00
+10033,Cerrar Orden,3,Variant 3,ERP Bot,2025-04-30 21:16:00,2025-04-30 21:16:00
+10034,Solicitud de Compra,2,Variant 2,Solicitante B,2025-02-20 04:00:00,2025-02-20 04:00:00
+10034,Aprobación Jefe,2,Variant 2,Jefe Compras,2025-02-20 06:00:00,2025-02-20 08:20:00
+10034,Cotización,2,Variant 2,Comprador Senior,2025-02-22 00:20:00,2025-02-22 01:22:00
+10034,Seleccionar Proveedor,2,Variant 2,Comprador Senior,2025-02-24 00:22:00,2025-02-24 01:22:00
+10034,Emitir Orden de Compra,2,Variant 2,ERP Bot,2025-02-25 04:22:00,2025-02-25 04:22:00
+10034,Recepción Material,2,Variant 2,Bodega Norte,2025-02-27 01:22:00,2025-02-27 04:06:00
+10034,Recepción Factura,2,Variant 2,Contabilidad,2025-02-27 14:06:00,2025-02-27 16:01:00
+10034,Validación Factura,2,Variant 2,Supervisor Finanzas,2025-02-27 18:01:00,2025-02-27 18:10:00
+10034,Pago Proveedor,2,Variant 2,Tesorería,2025-02-28 12:10:00,2025-02-28 12:26:00
+10034,Cerrar Orden,2,Variant 2,ERP Bot,2025-03-01 11:26:00,2025-03-01 11:26:00
+10035,Solicitud de Compra,3,Variant 3,Solicitante A,2025-04-13 19:00:00,2025-04-13 19:00:00
+10035,Aprobación Jefe,3,Variant 3,Jefe Operaciones,2025-04-14 00:00:00,2025-04-14 00:46:00
+10035,Aprobación Jefe,3,Variant 3,Jefe Compras,2025-04-15 19:46:00,2025-04-15 22:26:00
+10035,Cotización,3,Variant 3,Analista Compras,2025-04-17 11:26:00,2025-04-17 13:35:00
+10035,Seleccionar Proveedor,3,Variant 3,Comprador Senior,2025-04-18 18:35:00,2025-04-18 19:36:00
+10035,Emitir Orden de Compra,3,Variant 3,Analista Compras,2025-04-20 00:36:00,2025-04-20 00:36:00
+10035,Recepción Material,3,Variant 3,Bodega Sur,2025-04-20 00:36:00,2025-04-20 03:28:00
+10035,Recepción Factura,3,Variant 3,Contabilidad,2025-04-21 22:28:00,2025-04-21 23:43:00
+10035,Validación Factura,3,Variant 3,Supervisor Finanzas,2025-04-23 03:43:00,2025-04-23 04:03:00
+10035,Pago Proveedor,3,Variant 3,Tesorería,2025-04-23 23:03:00,2025-04-24 01:35:00
+10035,Cerrar Orden,3,Variant 3,ERP Bot,2025-04-25 21:35:00,2025-04-25 21:35:00
+10036,Solicitud de Compra,2,Variant 2,Solicitante A,2025-04-22 14:00:00,2025-04-22 14:00:00
+10036,Aprobación Jefe,2,Variant 2,Jefe Operaciones,2025-04-23 14:00:00,2025-04-23 15:02:00
+10036,Cotización,2,Variant 2,Comprador Senior,2025-04-24 09:02:00,2025-04-24 11:31:00
+10036,Seleccionar Proveedor,2,Variant 2,Comprador Senior,2025-04-26 05:31:00,2025-04-26 05:38:00
+10036,Emitir Orden de Compra,2,Variant 2,ERP Bot,2025-04-26 22:38:00,2025-04-26 22:38:00
+10036,Recepción Material,2,Variant 2,Bodega Norte,2025-04-28 17:38:00,2025-04-28 20:04:00
+10036,Recepción Factura,2,Variant 2,Contabilidad,2025-04-30 19:04:00,2025-04-30 21:41:00
+10036,Validación Factura,2,Variant 2,Supervisor Finanzas,2025-05-01 11:41:00,2025-05-01 12:56:00
+10036,Pago Proveedor,2,Variant 2,Tesorería,2025-05-03 04:56:00,2025-05-03 05:54:00
+10036,Cerrar Orden,2,Variant 2,ERP Bot,2025-05-04 20:54:00,2025-05-04 20:54:00
+10037,Solicitud de Compra,2,Variant 2,Solicitante A,2025-04-19 16:00:00,2025-04-19 16:00:00
+10037,Aprobación Jefe,2,Variant 2,Jefe Compras,2025-04-21 09:00:00,2025-04-21 11:42:00
+10037,Cotización,2,Variant 2,Analista Compras,2025-04-22 15:42:00,2025-04-22 17:03:00
+10037,Seleccionar Proveedor,2,Variant 2,Comprador Senior,2025-04-23 16:03:00,2025-04-23 18:33:00
+10037,Emitir Orden de Compra,2,Variant 2,Analista Compras,2025-04-23 23:33:00,2025-04-23 23:33:00
+10037,Recepción Material,2,Variant 2,Bodega Sur,2025-04-25 22:33:00,2025-04-25 23:58:00
+10037,Recepción Factura,2,Variant 2,Contabilidad,2025-04-26 11:58:00,2025-04-26 12:44:00
+10037,Validación Factura,2,Variant 2,Supervisor Finanzas,2025-04-27 11:44:00,2025-04-27 14:04:00
+10037,Pago Proveedor,2,Variant 2,Tesorería,2025-04-28 06:04:00,2025-04-28 06:48:00
+10037,Cerrar Orden,2,Variant 2,ERP Bot,2025-04-29 00:48:00,2025-04-29 00:48:00
+10038,Solicitud de Compra,2,Variant 2,Solicitante B,2025-04-08 22:00:00,2025-04-08 22:00:00
+10038,Aprobación Jefe,2,Variant 2,Jefe Compras,2025-04-09 21:00:00,2025-04-09 23:24:00
+10038,Cotización,2,Variant 2,Comprador Senior,2025-04-09 23:24:00,2025-04-10 01:07:00
+10038,Seleccionar Proveedor,2,Variant 2,Comprador Senior,2025-04-10 08:07:00,2025-04-10 10:26:00
+10038,Emitir Orden de Compra,2,Variant 2,Analista Compras,2025-04-11 09:26:00,2025-04-11 09:26:00
+10038,Recepción Material,2,Variant 2,Bodega Sur,2025-04-12 09:26:00,2025-04-12 11:57:00
+10038,Recepción Factura,2,Variant 2,Contabilidad,2025-04-14 06:57:00,2025-04-14 07:26:00
+10038,Validación Factura,2,Variant 2,Supervisor Finanzas,2025-04-14 08:26:00,2025-04-14 10:28:00
+10038,Pago Proveedor,2,Variant 2,Tesorería,2025-04-15 00:28:00,2025-04-15 03:06:00
+10038,Cerrar Orden,2,Variant 2,ERP Bot,2025-04-16 19:06:00,2025-04-16 19:06:00
+10039,Solicitud de Compra,2,Variant 2,Solicitante A,2025-01-19 10:00:00,2025-01-19 10:00:00
+10039,Aprobación Jefe,2,Variant 2,Jefe Compras,2025-01-20 17:00:00,2025-01-20 18:19:00
+10039,Cotización,2,Variant 2,Analista Compras,2025-01-21 09:19:00,2025-01-21 09:45:00
+10039,Seleccionar Proveedor,2,Variant 2,Comprador Senior,2025-01-22 14:45:00,2025-01-22 16:26:00
+10039,Emitir Orden de Compra,2,Variant 2,Analista Compras,2025-01-24 10:26:00,2025-01-24 10:26:00
+10039,Recepción Material,2,Variant 2,Bodega Norte,2025-01-26 09:26:00,2025-01-26 11:58:00
+10039,Recepción Factura,2,Variant 2,Contabilidad,2025-01-28 04:58:00,2025-01-28 06:46:00
+10039,Validación Factura,2,Variant 2,Supervisor Finanzas,2025-01-29 21:46:00,2025-01-29 23:53:00
+10039,Pago Proveedor,2,Variant 2,Tesorería,2025-01-30 01:53:00,2025-01-30 03:06:00
+10039,Cerrar Orden,2,Variant 2,ERP Bot,2025-01-30 16:06:00,2025-01-30 16:06:00
+10040,Solicitud de Compra,2,Variant 2,Solicitante B,2025-03-31 07:00:00,2025-03-31 07:00:00
+10040,Aprobación Jefe,2,Variant 2,Jefe Operaciones,2025-04-01 08:00:00,2025-04-01 08:17:00
+10040,Cotización,2,Variant 2,Comprador Senior,2025-04-01 15:17:00,2025-04-01 16:07:00
+10040,Seleccionar Proveedor,2,Variant 2,Comprador Senior,2025-04-03 10:07:00,2025-04-03 10:32:00
+10040,Emitir Orden de Compra,2,Variant 2,ERP Bot,2025-04-05 03:32:00,2025-04-05 03:32:00
+10040,Recepción Material,2,Variant 2,Bodega Norte,2025-04-06 00:32:00,2025-04-06 00:46:00
+10040,Recepción Factura,2,Variant 2,Contabilidad,2025-04-07 12:46:00,2025-04-07 13:20:00
+10040,Validación Factura,2,Variant 2,Analista Finanzas,2025-04-09 13:20:00,2025-04-09 13:39:00
+10040,Pago Proveedor,2,Variant 2,Tesorería,2025-04-10 02:39:00,2025-04-10 05:11:00
+10040,Cerrar Orden,2,Variant 2,ERP Bot,2025-04-11 02:11:00,2025-04-11 02:11:00
+10041,Solicitud de Compra,2,Variant 2,Solicitante B,2025-01-20 16:00:00,2025-01-20 16:00:00
+10041,Aprobación Jefe,2,Variant 2,Jefe Compras,2025-01-20 23:00:00,2025-01-20 23:46:00
+10041,Cotización,2,Variant 2,Comprador Senior,2025-01-20 23:46:00,2025-01-21 00:21:00
+10041,Seleccionar Proveedor,2,Variant 2,Comprador Senior,2025-01-22 13:21:00,2025-01-22 14:23:00
+10041,Emitir Orden de Compra,2,Variant 2,ERP Bot,2025-01-22 15:23:00,2025-01-22 15:23:00
+10041,Recepción Material,2,Variant 2,Bodega Norte,2025-01-22 18:23:00,2025-01-22 19:32:00
+10041,Recepción Factura,2,Variant 2,Contabilidad,2025-01-24 04:32:00,2025-01-24 06:21:00
+10041,Validación Factura,2,Variant 2,Supervisor Finanzas,2025-01-25 12:21:00,2025-01-25 12:39:00
+10041,Pago Proveedor,2,Variant 2,Tesorería,2025-01-26 20:39:00,2025-01-26 22:13:00
+10041,Cerrar Orden,2,Variant 2,ERP Bot,2025-01-28 02:13:00,2025-01-28 02:13:00
+10042,Solicitud de Compra,1,Variant 1,Solicitante B,2025-04-24 02:00:00,2025-04-24 02:00:00
+10042,Aprobación Jefe,1,Variant 1,Jefe Compras,2025-04-25 19:00:00,2025-04-25 20:59:00
+10042,Cotización,1,Variant 1,Comprador Senior,2025-04-27 02:59:00,2025-04-27 03:16:00
+10042,Seleccionar Proveedor,1,Variant 1,Comprador Senior,2025-04-28 22:16:00,2025-04-29 00:07:00
+10042,Cotización,1,Variant 1,Comprador Senior,2025-04-30 21:07:00,2025-04-30 23:14:00
+10042,Emitir Orden de Compra,1,Variant 1,ERP Bot,2025-05-01 03:14:00,2025-05-01 03:14:00
+10042,Recepción Material,1,Variant 1,Bodega Norte,2025-05-02 17:14:00,2025-05-02 18:38:00
+10042,Recepción Factura,1,Variant 1,Contabilidad,2025-05-03 02:38:00,2025-05-03 02:56:00
+10042,Validación Factura,1,Variant 1,Supervisor Finanzas,2025-05-04 18:56:00,2025-05-04 21:37:00
+10042,Pago Proveedor,1,Variant 1,Tesorería,2025-05-06 11:37:00,2025-05-06 13:16:00
+10042,Cerrar Orden,1,Variant 1,ERP Bot,2025-05-07 18:16:00,2025-05-07 18:16:00
+10043,Solicitud de Compra,3,Variant 3,Solicitante A,2025-03-27 19:00:00,2025-03-27 19:00:00
+10043,Aprobación Jefe,3,Variant 3,Jefe Compras,2025-03-28 23:00:00,2025-03-29 00:52:00
+10043,Aprobación Jefe,3,Variant 3,Jefe Operaciones,2025-03-29 21:52:00,2025-03-29 23:39:00
+10043,Cotización,3,Variant 3,Analista Compras,2025-03-31 01:39:00,2025-03-31 03:23:00
+10043,Seleccionar Proveedor,3,Variant 3,Comprador Senior,2025-04-01 06:23:00,2025-04-01 07:45:00
+10043,Emitir Orden de Compra,3,Variant 3,Analista Compras,2025-04-03 01:45:00,2025-04-03 01:45:00
+10043,Recepción Material,3,Variant 3,Bodega Sur,2025-04-03 10:45:00,2025-04-03 12:22:00
+10043,Recepción Factura,3,Variant 3,Contabilidad,2025-04-03 17:22:00,2025-04-03 17:41:00
+10043,Validación Factura,3,Variant 3,Analista Finanzas,2025-04-04 20:41:00,2025-04-04 21:06:00
+10043,Pago Proveedor,3,Variant 3,Tesorería,2025-04-05 05:06:00,2025-04-05 06:43:00
+10043,Cerrar Orden,3,Variant 3,ERP Bot,2025-04-06 19:43:00,2025-04-06 19:43:00
+10044,Solicitud de Compra,2,Variant 2,Solicitante B,2025-05-04 08:00:00,2025-05-04 08:00:00
+10044,Aprobación Jefe,2,Variant 2,Jefe Operaciones,2025-05-05 02:00:00,2025-05-05 02:15:00
+10044,Cotización,2,Variant 2,Analista Compras,2025-05-05 08:15:00,2025-05-05 09:47:00
+10044,Seleccionar Proveedor,2,Variant 2,Comprador Senior,2025-05-07 03:47:00,2025-05-07 04:28:00
+10044,Emitir Orden de Compra,2,Variant 2,ERP Bot,2025-05-07 18:28:00,2025-05-07 18:28:00
+10044,Recepción Material,2,Variant 2,Bodega Sur,2025-05-09 05:28:00,2025-05-09 06:59:00
+10044,Recepción Factura,2,Variant 2,Contabilidad,2025-05-11 06:59:00,2025-05-11 07:30:00
+10044,Validación Factura,2,Variant 2,Supervisor Finanzas,2025-05-11 21:30:00,2025-05-11 23:58:00
+10044,Pago Proveedor,2,Variant 2,Tesorería,2025-05-13 14:58:00,2025-05-13 17:23:00
+10044,Cerrar Orden,2,Variant 2,ERP Bot,2025-05-15 07:23:00,2025-05-15 07:23:00
+10045,Solicitud de Compra,3,Variant 3,Solicitante B,2025-04-30 05:00:00,2025-04-30 05:00:00
+10045,Aprobación Jefe,3,Variant 3,Jefe Compras,2025-04-30 16:00:00,2025-04-30 16:03:00
+10045,Aprobación Jefe,3,Variant 3,Jefe Operaciones,2025-05-02 10:03:00,2025-05-02 12:29:00
+10045,Cotización,3,Variant 3,Analista Compras,2025-05-02 21:29:00,2025-05-02 21:48:00
+10045,Seleccionar Proveedor,3,Variant 3,Comprador Senior,2025-05-04 20:48:00,2025-05-04 21:13:00
+10045,Emitir Orden de Compra,3,Variant 3,Analista Compras,2025-05-05 21:13:00,2025-05-05 21:13:00
+10045,Recepción Material,3,Variant 3,Bodega Norte,2025-05-06 18:13:00,2025-05-06 20:11:00
+10045,Recepción Factura,3,Variant 3,Contabilidad,2025-05-07 15:11:00,2025-05-07 16:47:00
+10045,Validación Factura,3,Variant 3,Analista Finanzas,2025-05-09 06:47:00,2025-05-09 09:14:00
+10045,Pago Proveedor,3,Variant 3,Tesorería,2025-05-09 18:14:00,2025-05-09 18:29:00
+10045,Cerrar Orden,3,Variant 3,ERP Bot,2025-05-11 18:29:00,2025-05-11 18:29:00
+10046,Solicitud de Compra,2,Variant 2,Solicitante B,2025-03-06 22:00:00,2025-03-06 22:00:00
+10046,Aprobación Jefe,2,Variant 2,Jefe Compras,2025-03-07 15:00:00,2025-03-07 16:48:00
+10046,Cotización,2,Variant 2,Comprador Senior,2025-03-07 23:48:00,2025-03-08 02:01:00
+10046,Seleccionar Proveedor,2,Variant 2,Comprador Senior,2025-03-08 09:01:00,2025-03-08 10:53:00
+10046,Emitir Orden de Compra,2,Variant 2,Analista Compras,2025-03-10 05:53:00,2025-03-10 05:53:00
+10046,Recepción Material,2,Variant 2,Bodega Sur,2025-03-11 23:53:00,2025-03-12 02:09:00
+10046,Recepción Factura,2,Variant 2,Contabilidad,2025-03-12 16:09:00,2025-03-12 16:22:00
+10046,Validación Factura,2,Variant 2,Analista Finanzas,2025-03-12 19:22:00,2025-03-12 21:57:00
+10046,Pago Proveedor,2,Variant 2,Tesorería,2025-03-13 16:57:00,2025-03-13 17:51:00
+10046,Cerrar Orden,2,Variant 2,ERP Bot,2025-03-14 01:51:00,2025-03-14 01:51:00
+10047,Solicitud de Compra,2,Variant 2,Solicitante A,2025-02-26 19:00:00,2025-02-26 19:00:00
+10047,Aprobación Jefe,2,Variant 2,Jefe Compras,2025-02-28 05:00:00,2025-02-28 06:39:00
+10047,Cotización,2,Variant 2,Comprador Senior,2025-03-01 17:39:00,2025-03-01 19:49:00
+10047,Seleccionar Proveedor,2,Variant 2,Comprador Senior,2025-03-02 20:49:00,2025-03-02 21:09:00
+10047,Emitir Orden de Compra,2,Variant 2,ERP Bot,2025-03-04 00:09:00,2025-03-04 00:09:00
+10047,Recepción Material,2,Variant 2,Bodega Sur,2025-03-04 04:09:00,2025-03-04 06:08:00
+10047,Recepción Factura,2,Variant 2,Contabilidad,2025-03-05 09:08:00,2025-03-05 11:37:00
+10047,Validación Factura,2,Variant 2,Supervisor Finanzas,2025-03-06 13:37:00,2025-03-06 16:22:00
+10047,Pago Proveedor,2,Variant 2,Tesorería,2025-03-07 17:22:00,2025-03-07 17:53:00
+10047,Cerrar Orden,2,Variant 2,ERP Bot,2025-03-08 13:53:00,2025-03-08 13:53:00
+10048,Solicitud de Compra,2,Variant 2,Solicitante A,2025-04-30 07:00:00,2025-04-30 07:00:00
+10048,Aprobación Jefe,2,Variant 2,Jefe Compras,2025-04-30 13:00:00,2025-04-30 14:53:00
+10048,Cotización,2,Variant 2,Comprador Senior,2025-05-02 03:53:00,2025-05-02 05:46:00
+10048,Seleccionar Proveedor,2,Variant 2,Comprador Senior,2025-05-02 10:46:00,2025-05-02 13:02:00
+10048,Emitir Orden de Compra,2,Variant 2,Analista Compras,2025-05-03 08:02:00,2025-05-03 08:02:00
+10048,Recepción Material,2,Variant 2,Bodega Norte,2025-05-04 05:02:00,2025-05-04 06:00:00
+10048,Recepción Factura,2,Variant 2,Contabilidad,2025-05-05 14:00:00,2025-05-05 14:21:00
+10048,Validación Factura,2,Variant 2,Analista Finanzas,2025-05-06 22:21:00,2025-05-07 00:38:00
+10048,Pago Proveedor,2,Variant 2,Tesorería,2025-05-07 22:38:00,2025-05-08 00:09:00
+10048,Cerrar Orden,2,Variant 2,ERP Bot,2025-05-08 15:09:00,2025-05-08 15:09:00
+10049,Solicitud de Compra,3,Variant 3,Solicitante A,2025-04-11 08:00:00,2025-04-11 08:00:00
+10049,Aprobación Jefe,3,Variant 3,Jefe Operaciones,2025-04-13 00:00:00,2025-04-13 00:47:00
+10049,Aprobación Jefe,3,Variant 3,Jefe Operaciones,2025-04-15 00:47:00,2025-04-15 02:47:00
+10049,Cotización,3,Variant 3,Comprador Senior,2025-04-16 14:47:00,2025-04-16 17:43:00
+10049,Seleccionar Proveedor,3,Variant 3,Comprador Senior,2025-04-17 13:43:00,2025-04-17 16:25:00
+10049,Emitir Orden de Compra,3,Variant 3,ERP Bot,2025-04-18 20:25:00,2025-04-18 20:25:00
+10049,Recepción Material,3,Variant 3,Bodega Sur,2025-04-20 00:25:00,2025-04-20 02:27:00
+10049,Recepción Factura,3,Variant 3,Contabilidad,2025-04-21 15:27:00,2025-04-21 16:39:00
+10049,Validación Factura,3,Variant 3,Analista Finanzas,2025-04-23 00:39:00,2025-04-23 02:11:00
+10049,Pago Proveedor,3,Variant 3,Tesorería,2025-04-24 07:11:00,2025-04-24 08:32:00
+10049,Cerrar Orden,3,Variant 3,ERP Bot,2025-04-24 10:32:00,2025-04-24 10:32:00
+10050,Solicitud de Compra,2,Variant 2,Solicitante B,2025-04-21 13:00:00,2025-04-21 13:00:00
+10050,Aprobación Jefe,2,Variant 2,Jefe Compras,2025-04-23 02:00:00,2025-04-23 04:00:00
+10050,Cotización,2,Variant 2,Analista Compras,2025-04-24 16:00:00,2025-04-24 17:57:00
+10050,Seleccionar Proveedor,2,Variant 2,Comprador Senior,2025-04-26 07:57:00,2025-04-26 09:21:00
+10050,Emitir Orden de Compra,2,Variant 2,ERP Bot,2025-04-27 17:21:00,2025-04-27 17:21:00
+10050,Recepción Material,2,Variant 2,Bodega Norte,2025-04-28 21:21:00,2025-04-28 21:38:00
+10050,Recepción Factura,2,Variant 2,Contabilidad,2025-04-30 18:38:00,2025-04-30 20:07:00
+10050,Validación Factura,2,Variant 2,Analista Finanzas,2025-05-02 13:07:00,2025-05-02 15:18:00
+10050,Pago Proveedor,2,Variant 2,Tesorería,2025-05-03 06:18:00,2025-05-03 06:30:00
+10050,Cerrar Orden,2,Variant 2,ERP Bot,2025-05-04 10:30:00,2025-05-04 10:30:00
+10051,Solicitud de Compra,2,Variant 2,Solicitante A,2025-04-12 05:00:00,2025-04-12 05:00:00
+10051,Aprobación Jefe,2,Variant 2,Jefe Operaciones,2025-04-13 22:00:00,2025-04-14 00:43:00
+10051,Cotización,2,Variant 2,Analista Compras,2025-04-14 21:43:00,2025-04-14 22:01:00
+10051,Seleccionar Proveedor,2,Variant 2,Comprador Senior,2025-04-16 17:01:00,2025-04-16 19:25:00
+10051,Emitir Orden de Compra,2,Variant 2,Analista Compras,2025-04-17 13:25:00,2025-04-17 13:25:00
+10051,Recepción Material,2,Variant 2,Bodega Norte,2025-04-19 03:25:00,2025-04-19 06:15:00
+10051,Recepción Factura,2,Variant 2,Contabilidad,2025-04-19 11:15:00,2025-04-19 12:42:00
+10051,Validación Factura,2,Variant 2,Supervisor Finanzas,2025-04-20 07:42:00,2025-04-20 09:13:00
+10051,Pago Proveedor,2,Variant 2,Tesorería,2025-04-21 23:13:00,2025-04-21 23:48:00
+10051,Cerrar Orden,2,Variant 2,ERP Bot,2025-04-22 18:48:00,2025-04-22 18:48:00
+10052,Solicitud de Compra,2,Variant 2,Solicitante A,2025-04-03 07:00:00,2025-04-03 07:00:00
+10052,Aprobación Jefe,2,Variant 2,Jefe Operaciones,2025-04-05 01:00:00,2025-04-05 03:47:00
+10052,Cotización,2,Variant 2,Analista Compras,2025-04-06 02:47:00,2025-04-06 04:59:00
+10052,Seleccionar Proveedor,2,Variant 2,Comprador Senior,2025-04-06 23:59:00,2025-04-07 01:33:00
+10052,Emitir Orden de Compra,2,Variant 2,Analista Compras,2025-04-07 14:33:00,2025-04-07 14:33:00
+10052,Recepción Material,2,Variant 2,Bodega Norte,2025-04-08 02:33:00,2025-04-08 04:39:00
+10052,Recepción Factura,2,Variant 2,Contabilidad,2025-04-08 13:39:00,2025-04-08 14:16:00
+10052,Validación Factura,2,Variant 2,Analista Finanzas,2025-04-08 20:16:00,2025-04-08 21:33:00
+10052,Pago Proveedor,2,Variant 2,Tesorería,2025-04-09 18:33:00,2025-04-09 21:24:00
+10052,Cerrar Orden,2,Variant 2,ERP Bot,2025-04-11 11:24:00,2025-04-11 11:24:00
+10053,Solicitud de Compra,2,Variant 2,Solicitante B,2025-03-22 18:00:00,2025-03-22 18:00:00
+10053,Aprobación Jefe,2,Variant 2,Jefe Operaciones,2025-03-23 20:00:00,2025-03-23 20:13:00
+10053,Cotización,2,Variant 2,Analista Compras,2025-03-25 18:13:00,2025-03-25 21:08:00
+10053,Seleccionar Proveedor,2,Variant 2,Comprador Senior,2025-03-27 12:08:00,2025-03-27 14:03:00
+10053,Emitir Orden de Compra,2,Variant 2,Analista Compras,2025-03-29 14:03:00,2025-03-29 14:03:00
+10053,Recepción Material,2,Variant 2,Bodega Norte,2025-03-31 00:03:00,2025-03-31 01:04:00
+10053,Recepción Factura,2,Variant 2,Contabilidad,2025-04-01 07:04:00,2025-04-01 08:25:00
+10053,Validación Factura,2,Variant 2,Supervisor Finanzas,2025-04-03 03:25:00,2025-04-03 05:01:00
+10053,Pago Proveedor,2,Variant 2,Tesorería,2025-04-03 23:01:00,2025-04-04 01:01:00
+10053,Cerrar Orden,2,Variant 2,ERP Bot,2025-04-05 09:01:00,2025-04-05 09:01:00
+10054,Solicitud de Compra,2,Variant 2,Solicitante A,2025-01-20 00:00:00,2025-01-20 00:00:00
+10054,Aprobación Jefe,2,Variant 2,Jefe Operaciones,2025-01-21 06:00:00,2025-01-21 08:46:00
+10054,Cotización,2,Variant 2,Analista Compras,2025-01-21 14:46:00,2025-01-21 17:09:00
+10054,Seleccionar Proveedor,2,Variant 2,Comprador Senior,2025-01-21 22:09:00,2025-01-21 23:23:00
+10054,Emitir Orden de Compra,2,Variant 2,Analista Compras,2025-01-22 16:23:00,2025-01-22 16:23:00
+10054,Recepción Material,2,Variant 2,Bodega Sur,2025-01-23 01:23:00,2025-01-23 03:36:00
+10054,Recepción Factura,2,Variant 2,Contabilidad,2025-01-23 17:36:00,2025-01-23 18:01:00
+10054,Validación Factura,2,Variant 2,Supervisor Finanzas,2025-01-23 19:01:00,2025-01-23 20:32:00
+10054,Pago Proveedor,2,Variant 2,Tesorería,2025-01-24 21:32:00,2025-01-24 21:47:00
+10054,Cerrar Orden,2,Variant 2,ERP Bot,2025-01-25 12:47:00,2025-01-25 12:47:00
+10055,Solicitud de Compra,4,Variant 4,Solicitante B,2025-05-01 14:00:00,2025-05-01 14:00:00
+10055,Aprobación Jefe,4,Variant 4,Jefe Compras,2025-05-01 22:00:00,2025-05-01 22:39:00
+10055,Cotización,4,Variant 4,Analista Compras,2025-05-03 04:39:00,2025-05-03 05:54:00
+10055,Seleccionar Proveedor,4,Variant 4,Comprador Senior,2025-05-04 09:54:00,2025-05-04 11:56:00
+10055,Emitir Orden de Compra,4,Variant 4,ERP Bot,2025-05-04 16:56:00,2025-05-04 16:56:00
+10055,Recepción Material,4,Variant 4,Bodega Norte,2025-05-05 05:56:00,2025-05-05 07:03:00
+10055,Recepción Factura,4,Variant 4,Contabilidad,2025-05-07 05:03:00,2025-05-07 07:25:00
+10055,Validación Factura,4,Variant 4,Analista Finanzas,2025-05-08 01:25:00,2025-05-08 01:55:00
+10055,Validación Factura,4,Variant 4,Analista Finanzas,2025-05-08 08:55:00,2025-05-08 10:14:00
+10055,Pago Proveedor,4,Variant 4,Tesorería,2025-05-09 12:14:00,2025-05-09 13:17:00
+10055,Cerrar Orden,4,Variant 4,ERP Bot,2025-05-09 17:17:00,2025-05-09 17:17:00
+10056,Solicitud de Compra,2,Variant 2,Solicitante A,2025-03-24 16:00:00,2025-03-24 16:00:00
+10056,Aprobación Jefe,2,Variant 2,Jefe Operaciones,2025-03-25 10:00:00,2025-03-25 10:38:00
+10056,Cotización,2,Variant 2,Comprador Senior,2025-03-27 01:38:00,2025-03-27 01:40:00
+10056,Seleccionar Proveedor,2,Variant 2,Comprador Senior,2025-03-28 13:40:00,2025-03-28 14:43:00
+10056,Emitir Orden de Compra,2,Variant 2,ERP Bot,2025-03-29 01:43:00,2025-03-29 01:43:00
+10056,Recepción Material,2,Variant 2,Bodega Norte,2025-03-30 00:43:00,2025-03-30 02:59:00
+10056,Recepción Factura,2,Variant 2,Contabilidad,2025-03-31 12:59:00,2025-03-31 15:15:00
+10056,Validación Factura,2,Variant 2,Analista Finanzas,2025-04-01 21:15:00,2025-04-01 22:56:00
+10056,Pago Proveedor,2,Variant 2,Tesorería,2025-04-02 22:56:00,2025-04-03 01:40:00
+10056,Cerrar Orden,2,Variant 2,ERP Bot,2025-04-03 17:40:00,2025-04-03 17:40:00
+10057,Solicitud de Compra,1,Variant 1,Solicitante A,2025-03-29 00:00:00,2025-03-29 00:00:00
+10057,Aprobación Jefe,1,Variant 1,Jefe Operaciones,2025-03-30 23:00:00,2025-03-31 01:30:00
+10057,Cotización,1,Variant 1,Comprador Senior,2025-03-31 03:30:00,2025-03-31 04:06:00
+10057,Seleccionar Proveedor,1,Variant 1,Comprador Senior,2025-04-01 01:06:00,2025-04-01 03:27:00
+10057,Cotización,1,Variant 1,Comprador Senior,2025-04-02 08:27:00,2025-04-02 11:24:00
+10057,Emitir Orden de Compra,1,Variant 1,ERP Bot,2025-04-04 03:24:00,2025-04-04 03:24:00
+10057,Recepción Material,1,Variant 1,Bodega Sur,2025-04-04 07:24:00,2025-04-04 08:00:00
+10057,Recepción Factura,1,Variant 1,Contabilidad,2025-04-05 02:00:00,2025-04-05 02:11:00
+10057,Validación Factura,1,Variant 1,Analista Finanzas,2025-04-05 14:11:00,2025-04-05 14:24:00
+10057,Pago Proveedor,1,Variant 1,Tesorería,2025-04-06 09:24:00,2025-04-06 10:46:00
+10057,Cerrar Orden,1,Variant 1,ERP Bot,2025-04-07 20:46:00,2025-04-07 20:46:00
+10058,Solicitud de Compra,2,Variant 2,Solicitante B,2025-02-16 11:00:00,2025-02-16 11:00:00
+10058,Aprobación Jefe,2,Variant 2,Jefe Operaciones,2025-02-16 18:00:00,2025-02-16 19:11:00
+10058,Cotización,2,Variant 2,Comprador Senior,2025-02-17 20:11:00,2025-02-17 22:04:00
+10058,Seleccionar Proveedor,2,Variant 2,Comprador Senior,2025-02-18 19:04:00,2025-02-18 20:44:00
+10058,Emitir Orden de Compra,2,Variant 2,Analista Compras,2025-02-20 03:44:00,2025-02-20 03:44:00
+10058,Recepción Material,2,Variant 2,Bodega Sur,2025-02-21 12:44:00,2025-02-21 14:20:00
+10058,Recepción Factura,2,Variant 2,Contabilidad,2025-02-23 12:20:00,2025-02-23 12:43:00
+10058,Validación Factura,2,Variant 2,Analista Finanzas,2025-02-24 15:43:00,2025-02-24 16:05:00
+10058,Pago Proveedor,2,Variant 2,Tesorería,2025-02-25 10:05:00,2025-02-25 12:26:00
+10058,Cerrar Orden,2,Variant 2,ERP Bot,2025-02-25 18:26:00,2025-02-25 18:26:00
+10059,Solicitud de Compra,2,Variant 2,Solicitante A,2025-04-04 11:00:00,2025-04-04 11:00:00
+10059,Aprobación Jefe,2,Variant 2,Jefe Operaciones,2025-04-05 15:00:00,2025-04-05 17:58:00
+10059,Cotización,2,Variant 2,Comprador Senior,2025-04-05 19:58:00,2025-04-05 21:54:00
+10059,Seleccionar Proveedor,2,Variant 2,Comprador Senior,2025-04-07 00:54:00,2025-04-07 03:33:00
+10059,Emitir Orden de Compra,2,Variant 2,ERP Bot,2025-04-08 19:33:00,2025-04-08 19:33:00
+10059,Recepción Material,2,Variant 2,Bodega Sur,2025-04-10 13:33:00,2025-04-10 13:54:00
+10059,Recepción Factura,2,Variant 2,Contabilidad,2025-04-11 21:54:00,2025-04-11 23:29:00
+10059,Validación Factura,2,Variant 2,Supervisor Finanzas,2025-04-12 08:29:00,2025-04-12 08:38:00
+10059,Pago Proveedor,2,Variant 2,Tesorería,2025-04-12 16:38:00,2025-04-12 16:48:00
+10059,Cerrar Orden,2,Variant 2,ERP Bot,2025-04-13 07:48:00,2025-04-13 07:48:00
+10060,Solicitud de Compra,4,Variant 4,Solicitante B,2025-01-23 03:00:00,2025-01-23 03:00:00
+10060,Aprobación Jefe,4,Variant 4,Jefe Operaciones,2025-01-24 02:00:00,2025-01-24 03:36:00
+10060,Cotización,4,Variant 4,Analista Compras,2025-01-25 15:36:00,2025-01-25 15:57:00
+10060,Seleccionar Proveedor,4,Variant 4,Comprador Senior,2025-01-26 14:57:00,2025-01-26 17:14:00
+10060,Emitir Orden de Compra,4,Variant 4,Analista Compras,2025-01-27 13:14:00,2025-01-27 13:14:00
+10060,Recepción Material,4,Variant 4,Bodega Norte,2025-01-27 20:14:00,2025-01-27 21:19:00
+10060,Recepción Factura,4,Variant 4,Contabilidad,2025-01-29 04:19:00,2025-01-29 05:08:00
+10060,Validación Factura,4,Variant 4,Supervisor Finanzas,2025-01-29 12:08:00,2025-01-29 14:33:00
+10060,Validación Factura,4,Variant 4,Supervisor Finanzas,2025-01-31 11:33:00,2025-01-31 12:41:00
+10060,Pago Proveedor,4,Variant 4,Tesorería,2025-02-02 03:41:00,2025-02-02 04:37:00
+10060,Cerrar Orden,4,Variant 4,ERP Bot,2025-02-04 00:37:00,2025-02-04 00:37:00
+10061,Solicitud de Compra,2,Variant 2,Solicitante B,2025-01-26 05:00:00,2025-01-26 05:00:00
+10061,Aprobación Jefe,2,Variant 2,Jefe Operaciones,2025-01-28 00:00:00,2025-01-28 00:24:00
+10061,Cotización,2,Variant 2,Analista Compras,2025-01-28 22:24:00,2025-01-29 01:16:00
+10061,Seleccionar Proveedor,2,Variant 2,Comprador Senior,2025-01-30 11:16:00,2025-01-30 13:38:00
+10061,Emitir Orden de Compra,2,Variant 2,ERP Bot,2025-01-31 08:38:00,2025-01-31 08:38:00
+10061,Recepción Material,2,Variant 2,Bodega Sur,2025-01-31 19:38:00,2025-01-31 22:23:00
+10061,Recepción Factura,2,Variant 2,Contabilidad,2025-02-01 12:23:00,2025-02-01 14:35:00
+10061,Validación Factura,2,Variant 2,Analista Finanzas,2025-02-01 22:35:00,2025-02-01 23:28:00
+10061,Pago Proveedor,2,Variant 2,Tesorería,2025-02-02 00:28:00,2025-02-02 02:36:00
+10061,Cerrar Orden,2,Variant 2,ERP Bot,2025-02-03 13:36:00,2025-02-03 13:36:00
+10062,Solicitud de Compra,2,Variant 2,Solicitante A,2025-04-25 13:00:00,2025-04-25 13:00:00
+10062,Aprobación Jefe,2,Variant 2,Jefe Operaciones,2025-04-26 14:00:00,2025-04-26 15:21:00
+10062,Cotización,2,Variant 2,Comprador Senior,2025-04-27 17:21:00,2025-04-27 19:37:00
+10062,Seleccionar Proveedor,2,Variant 2,Comprador Senior,2025-04-27 23:37:00,2025-04-28 02:06:00
+10062,Emitir Orden de Compra,2,Variant 2,ERP Bot,2025-04-28 22:06:00,2025-04-28 22:06:00
+10062,Recepción Material,2,Variant 2,Bodega Sur,2025-04-30 03:06:00,2025-04-30 05:03:00
+10062,Recepción Factura,2,Variant 2,Contabilidad,2025-05-01 16:03:00,2025-05-01 16:37:00
+10062,Validación Factura,2,Variant 2,Analista Finanzas,2025-05-02 19:37:00,2025-05-02 20:12:00
+10062,Pago Proveedor,2,Variant 2,Tesorería,2025-05-04 05:12:00,2025-05-04 05:45:00
+10062,Cerrar Orden,2,Variant 2,ERP Bot,2025-05-05 00:45:00,2025-05-05 00:45:00
+10063,Solicitud de Compra,2,Variant 2,Solicitante B,2025-05-03 17:00:00,2025-05-03 17:00:00
+10063,Aprobación Jefe,2,Variant 2,Jefe Compras,2025-05-04 09:00:00,2025-05-04 09:22:00
+10063,Cotización,2,Variant 2,Comprador Senior,2025-05-05 20:22:00,2025-05-05 23:06:00
+10063,Seleccionar Proveedor,2,Variant 2,Comprador Senior,2025-05-07 15:06:00,2025-05-07 15:40:00
+10063,Emitir Orden de Compra,2,Variant 2,ERP Bot,2025-05-09 06:40:00,2025-05-09 06:40:00
+10063,Recepción Material,2,Variant 2,Bodega Norte,2025-05-10 23:40:00,2025-05-11 01:50:00
+10063,Recepción Factura,2,Variant 2,Contabilidad,2025-05-12 14:50:00,2025-05-12 17:23:00
+10063,Validación Factura,2,Variant 2,Supervisor Finanzas,2025-05-14 11:23:00,2025-05-14 12:08:00
+10063,Pago Proveedor,2,Variant 2,Tesorería,2025-05-14 14:08:00,2025-05-14 16:34:00
+10063,Cerrar Orden,2,Variant 2,ERP Bot,2025-05-14 21:34:00,2025-05-14 21:34:00
+10064,Solicitud de Compra,2,Variant 2,Solicitante B,2025-01-29 20:00:00,2025-01-29 20:00:00
+10064,Aprobación Jefe,2,Variant 2,Jefe Compras,2025-01-31 12:00:00,2025-01-31 14:40:00
+10064,Cotización,2,Variant 2,Comprador Senior,2025-02-02 06:40:00,2025-02-02 08:49:00
+10064,Seleccionar Proveedor,2,Variant 2,Comprador Senior,2025-02-03 03:49:00,2025-02-03 06:35:00
+10064,Emitir Orden de Compra,2,Variant 2,Analista Compras,2025-02-03 21:35:00,2025-02-03 21:35:00
+10064,Recepción Material,2,Variant 2,Bodega Norte,2025-02-05 02:35:00,2025-02-05 03:53:00
+10064,Recepción Factura,2,Variant 2,Contabilidad,2025-02-05 06:53:00,2025-02-05 09:51:00
+10064,Validación Factura,2,Variant 2,Supervisor Finanzas,2025-02-06 11:51:00,2025-02-06 13:45:00
+10064,Pago Proveedor,2,Variant 2,Tesorería,2025-02-07 02:45:00,2025-02-07 04:45:00
+10064,Cerrar Orden,2,Variant 2,ERP Bot,2025-02-08 18:45:00,2025-02-08 18:45:00
+10065,Solicitud de Compra,2,Variant 2,Solicitante B,2025-04-23 06:00:00,2025-04-23 06:00:00
+10065,Aprobación Jefe,2,Variant 2,Jefe Operaciones,2025-04-25 06:00:00,2025-04-25 06:35:00
+10065,Cotización,2,Variant 2,Analista Compras,2025-04-26 17:35:00,2025-04-26 19:48:00
+10065,Seleccionar Proveedor,2,Variant 2,Comprador Senior,2025-04-27 10:48:00,2025-04-27 12:11:00
+10065,Emitir Orden de Compra,2,Variant 2,Analista Compras,2025-04-27 19:11:00,2025-04-27 19:11:00
+10065,Recepción Material,2,Variant 2,Bodega Norte,2025-04-28 10:11:00,2025-04-28 12:08:00
+10065,Recepción Factura,2,Variant 2,Contabilidad,2025-04-28 15:08:00,2025-04-28 15:34:00
+10065,Validación Factura,2,Variant 2,Supervisor Finanzas,2025-04-30 06:34:00,2025-04-30 08:14:00
+10065,Pago Proveedor,2,Variant 2,Tesorería,2025-04-30 18:14:00,2025-04-30 19:19:00
+10065,Cerrar Orden,2,Variant 2,ERP Bot,2025-05-02 07:19:00,2025-05-02 07:19:00
+10066,Solicitud de Compra,2,Variant 2,Solicitante B,2025-03-03 15:00:00,2025-03-03 15:00:00
+10066,Aprobación Jefe,2,Variant 2,Jefe Compras,2025-03-03 16:00:00,2025-03-03 18:09:00
+10066,Cotización,2,Variant 2,Comprador Senior,2025-03-05 02:09:00,2025-03-05 03:51:00
+10066,Seleccionar Proveedor,2,Variant 2,Comprador Senior,2025-03-05 16:51:00,2025-03-05 17:54:00
+10066,Emitir Orden de Compra,2,Variant 2,ERP Bot,2025-03-05 20:54:00,2025-03-05 20:54:00
+10066,Recepción Material,2,Variant 2,Bodega Sur,2025-03-07 03:54:00,2025-03-07 05:08:00
+10066,Recepción Factura,2,Variant 2,Contabilidad,2025-03-08 15:08:00,2025-03-08 16:23:00
+10066,Validación Factura,2,Variant 2,Analista Finanzas,2025-03-09 19:23:00,2025-03-09 19:52:00
+10066,Pago Proveedor,2,Variant 2,Tesorería,2025-03-11 17:52:00,2025-03-11 19:01:00
+10066,Cerrar Orden,2,Variant 2,ERP Bot,2025-03-13 19:01:00,2025-03-13 19:01:00
+10067,Solicitud de Compra,2,Variant 2,Solicitante B,2025-01-27 07:00:00,2025-01-27 07:00:00
+10067,Aprobación Jefe,2,Variant 2,Jefe Operaciones,2025-01-28 07:00:00,2025-01-28 07:20:00
+10067,Cotización,2,Variant 2,Analista Compras,2025-01-29 00:20:00,2025-01-29 02:42:00
+10067,Seleccionar Proveedor,2,Variant 2,Comprador Senior,2025-01-29 08:42:00,2025-01-29 09:16:00
+10067,Emitir Orden de Compra,2,Variant 2,Analista Compras,2025-01-30 08:16:00,2025-01-30 08:16:00
+10067,Recepción Material,2,Variant 2,Bodega Norte,2025-01-31 07:16:00,2025-01-31 09:40:00
+10067,Recepción Factura,2,Variant 2,Contabilidad,2025-02-01 23:40:00,2025-02-02 00:32:00
+10067,Validación Factura,2,Variant 2,Analista Finanzas,2025-02-02 02:32:00,2025-02-02 04:42:00
+10067,Pago Proveedor,2,Variant 2,Tesorería,2025-02-02 12:42:00,2025-02-02 12:53:00
+10067,Cerrar Orden,2,Variant 2,ERP Bot,2025-02-03 18:53:00,2025-02-03 18:53:00
+10068,Solicitud de Compra,3,Variant 3,Solicitante B,2025-05-02 23:00:00,2025-05-02 23:00:00
+10068,Aprobación Jefe,3,Variant 3,Jefe Operaciones,2025-05-04 00:00:00,2025-05-04 00:43:00
+10068,Aprobación Jefe,3,Variant 3,Jefe Operaciones,2025-05-04 21:43:00,2025-05-05 00:16:00
+10068,Cotización,3,Variant 3,Comprador Senior,2025-05-05 19:16:00,2025-05-05 21:42:00
+10068,Seleccionar Proveedor,3,Variant 3,Comprador Senior,2025-05-06 20:42:00,2025-05-06 20:48:00
+10068,Emitir Orden de Compra,3,Variant 3,ERP Bot,2025-05-08 15:48:00,2025-05-08 15:48:00
+10068,Recepción Material,3,Variant 3,Bodega Sur,2025-05-10 04:48:00,2025-05-10 06:36:00
+10068,Recepción Factura,3,Variant 3,Contabilidad,2025-05-11 22:36:00,2025-05-12 01:34:00
+10068,Validación Factura,3,Variant 3,Supervisor Finanzas,2025-05-13 07:34:00,2025-05-13 10:08:00
+10068,Pago Proveedor,3,Variant 3,Tesorería,2025-05-14 23:08:00,2025-05-15 01:57:00
+10068,Cerrar Orden,3,Variant 3,ERP Bot,2025-05-16 23:57:00,2025-05-16 23:57:00
+10069,Solicitud de Compra,2,Variant 2,Solicitante A,2025-03-23 08:00:00,2025-03-23 08:00:00
+10069,Aprobación Jefe,2,Variant 2,Jefe Compras,2025-03-23 23:00:00,2025-03-24 01:56:00
+10069,Cotización,2,Variant 2,Analista Compras,2025-03-25 21:56:00,2025-03-26 00:24:00
+10069,Seleccionar Proveedor,2,Variant 2,Comprador Senior,2025-03-26 01:24:00,2025-03-26 02:14:00
+10069,Emitir Orden de Compra,2,Variant 2,Analista Compras,2025-03-26 22:14:00,2025-03-26 22:14:00
+10069,Recepción Material,2,Variant 2,Bodega Norte,2025-03-28 00:14:00,2025-03-28 00:54:00
+10069,Recepción Factura,2,Variant 2,Contabilidad,2025-03-29 08:54:00,2025-03-29 10:41:00
+10069,Validación Factura,2,Variant 2,Analista Finanzas,2025-03-31 07:41:00,2025-03-31 07:58:00
+10069,Pago Proveedor,2,Variant 2,Tesorería,2025-03-31 20:58:00,2025-03-31 23:12:00
+10069,Cerrar Orden,2,Variant 2,ERP Bot,2025-04-02 17:12:00,2025-04-02 17:12:00
+10070,Solicitud de Compra,2,Variant 2,Solicitante B,2025-04-29 18:00:00,2025-04-29 18:00:00
+10070,Aprobación Jefe,2,Variant 2,Jefe Operaciones,2025-04-30 16:00:00,2025-04-30 18:21:00
+10070,Cotización,2,Variant 2,Analista Compras,2025-05-02 00:21:00,2025-05-02 02:59:00
+10070,Seleccionar Proveedor,2,Variant 2,Comprador Senior,2025-05-02 19:59:00,2025-05-02 21:04:00
+10070,Emitir Orden de Compra,2,Variant 2,Analista Compras,2025-05-03 11:04:00,2025-05-03 11:04:00
+10070,Recepción Material,2,Variant 2,Bodega Norte,2025-05-05 08:04:00,2025-05-05 09:19:00
+10070,Recepción Factura,2,Variant 2,Contabilidad,2025-05-07 06:19:00,2025-05-07 09:17:00
+10070,Validación Factura,2,Variant 2,Supervisor Finanzas,2025-05-08 15:17:00,2025-05-08 16:40:00
+10070,Pago Proveedor,2,Variant 2,Tesorería,2025-05-10 14:40:00,2025-05-10 17:05:00
+10070,Cerrar Orden,2,Variant 2,ERP Bot,2025-05-11 11:05:00,2025-05-11 11:05:00
+10071,Solicitud de Compra,2,Variant 2,Solicitante A,2025-02-22 06:00:00,2025-02-22 06:00:00
+10071,Aprobación Jefe,2,Variant 2,Jefe Operaciones,2025-02-22 08:00:00,2025-02-22 09:16:00
+10071,Cotización,2,Variant 2,Comprador Senior,2025-02-23 07:16:00,2025-02-23 07:38:00
+10071,Seleccionar Proveedor,2,Variant 2,Comprador Senior,2025-02-23 23:38:00,2025-02-24 02:27:00
+10071,Emitir Orden de Compra,2,Variant 2,ERP Bot,2025-02-24 15:27:00,2025-02-24 15:27:00
+10071,Recepción Material,2,Variant 2,Bodega Sur,2025-02-25 08:27:00,2025-02-25 10:46:00
+10071,Recepción Factura,2,Variant 2,Contabilidad,2025-02-25 16:46:00,2025-02-25 17:23:00
+10071,Validación Factura,2,Variant 2,Analista Finanzas,2025-02-25 20:23:00,2025-02-25 21:27:00
+10071,Pago Proveedor,2,Variant 2,Tesorería,2025-02-26 11:27:00,2025-02-26 14:12:00
+10071,Cerrar Orden,2,Variant 2,ERP Bot,2025-02-26 20:12:00,2025-02-26 20:12:00
+10072,Solicitud de Compra,2,Variant 2,Solicitante A,2025-01-19 08:00:00,2025-01-19 08:00:00
+10072,Aprobación Jefe,2,Variant 2,Jefe Operaciones,2025-01-21 01:00:00,2025-01-21 02:46:00
+10072,Cotización,2,Variant 2,Analista Compras,2025-01-22 19:46:00,2025-01-22 21:50:00
+10072,Seleccionar Proveedor,2,Variant 2,Comprador Senior,2025-01-23 17:50:00,2025-01-23 19:05:00
+10072,Emitir Orden de Compra,2,Variant 2,ERP Bot,2025-01-25 12:05:00,2025-01-25 12:05:00
+10072,Recepción Material,2,Variant 2,Bodega Norte,2025-01-27 05:05:00,2025-01-27 05:29:00
+10072,Recepción Factura,2,Variant 2,Contabilidad,2025-01-29 04:29:00,2025-01-29 06:47:00
+10072,Validación Factura,2,Variant 2,Analista Finanzas,2025-01-30 08:47:00,2025-01-30 09:33:00
+10072,Pago Proveedor,2,Variant 2,Tesorería,2025-01-31 10:33:00,2025-01-31 10:44:00
+10072,Cerrar Orden,2,Variant 2,ERP Bot,2025-01-31 21:44:00,2025-01-31 21:44:00
+10073,Solicitud de Compra,1,Variant 1,Solicitante B,2025-01-16 05:00:00,2025-01-16 05:00:00
+10073,Aprobación Jefe,1,Variant 1,Jefe Operaciones,2025-01-17 22:00:00,2025-01-17 23:58:00
+10073,Cotización,1,Variant 1,Comprador Senior,2025-01-19 07:58:00,2025-01-19 08:34:00
+10073,Seleccionar Proveedor,1,Variant 1,Comprador Senior,2025-01-19 20:34:00,2025-01-19 21:45:00
+10073,Cotización,1,Variant 1,Comprador Senior,2025-01-20 07:45:00,2025-01-20 09:11:00
+10073,Emitir Orden de Compra,1,Variant 1,Analista Compras,2025-01-22 02:11:00,2025-01-22 02:11:00
+10073,Recepción Material,1,Variant 1,Bodega Sur,2025-01-22 02:11:00,2025-01-22 03:00:00
+10073,Recepción Factura,1,Variant 1,Contabilidad,2025-01-23 15:00:00,2025-01-23 16:17:00
+10073,Validación Factura,1,Variant 1,Supervisor Finanzas,2025-01-25 07:17:00,2025-01-25 08:03:00
+10073,Pago Proveedor,1,Variant 1,Tesorería,2025-01-26 16:03:00,2025-01-26 17:54:00
+10073,Cerrar Orden,1,Variant 1,ERP Bot,2025-01-26 22:54:00,2025-01-26 22:54:00
+10074,Solicitud de Compra,2,Variant 2,Solicitante A,2025-02-12 23:00:00,2025-02-12 23:00:00
+10074,Aprobación Jefe,2,Variant 2,Jefe Compras,2025-02-13 23:00:00,2025-02-14 00:08:00
+10074,Cotización,2,Variant 2,Comprador Senior,2025-02-16 00:08:00,2025-02-16 02:04:00
+10074,Seleccionar Proveedor,2,Variant 2,Comprador Senior,2025-02-16 21:04:00,2025-02-16 22:30:00
+10074,Emitir Orden de Compra,2,Variant 2,Analista Compras,2025-02-17 14:30:00,2025-02-17 14:30:00
+10074,Recepción Material,2,Variant 2,Bodega Norte,2025-02-18 05:30:00,2025-02-18 08:29:00
+10074,Recepción Factura,2,Variant 2,Contabilidad,2025-02-18 15:29:00,2025-02-18 18:21:00
+10074,Validación Factura,2,Variant 2,Supervisor Finanzas,2025-02-19 04:21:00,2025-02-19 05:41:00
+10074,Pago Proveedor,2,Variant 2,Tesorería,2025-02-20 13:41:00,2025-02-20 16:38:00
+10074,Cerrar Orden,2,Variant 2,ERP Bot,2025-02-22 12:38:00,2025-02-22 12:38:00
+10075,Solicitud de Compra,2,Variant 2,Solicitante A,2025-01-30 22:00:00,2025-01-30 22:00:00
+10075,Aprobación Jefe,2,Variant 2,Jefe Operaciones,2025-01-31 07:00:00,2025-01-31 09:04:00
+10075,Cotización,2,Variant 2,Comprador Senior,2025-02-01 08:04:00,2025-02-01 10:41:00
+10075,Seleccionar Proveedor,2,Variant 2,Comprador Senior,2025-02-02 16:41:00,2025-02-02 19:03:00
+10075,Emitir Orden de Compra,2,Variant 2,ERP Bot,2025-02-04 19:03:00,2025-02-04 19:03:00
+10075,Recepción Material,2,Variant 2,Bodega Norte,2025-02-06 19:03:00,2025-02-06 21:59:00
+10075,Recepción Factura,2,Variant 2,Contabilidad,2025-02-08 01:59:00,2025-02-08 04:15:00
+10075,Validación Factura,2,Variant 2,Analista Finanzas,2025-02-09 16:15:00,2025-02-09 16:36:00
+10075,Pago Proveedor,2,Variant 2,Tesorería,2025-02-11 03:36:00,2025-02-11 03:53:00
+10075,Cerrar Orden,2,Variant 2,ERP Bot,2025-02-12 15:53:00,2025-02-12 15:53:00
+10076,Solicitud de Compra,2,Variant 2,Solicitante B,2025-03-30 21:00:00,2025-03-30 21:00:00
+10076,Aprobación Jefe,2,Variant 2,Jefe Operaciones,2025-04-01 05:00:00,2025-04-01 05:25:00
+10076,Cotización,2,Variant 2,Analista Compras,2025-04-02 10:25:00,2025-04-02 10:41:00
+10076,Seleccionar Proveedor,2,Variant 2,Comprador Senior,2025-04-03 12:41:00,2025-04-03 14:54:00
+10076,Emitir Orden de Compra,2,Variant 2,ERP Bot,2025-04-05 02:54:00,2025-04-05 02:54:00
+10076,Recepción Material,2,Variant 2,Bodega Sur,2025-04-06 07:54:00,2025-04-06 10:19:00
+10076,Recepción Factura,2,Variant 2,Contabilidad,2025-04-07 11:19:00,2025-04-07 11:26:00
+10076,Validación Factura,2,Variant 2,Analista Finanzas,2025-04-09 10:26:00,2025-04-09 10:28:00
+10076,Pago Proveedor,2,Variant 2,Tesorería,2025-04-09 14:28:00,2025-04-09 16:58:00
+10076,Cerrar Orden,2,Variant 2,ERP Bot,2025-04-10 19:58:00,2025-04-10 19:58:00
+10077,Solicitud de Compra,2,Variant 2,Solicitante B,2025-04-26 12:00:00,2025-04-26 12:00:00
+10077,Aprobación Jefe,2,Variant 2,Jefe Operaciones,2025-04-27 06:00:00,2025-04-27 06:10:00
+10077,Cotización,2,Variant 2,Comprador Senior,2025-04-27 14:10:00,2025-04-27 14:58:00
+10077,Seleccionar Proveedor,2,Variant 2,Comprador Senior,2025-04-28 14:58:00,2025-04-28 16:35:00
+10077,Emitir Orden de Compra,2,Variant 2,Analista Compras,2025-04-29 16:35:00,2025-04-29 16:35:00
+10077,Recepción Material,2,Variant 2,Bodega Norte,2025-05-01 11:35:00,2025-05-01 11:57:00
+10077,Recepción Factura,2,Variant 2,Contabilidad,2025-05-02 09:57:00,2025-05-02 12:46:00
+10077,Validación Factura,2,Variant 2,Supervisor Finanzas,2025-05-03 22:46:00,2025-05-03 23:33:00
+10077,Pago Proveedor,2,Variant 2,Tesorería,2025-05-04 07:33:00,2025-05-04 09:50:00
+10077,Cerrar Orden,2,Variant 2,ERP Bot,2025-05-04 09:50:00,2025-05-04 09:50:00
+10078,Solicitud de Compra,2,Variant 2,Solicitante B,2025-02-26 18:00:00,2025-02-26 18:00:00
+10078,Aprobación Jefe,2,Variant 2,Jefe Operaciones,2025-02-27 09:00:00,2025-02-27 10:00:00
+10078,Cotización,2,Variant 2,Comprador Senior,2025-02-27 19:00:00,2025-02-27 20:30:00
+10078,Seleccionar Proveedor,2,Variant 2,Comprador Senior,2025-03-01 18:30:00,2025-03-01 19:20:00
+10078,Emitir Orden de Compra,2,Variant 2,Analista Compras,2025-03-01 21:20:00,2025-03-01 21:20:00
+10078,Recepción Material,2,Variant 2,Bodega Norte,2025-03-01 22:20:00,2025-03-02 00:59:00
+10078,Recepción Factura,2,Variant 2,Contabilidad,2025-03-02 04:59:00,2025-03-02 05:53:00
+10078,Validación Factura,2,Variant 2,Supervisor Finanzas,2025-03-02 07:53:00,2025-03-02 10:27:00
+10078,Pago Proveedor,2,Variant 2,Tesorería,2025-03-04 05:27:00,2025-03-04 08:02:00
+10078,Cerrar Orden,2,Variant 2,ERP Bot,2025-03-04 23:02:00,2025-03-04 23:02:00
+10079,Solicitud de Compra,2,Variant 2,Solicitante A,2025-04-22 11:00:00,2025-04-22 11:00:00
+10079,Aprobación Jefe,2,Variant 2,Jefe Compras,2025-04-23 05:00:00,2025-04-23 07:10:00
+10079,Cotización,2,Variant 2,Comprador Senior,2025-04-24 03:10:00,2025-04-24 05:39:00
+10079,Seleccionar Proveedor,2,Variant 2,Comprador Senior,2025-04-25 00:39:00,2025-04-25 01:41:00
+10079,Emitir Orden de Compra,2,Variant 2,ERP Bot,2025-04-26 19:41:00,2025-04-26 19:41:00
+10079,Recepción Material,2,Variant 2,Bodega Sur,2025-04-27 14:41:00,2025-04-27 16:28:00
+10079,Recepción Factura,2,Variant 2,Contabilidad,2025-04-29 03:28:00,2025-04-29 03:45:00
+10079,Validación Factura,2,Variant 2,Supervisor Finanzas,2025-04-30 22:45:00,2025-05-01 01:27:00
+10079,Pago Proveedor,2,Variant 2,Tesorería,2025-05-02 08:27:00,2025-05-02 10:51:00
+10079,Cerrar Orden,2,Variant 2,ERP Bot,2025-05-03 08:51:00,2025-05-03 08:51:00
+10080,Solicitud de Compra,2,Variant 2,Solicitante B,2025-01-22 03:00:00,2025-01-22 03:00:00
+10080,Aprobación Jefe,2,Variant 2,Jefe Operaciones,2025-01-24 03:00:00,2025-01-24 03:49:00
+10080,Cotización,2,Variant 2,Comprador Senior,2025-01-24 17:49:00,2025-01-24 18:52:00
+10080,Seleccionar Proveedor,2,Variant 2,Comprador Senior,2025-01-25 23:52:00,2025-01-26 00:30:00
+10080,Emitir Orden de Compra,2,Variant 2,Analista Compras,2025-01-27 11:30:00,2025-01-27 11:30:00
+10080,Recepción Material,2,Variant 2,Bodega Norte,2025-01-28 22:30:00,2025-01-29 00:18:00
+10080,Recepción Factura,2,Variant 2,Contabilidad,2025-01-29 15:18:00,2025-01-29 16:59:00
+10080,Validación Factura,2,Variant 2,Analista Finanzas,2025-01-30 13:59:00,2025-01-30 14:53:00
+10080,Pago Proveedor,2,Variant 2,Tesorería,2025-01-31 13:53:00,2025-01-31 15:50:00
+10080,Cerrar Orden,2,Variant 2,ERP Bot,2025-02-02 01:50:00,2025-02-02 01:50:00
+10081,Solicitud de Compra,3,Variant 3,Solicitante A,2025-01-07 12:00:00,2025-01-07 12:00:00
+10081,Aprobación Jefe,3,Variant 3,Jefe Compras,2025-01-09 10:00:00,2025-01-09 12:32:00
+10081,Aprobación Jefe,3,Variant 3,Jefe Operaciones,2025-01-10 01:32:00,2025-01-10 03:36:00
+10081,Cotización,3,Variant 3,Analista Compras,2025-01-10 03:36:00,2025-01-10 04:55:00
+10081,Seleccionar Proveedor,3,Variant 3,Comprador Senior,2025-01-12 03:55:00,2025-01-12 04:45:00
+10081,Emitir Orden de Compra,3,Variant 3,Analista Compras,2025-01-14 03:45:00,2025-01-14 03:45:00
+10081,Recepción Material,3,Variant 3,Bodega Norte,2025-01-15 23:45:00,2025-01-16 00:49:00
+10081,Recepción Factura,3,Variant 3,Contabilidad,2025-01-16 15:49:00,2025-01-16 17:32:00
+10081,Validación Factura,3,Variant 3,Supervisor Finanzas,2025-01-17 17:32:00,2025-01-17 18:46:00
+10081,Pago Proveedor,3,Variant 3,Tesorería,2025-01-19 11:46:00,2025-01-19 14:04:00
+10081,Cerrar Orden,3,Variant 3,ERP Bot,2025-01-20 09:04:00,2025-01-20 09:04:00
+10082,Solicitud de Compra,2,Variant 2,Solicitante B,2025-04-16 06:00:00,2025-04-16 06:00:00
+10082,Aprobación Jefe,2,Variant 2,Jefe Operaciones,2025-04-16 19:00:00,2025-04-16 20:23:00
+10082,Cotización,2,Variant 2,Analista Compras,2025-04-17 22:23:00,2025-04-17 23:45:00
+10082,Seleccionar Proveedor,2,Variant 2,Comprador Senior,2025-04-18 13:45:00,2025-04-18 16:11:00
+10082,Emitir Orden de Compra,2,Variant 2,Analista Compras,2025-04-18 17:11:00,2025-04-18 17:11:00
+10082,Recepción Material,2,Variant 2,Bodega Sur,2025-04-20 06:11:00,2025-04-20 08:34:00
+10082,Recepción Factura,2,Variant 2,Contabilidad,2025-04-20 17:34:00,2025-04-20 18:51:00
+10082,Validación Factura,2,Variant 2,Supervisor Finanzas,2025-04-21 08:51:00,2025-04-21 10:17:00
+10082,Pago Proveedor,2,Variant 2,Tesorería,2025-04-22 01:17:00,2025-04-22 03:44:00
+10082,Cerrar Orden,2,Variant 2,ERP Bot,2025-04-23 14:44:00,2025-04-23 14:44:00
+10083,Solicitud de Compra,2,Variant 2,Solicitante B,2025-03-27 07:00:00,2025-03-27 07:00:00
+10083,Aprobación Jefe,2,Variant 2,Jefe Operaciones,2025-03-27 17:00:00,2025-03-27 18:59:00
+10083,Cotización,2,Variant 2,Comprador Senior,2025-03-28 02:59:00,2025-03-28 03:44:00
+10083,Seleccionar Proveedor,2,Variant 2,Comprador Senior,2025-03-29 13:44:00,2025-03-29 14:33:00
+10083,Emitir Orden de Compra,2,Variant 2,ERP Bot,2025-03-30 23:33:00,2025-03-30 23:33:00
+10083,Recepción Material,2,Variant 2,Bodega Norte,2025-04-01 17:33:00,2025-04-01 17:54:00
+10083,Recepción Factura,2,Variant 2,Contabilidad,2025-04-02 19:54:00,2025-04-02 19:57:00
+10083,Validación Factura,2,Variant 2,Analista Finanzas,2025-04-03 09:57:00,2025-04-03 12:40:00
+10083,Pago Proveedor,2,Variant 2,Tesorería,2025-04-03 12:40:00,2025-04-03 13:20:00
+10083,Cerrar Orden,2,Variant 2,ERP Bot,2025-04-04 21:20:00,2025-04-04 21:20:00
+10084,Solicitud de Compra,2,Variant 2,Solicitante B,2025-03-22 14:00:00,2025-03-22 14:00:00
+10084,Aprobación Jefe,2,Variant 2,Jefe Operaciones,2025-03-22 14:00:00,2025-03-22 14:06:00
+10084,Cotización,2,Variant 2,Comprador Senior,2025-03-22 15:06:00,2025-03-22 15:11:00
+10084,Seleccionar Proveedor,2,Variant 2,Comprador Senior,2025-03-23 09:11:00,2025-03-23 11:30:00
+10084,Emitir Orden de Compra,2,Variant 2,Analista Compras,2025-03-24 19:30:00,2025-03-24 19:30:00
+10084,Recepción Material,2,Variant 2,Bodega Norte,2025-03-25 01:30:00,2025-03-25 02:17:00
+10084,Recepción Factura,2,Variant 2,Contabilidad,2025-03-25 11:17:00,2025-03-25 13:33:00
+10084,Validación Factura,2,Variant 2,Supervisor Finanzas,2025-03-27 04:33:00,2025-03-27 05:24:00
+10084,Pago Proveedor,2,Variant 2,Tesorería,2025-03-27 22:24:00,2025-03-27 23:56:00
+10084,Cerrar Orden,2,Variant 2,ERP Bot,2025-03-28 04:56:00,2025-03-28 04:56:00
+10085,Solicitud de Compra,2,Variant 2,Solicitante B,2025-04-01 22:00:00,2025-04-01 22:00:00
+10085,Aprobación Jefe,2,Variant 2,Jefe Compras,2025-04-02 03:00:00,2025-04-02 05:57:00
+10085,Cotización,2,Variant 2,Comprador Senior,2025-04-03 06:57:00,2025-04-03 07:22:00
+10085,Seleccionar Proveedor,2,Variant 2,Comprador Senior,2025-04-04 18:22:00,2025-04-04 20:00:00
+10085,Emitir Orden de Compra,2,Variant 2,ERP Bot,2025-04-04 23:00:00,2025-04-04 23:00:00
+10085,Recepción Material,2,Variant 2,Bodega Sur,2025-04-05 04:00:00,2025-04-05 04:45:00
+10085,Recepción Factura,2,Variant 2,Contabilidad,2025-04-06 21:45:00,2025-04-06 23:38:00
+10085,Validación Factura,2,Variant 2,Analista Finanzas,2025-04-07 05:38:00,2025-04-07 08:04:00
+10085,Pago Proveedor,2,Variant 2,Tesorería,2025-04-07 21:04:00,2025-04-07 22:04:00
+10085,Cerrar Orden,2,Variant 2,ERP Bot,2025-04-08 15:04:00,2025-04-08 15:04:00
+10086,Solicitud de Compra,2,Variant 2,Solicitante A,2025-03-13 20:00:00,2025-03-13 20:00:00
+10086,Aprobación Jefe,2,Variant 2,Jefe Compras,2025-03-14 16:00:00,2025-03-14 16:47:00
+10086,Cotización,2,Variant 2,Analista Compras,2025-03-16 05:47:00,2025-03-16 06:42:00
+10086,Seleccionar Proveedor,2,Variant 2,Comprador Senior,2025-03-16 10:42:00,2025-03-16 12:25:00
+10086,Emitir Orden de Compra,2,Variant 2,ERP Bot,2025-03-16 22:25:00,2025-03-16 22:25:00
+10086,Recepción Material,2,Variant 2,Bodega Sur,2025-03-17 22:25:00,2025-03-18 00:52:00
+10086,Recepción Factura,2,Variant 2,Contabilidad,2025-03-20 00:52:00,2025-03-20 02:32:00
+10086,Validación Factura,2,Variant 2,Analista Finanzas,2025-03-22 00:32:00,2025-03-22 03:30:00
+10086,Pago Proveedor,2,Variant 2,Tesorería,2025-03-24 02:30:00,2025-03-24 04:40:00
+10086,Cerrar Orden,2,Variant 2,ERP Bot,2025-03-24 07:40:00,2025-03-24 07:40:00
+10087,Solicitud de Compra,2,Variant 2,Solicitante B,2025-04-11 23:00:00,2025-04-11 23:00:00
+10087,Aprobación Jefe,2,Variant 2,Jefe Operaciones,2025-04-12 00:00:00,2025-04-12 01:25:00
+10087,Cotización,2,Variant 2,Analista Compras,2025-04-13 08:25:00,2025-04-13 10:22:00
+10087,Seleccionar Proveedor,2,Variant 2,Comprador Senior,2025-04-14 21:22:00,2025-04-14 22:55:00
+10087,Emitir Orden de Compra,2,Variant 2,ERP Bot,2025-04-16 01:55:00,2025-04-16 01:55:00
+10087,Recepción Material,2,Variant 2,Bodega Sur,2025-04-17 14:55:00,2025-04-17 17:51:00
+10087,Recepción Factura,2,Variant 2,Contabilidad,2025-04-19 08:51:00,2025-04-19 09:14:00
+10087,Validación Factura,2,Variant 2,Analista Finanzas,2025-04-21 06:14:00,2025-04-21 07:19:00
+10087,Pago Proveedor,2,Variant 2,Tesorería,2025-04-22 00:19:00,2025-04-22 00:42:00
+10087,Cerrar Orden,2,Variant 2,ERP Bot,2025-04-23 00:42:00,2025-04-23 00:42:00
+10088,Solicitud de Compra,2,Variant 2,Solicitante B,2025-01-03 03:00:00,2025-01-03 03:00:00
+10088,Aprobación Jefe,2,Variant 2,Jefe Operaciones,2025-01-05 03:00:00,2025-01-05 04:34:00
+10088,Cotización,2,Variant 2,Analista Compras,2025-01-05 12:34:00,2025-01-05 13:02:00
+10088,Seleccionar Proveedor,2,Variant 2,Comprador Senior,2025-01-06 16:02:00,2025-01-06 16:51:00
+10088,Emitir Orden de Compra,2,Variant 2,Analista Compras,2025-01-08 03:51:00,2025-01-08 03:51:00
+10088,Recepción Material,2,Variant 2,Bodega Norte,2025-01-08 04:51:00,2025-01-08 05:19:00
+10088,Recepción Factura,2,Variant 2,Contabilidad,2025-01-09 16:19:00,2025-01-09 17:51:00
+10088,Validación Factura,2,Variant 2,Supervisor Finanzas,2025-01-11 07:51:00,2025-01-11 10:25:00
+10088,Pago Proveedor,2,Variant 2,Tesorería,2025-01-11 10:25:00,2025-01-11 12:05:00
+10088,Cerrar Orden,2,Variant 2,ERP Bot,2025-01-12 14:05:00,2025-01-12 14:05:00
+10089,Solicitud de Compra,2,Variant 2,Solicitante A,2025-02-03 20:00:00,2025-02-03 20:00:00
+10089,Aprobación Jefe,2,Variant 2,Jefe Compras,2025-02-04 20:00:00,2025-02-04 22:57:00
+10089,Cotización,2,Variant 2,Comprador Senior,2025-02-05 15:57:00,2025-02-05 16:34:00
+10089,Seleccionar Proveedor,2,Variant 2,Comprador Senior,2025-02-06 23:34:00,2025-02-07 00:44:00
+10089,Emitir Orden de Compra,2,Variant 2,ERP Bot,2025-02-07 04:44:00,2025-02-07 04:44:00
+10089,Recepción Material,2,Variant 2,Bodega Sur,2025-02-07 21:44:00,2025-02-07 23:37:00
+10089,Recepción Factura,2,Variant 2,Contabilidad,2025-02-09 05:37:00,2025-02-09 06:55:00
+10089,Validación Factura,2,Variant 2,Analista Finanzas,2025-02-09 22:55:00,2025-02-10 00:29:00
+10089,Pago Proveedor,2,Variant 2,Tesorería,2025-02-11 07:29:00,2025-02-11 10:11:00
+10089,Cerrar Orden,2,Variant 2,ERP Bot,2025-02-12 15:11:00,2025-02-12 15:11:00
+10090,Solicitud de Compra,5,Variant 5,Solicitante B,2025-04-20 23:00:00,2025-04-20 23:00:00
+10090,Aprobación Jefe,5,Variant 5,Jefe Operaciones,2025-04-22 03:00:00,2025-04-22 04:26:00
+10090,Aprobación Jefe,5,Variant 5,Jefe Compras,2025-04-23 21:26:00,2025-04-23 23:18:00
+10090,Cotización,5,Variant 5,Analista Compras,2025-04-24 19:18:00,2025-04-24 20:36:00
+10090,Cotización,5,Variant 5,Analista Compras,2025-04-25 16:36:00,2025-04-25 18:40:00
+10090,Seleccionar Proveedor,5,Variant 5,Comprador Senior,2025-04-26 14:40:00,2025-04-26 16:23:00
+10090,Emitir Orden de Compra,5,Variant 5,Analista Compras,2025-04-28 15:23:00,2025-04-28 15:23:00
+10090,Recepción Material,5,Variant 5,Bodega Sur,2025-04-29 06:23:00,2025-04-29 08:52:00
+10090,Recepción Factura,5,Variant 5,Contabilidad,2025-04-30 01:52:00,2025-04-30 03:30:00
+10090,Validación Factura,5,Variant 5,Analista Finanzas,2025-04-30 10:30:00,2025-04-30 12:05:00
+10090,Pago Proveedor,5,Variant 5,Tesorería,2025-05-01 22:05:00,2025-05-02 00:38:00
+10090,Cerrar Orden,5,Variant 5,ERP Bot,2025-05-03 19:38:00,2025-05-03 19:38:00
+10091,Solicitud de Compra,2,Variant 2,Solicitante A,2025-02-28 02:00:00,2025-02-28 02:00:00
+10091,Aprobación Jefe,2,Variant 2,Jefe Operaciones,2025-03-01 21:00:00,2025-03-01 22:46:00
+10091,Cotización,2,Variant 2,Comprador Senior,2025-03-03 14:46:00,2025-03-03 15:23:00
+10091,Seleccionar Proveedor,2,Variant 2,Comprador Senior,2025-03-04 07:23:00,2025-03-04 08:26:00
+10091,Emitir Orden de Compra,2,Variant 2,Analista Compras,2025-03-06 05:26:00,2025-03-06 05:26:00
+10091,Recepción Material,2,Variant 2,Bodega Sur,2025-03-06 09:26:00,2025-03-06 11:04:00
+10091,Recepción Factura,2,Variant 2,Contabilidad,2025-03-07 17:04:00,2025-03-07 19:39:00
+10091,Validación Factura,2,Variant 2,Supervisor Finanzas,2025-03-09 03:39:00,2025-03-09 05:57:00
+10091,Pago Proveedor,2,Variant 2,Tesorería,2025-03-09 07:57:00,2025-03-09 10:18:00
+10091,Cerrar Orden,2,Variant 2,ERP Bot,2025-03-11 06:18:00,2025-03-11 06:18:00
+10092,Solicitud de Compra,3,Variant 3,Solicitante A,2025-01-25 01:00:00,2025-01-25 01:00:00
+10092,Aprobación Jefe,3,Variant 3,Jefe Operaciones,2025-01-26 18:00:00,2025-01-26 20:26:00
+10092,Aprobación Jefe,3,Variant 3,Jefe Compras,2025-01-27 23:26:00,2025-01-28 00:52:00
+10092,Cotización,3,Variant 3,Comprador Senior,2025-01-28 06:52:00,2025-01-28 06:56:00
+10092,Seleccionar Proveedor,3,Variant 3,Comprador Senior,2025-01-29 14:56:00,2025-01-29 15:54:00
+10092,Emitir Orden de Compra,3,Variant 3,Analista Compras,2025-01-30 19:54:00,2025-01-30 19:54:00
+10092,Recepción Material,3,Variant 3,Bodega Norte,2025-02-01 00:54:00,2025-02-01 02:36:00
+10092,Recepción Factura,3,Variant 3,Contabilidad,2025-02-01 03:36:00,2025-02-01 05:06:00
+10092,Validación Factura,3,Variant 3,Supervisor Finanzas,2025-02-01 23:06:00,2025-02-01 23:34:00
+10092,Pago Proveedor,3,Variant 3,Tesorería,2025-02-02 06:34:00,2025-02-02 06:57:00
+10092,Cerrar Orden,3,Variant 3,ERP Bot,2025-02-03 04:57:00,2025-02-03 04:57:00
+10093,Solicitud de Compra,2,Variant 2,Solicitante A,2025-02-16 14:00:00,2025-02-16 14:00:00
+10093,Aprobación Jefe,2,Variant 2,Jefe Operaciones,2025-02-18 12:00:00,2025-02-18 13:54:00
+10093,Cotización,2,Variant 2,Comprador Senior,2025-02-18 17:54:00,2025-02-18 19:17:00
+10093,Seleccionar Proveedor,2,Variant 2,Comprador Senior,2025-02-20 16:17:00,2025-02-20 16:30:00
+10093,Emitir Orden de Compra,2,Variant 2,Analista Compras,2025-02-20 17:30:00,2025-02-20 17:30:00
+10093,Recepción Material,2,Variant 2,Bodega Norte,2025-02-20 23:30:00,2025-02-21 02:17:00
+10093,Recepción Factura,2,Variant 2,Contabilidad,2025-02-22 11:17:00,2025-02-22 12:21:00
+10093,Validación Factura,2,Variant 2,Supervisor Finanzas,2025-02-22 22:21:00,2025-02-23 00:44:00
+10093,Pago Proveedor,2,Variant 2,Tesorería,2025-02-24 03:44:00,2025-02-24 06:09:00
+10093,Cerrar Orden,2,Variant 2,ERP Bot,2025-02-24 20:09:00,2025-02-24 20:09:00
+10094,Solicitud de Compra,2,Variant 2,Solicitante A,2025-02-21 09:00:00,2025-02-21 09:00:00
+10094,Aprobación Jefe,2,Variant 2,Jefe Operaciones,2025-02-22 22:00:00,2025-02-22 23:57:00
+10094,Cotización,2,Variant 2,Analista Compras,2025-02-22 23:57:00,2025-02-23 01:38:00
+10094,Seleccionar Proveedor,2,Variant 2,Comprador Senior,2025-02-23 18:38:00,2025-02-23 19:32:00
+10094,Emitir Orden de Compra,2,Variant 2,ERP Bot,2025-02-25 07:32:00,2025-02-25 07:32:00
+10094,Recepción Material,2,Variant 2,Bodega Sur,2025-02-25 18:32:00,2025-02-25 20:51:00
+10094,Recepción Factura,2,Variant 2,Contabilidad,2025-02-26 08:51:00,2025-02-26 10:16:00
+10094,Validación Factura,2,Variant 2,Supervisor Finanzas,2025-02-27 02:16:00,2025-02-27 02:47:00
+10094,Pago Proveedor,2,Variant 2,Tesorería,2025-02-28 18:47:00,2025-02-28 21:04:00
+10094,Cerrar Orden,2,Variant 2,ERP Bot,2025-03-02 11:04:00,2025-03-02 11:04:00
+10095,Solicitud de Compra,2,Variant 2,Solicitante A,2025-04-21 13:00:00,2025-04-21 13:00:00
+10095,Aprobación Jefe,2,Variant 2,Jefe Operaciones,2025-04-23 10:00:00,2025-04-23 12:54:00
+10095,Cotización,2,Variant 2,Analista Compras,2025-04-25 01:54:00,2025-04-25 04:33:00
+10095,Seleccionar Proveedor,2,Variant 2,Comprador Senior,2025-04-25 12:33:00,2025-04-25 15:27:00
+10095,Emitir Orden de Compra,2,Variant 2,ERP Bot,2025-04-25 22:27:00,2025-04-25 22:27:00
+10095,Recepción Material,2,Variant 2,Bodega Norte,2025-04-26 05:27:00,2025-04-26 06:47:00
+10095,Recepción Factura,2,Variant 2,Contabilidad,2025-04-28 02:47:00,2025-04-28 04:24:00
+10095,Validación Factura,2,Variant 2,Supervisor Finanzas,2025-04-29 04:24:00,2025-04-29 06:36:00
+10095,Pago Proveedor,2,Variant 2,Tesorería,2025-04-29 14:36:00,2025-04-29 17:10:00
+10095,Cerrar Orden,2,Variant 2,ERP Bot,2025-04-30 20:10:00,2025-04-30 20:10:00
+10096,Solicitud de Compra,2,Variant 2,Solicitante A,2025-05-01 19:00:00,2025-05-01 19:00:00
+10096,Aprobación Jefe,2,Variant 2,Jefe Compras,2025-05-02 13:00:00,2025-05-02 15:07:00
+10096,Cotización,2,Variant 2,Comprador Senior,2025-05-03 11:07:00,2025-05-03 11:56:00
+10096,Seleccionar Proveedor,2,Variant 2,Comprador Senior,2025-05-03 14:56:00,2025-05-03 17:36:00
+10096,Emitir Orden de Compra,2,Variant 2,Analista Compras,2025-05-03 17:36:00,2025-05-03 17:36:00
+10096,Recepción Material,2,Variant 2,Bodega Sur,2025-05-04 05:36:00,2025-05-04 06:12:00
+10096,Recepción Factura,2,Variant 2,Contabilidad,2025-05-05 14:12:00,2025-05-05 16:37:00
+10096,Validación Factura,2,Variant 2,Supervisor Finanzas,2025-05-07 11:37:00,2025-05-07 13:23:00
+10096,Pago Proveedor,2,Variant 2,Tesorería,2025-05-09 10:23:00,2025-05-09 12:11:00
+10096,Cerrar Orden,2,Variant 2,ERP Bot,2025-05-10 19:11:00,2025-05-10 19:11:00
+10097,Solicitud de Compra,5,Variant 5,Solicitante B,2025-02-08 10:00:00,2025-02-08 10:00:00
+10097,Aprobación Jefe,5,Variant 5,Jefe Operaciones,2025-02-09 20:00:00,2025-02-09 20:59:00
+10097,Aprobación Jefe,5,Variant 5,Jefe Operaciones,2025-02-11 01:59:00,2025-02-11 02:44:00
+10097,Cotización,5,Variant 5,Analista Compras,2025-02-12 10:44:00,2025-02-12 13:06:00
+10097,Cotización,5,Variant 5,Comprador Senior,2025-02-12 20:06:00,2025-02-12 22:34:00
+10097,Seleccionar Proveedor,5,Variant 5,Comprador Senior,2025-02-13 21:34:00,2025-02-13 23:55:00
+10097,Emitir Orden de Compra,5,Variant 5,Analista Compras,2025-02-15 23:55:00,2025-02-15 23:55:00
+10097,Recepción Material,5,Variant 5,Bodega Sur,2025-02-16 12:55:00,2025-02-16 15:16:00
+10097,Recepción Factura,5,Variant 5,Contabilidad,2025-02-18 14:16:00,2025-02-18 14:44:00
+10097,Validación Factura,5,Variant 5,Supervisor Finanzas,2025-02-18 16:44:00,2025-02-18 18:02:00
+10097,Pago Proveedor,5,Variant 5,Tesorería,2025-02-19 16:02:00,2025-02-19 17:11:00
+10097,Cerrar Orden,5,Variant 5,ERP Bot,2025-02-20 21:11:00,2025-02-20 21:11:00
+10098,Solicitud de Compra,2,Variant 2,Solicitante B,2025-03-20 04:00:00,2025-03-20 04:00:00
+10098,Aprobación Jefe,2,Variant 2,Jefe Operaciones,2025-03-21 20:00:00,2025-03-21 22:38:00
+10098,Cotización,2,Variant 2,Analista Compras,2025-03-23 13:38:00,2025-03-23 14:22:00
+10098,Seleccionar Proveedor,2,Variant 2,Comprador Senior,2025-03-24 03:22:00,2025-03-24 04:16:00
+10098,Emitir Orden de Compra,2,Variant 2,Analista Compras,2025-03-25 16:16:00,2025-03-25 16:16:00
+10098,Recepción Material,2,Variant 2,Bodega Norte,2025-03-26 09:16:00,2025-03-26 11:34:00
+10098,Recepción Factura,2,Variant 2,Contabilidad,2025-03-28 08:34:00,2025-03-28 09:58:00
+10098,Validación Factura,2,Variant 2,Supervisor Finanzas,2025-03-29 21:58:00,2025-03-29 23:14:00
+10098,Pago Proveedor,2,Variant 2,Tesorería,2025-03-31 18:14:00,2025-03-31 20:27:00
+10098,Cerrar Orden,2,Variant 2,ERP Bot,2025-04-01 04:27:00,2025-04-01 04:27:00
+10099,Solicitud de Compra,2,Variant 2,Solicitante A,2025-01-20 04:00:00,2025-01-20 04:00:00
+10099,Aprobación Jefe,2,Variant 2,Jefe Operaciones,2025-01-20 13:00:00,2025-01-20 14:05:00
+10099,Cotización,2,Variant 2,Comprador Senior,2025-01-22 14:05:00,2025-01-22 15:10:00
+10099,Seleccionar Proveedor,2,Variant 2,Comprador Senior,2025-01-23 00:10:00,2025-01-23 02:17:00
+10099,Emitir Orden de Compra,2,Variant 2,Analista Compras,2025-01-24 18:17:00,2025-01-24 18:17:00
+10099,Recepción Material,2,Variant 2,Bodega Norte,2025-01-25 22:17:00,2025-01-25 23:55:00
+10099,Recepción Factura,2,Variant 2,Contabilidad,2025-01-26 04:55:00,2025-01-26 07:39:00
+10099,Validación Factura,2,Variant 2,Supervisor Finanzas,2025-01-28 06:39:00,2025-01-28 08:52:00
+10099,Pago Proveedor,2,Variant 2,Tesorería,2025-01-29 07:52:00,2025-01-29 10:51:00
+10099,Cerrar Orden,2,Variant 2,ERP Bot,2025-01-30 17:51:00,2025-01-30 17:51:00
+10100,Solicitud de Compra,2,Variant 2,Solicitante B,2025-01-15 06:00:00,2025-01-15 06:00:00
+10100,Aprobación Jefe,2,Variant 2,Jefe Operaciones,2025-01-17 00:00:00,2025-01-17 02:44:00
+10100,Cotización,2,Variant 2,Comprador Senior,2025-01-18 12:44:00,2025-01-18 13:02:00
+10100,Seleccionar Proveedor,2,Variant 2,Comprador Senior,2025-01-19 16:02:00,2025-01-19 16:59:00
+10100,Emitir Orden de Compra,2,Variant 2,Analista Compras,2025-01-20 23:59:00,2025-01-20 23:59:00
+10100,Recepción Material,2,Variant 2,Bodega Sur,2025-01-21 17:59:00,2025-01-21 19:23:00
+10100,Recepción Factura,2,Variant 2,Contabilidad,2025-01-23 07:23:00,2025-01-23 09:45:00
+10100,Validación Factura,2,Variant 2,Supervisor Finanzas,2025-01-24 16:45:00,2025-01-24 19:11:00
+10100,Pago Proveedor,2,Variant 2,Tesorería,2025-01-26 19:11:00,2025-01-26 22:07:00
+10100,Cerrar Orden,2,Variant 2,ERP Bot,2025-01-27 00:07:00,2025-01-27 00:07:00
+10101,Solicitud de Compra,4,Variant 4,Solicitante B,2025-04-30 18:00:00,2025-04-30 18:00:00
+10101,Aprobación Jefe,4,Variant 4,Jefe Operaciones,2025-04-30 18:00:00,2025-04-30 19:58:00
+10101,Cotización,4,Variant 4,Analista Compras,2025-05-02 15:58:00,2025-05-02 16:51:00
+10101,Seleccionar Proveedor,4,Variant 4,Comprador Senior,2025-05-03 11:51:00,2025-05-03 14:39:00
+10101,Emitir Orden de Compra,4,Variant 4,ERP Bot,2025-05-04 07:39:00,2025-05-04 07:39:00
+10101,Recepción Material,4,Variant 4,Bodega Sur,2025-05-05 06:39:00,2025-05-05 09:28:00
+10101,Recepción Factura,4,Variant 4,Contabilidad,2025-05-06 08:28:00,2025-05-06 08:51:00
+10101,Validación Factura,4,Variant 4,Supervisor Finanzas,2025-05-07 09:51:00,2025-05-07 10:06:00
+10101,Validación Factura,4,Variant 4,Analista Finanzas,2025-05-08 13:06:00,2025-05-08 14:07:00
+10101,Pago Proveedor,4,Variant 4,Tesorería,2025-05-08 14:07:00,2025-05-08 14:33:00
+10101,Cerrar Orden,4,Variant 4,ERP Bot,2025-05-09 20:33:00,2025-05-09 20:33:00
+10102,Solicitud de Compra,3,Variant 3,Solicitante B,2025-01-03 08:00:00,2025-01-03 08:00:00
+10102,Aprobación Jefe,3,Variant 3,Jefe Compras,2025-01-04 11:00:00,2025-01-04 11:32:00
+10102,Aprobación Jefe,3,Variant 3,Jefe Compras,2025-01-04 15:32:00,2025-01-04 17:36:00
+10102,Cotización,3,Variant 3,Analista Compras,2025-01-04 22:36:00,2025-01-05 00:16:00
+10102,Seleccionar Proveedor,3,Variant 3,Comprador Senior,2025-01-05 20:16:00,2025-01-05 20:44:00
+10102,Emitir Orden de Compra,3,Variant 3,ERP Bot,2025-01-06 15:44:00,2025-01-06 15:44:00
+10102,Recepción Material,3,Variant 3,Bodega Norte,2025-01-08 15:44:00,2025-01-08 17:23:00
+10102,Recepción Factura,3,Variant 3,Contabilidad,2025-01-10 12:23:00,2025-01-10 15:09:00
+10102,Validación Factura,3,Variant 3,Analista Finanzas,2025-01-12 00:09:00,2025-01-12 00:28:00
+10102,Pago Proveedor,3,Variant 3,Tesorería,2025-01-13 17:28:00,2025-01-13 20:06:00
+10102,Cerrar Orden,3,Variant 3,ERP Bot,2025-01-15 00:06:00,2025-01-15 00:06:00
+10103,Solicitud de Compra,2,Variant 2,Solicitante B,2025-02-24 23:00:00,2025-02-24 23:00:00
+10103,Aprobación Jefe,2,Variant 2,Jefe Compras,2025-02-25 04:00:00,2025-02-25 04:57:00
+10103,Cotización,2,Variant 2,Analista Compras,2025-02-27 04:57:00,2025-02-27 05:34:00
+10103,Seleccionar Proveedor,2,Variant 2,Comprador Senior,2025-03-01 03:34:00,2025-03-01 06:06:00
+10103,Emitir Orden de Compra,2,Variant 2,Analista Compras,2025-03-02 04:06:00,2025-03-02 04:06:00
+10103,Recepción Material,2,Variant 2,Bodega Norte,2025-03-02 12:06:00,2025-03-02 13:28:00
+10103,Recepción Factura,2,Variant 2,Contabilidad,2025-03-04 06:28:00,2025-03-04 07:40:00
+10103,Validación Factura,2,Variant 2,Supervisor Finanzas,2025-03-05 18:40:00,2025-03-05 19:45:00
+10103,Pago Proveedor,2,Variant 2,Tesorería,2025-03-05 20:45:00,2025-03-05 23:43:00
+10103,Cerrar Orden,2,Variant 2,ERP Bot,2025-03-06 12:43:00,2025-03-06 12:43:00
+10104,Solicitud de Compra,2,Variant 2,Solicitante B,2025-04-26 23:00:00,2025-04-26 23:00:00
+10104,Aprobación Jefe,2,Variant 2,Jefe Compras,2025-04-27 06:00:00,2025-04-27 07:40:00
+10104,Cotización,2,Variant 2,Analista Compras,2025-04-28 23:40:00,2025-04-29 01:49:00
+10104,Seleccionar Proveedor,2,Variant 2,Comprador Senior,2025-04-29 01:49:00,2025-04-29 04:06:00
+10104,Emitir Orden de Compra,2,Variant 2,ERP Bot,2025-04-30 00:06:00,2025-04-30 00:06:00
+10104,Recepción Material,2,Variant 2,Bodega Sur,2025-05-01 12:06:00,2025-05-01 13:47:00
+10104,Recepción Factura,2,Variant 2,Contabilidad,2025-05-02 23:47:00,2025-05-03 01:22:00
+10104,Validación Factura,2,Variant 2,Analista Finanzas,2025-05-03 05:22:00,2025-05-03 07:24:00
+10104,Pago Proveedor,2,Variant 2,Tesorería,2025-05-03 11:24:00,2025-05-03 13:56:00
+10104,Cerrar Orden,2,Variant 2,ERP Bot,2025-05-04 05:56:00,2025-05-04 05:56:00
+10105,Solicitud de Compra,5,Variant 5,Solicitante B,2025-03-08 02:00:00,2025-03-08 02:00:00
+10105,Aprobación Jefe,5,Variant 5,Jefe Operaciones,2025-03-09 22:00:00,2025-03-09 23:50:00
+10105,Aprobación Jefe,5,Variant 5,Jefe Compras,2025-03-11 15:50:00,2025-03-11 16:13:00
+10105,Cotización,5,Variant 5,Comprador Senior,2025-03-11 21:13:00,2025-03-11 22:26:00
+10105,Cotización,5,Variant 5,Analista Compras,2025-03-13 06:26:00,2025-03-13 06:48:00
+10105,Seleccionar Proveedor,5,Variant 5,Comprador Senior,2025-03-14 16:48:00,2025-03-14 17:29:00
+10105,Emitir Orden de Compra,5,Variant 5,ERP Bot,2025-03-15 18:29:00,2025-03-15 18:29:00
+10105,Recepción Material,5,Variant 5,Bodega Sur,2025-03-17 14:29:00,2025-03-17 15:50:00
+10105,Recepción Factura,5,Variant 5,Contabilidad,2025-03-17 18:50:00,2025-03-17 19:53:00
+10105,Validación Factura,5,Variant 5,Analista Finanzas,2025-03-18 22:53:00,2025-03-18 23:17:00
+10105,Pago Proveedor,5,Variant 5,Tesorería,2025-03-20 14:17:00,2025-03-20 16:15:00
+10105,Cerrar Orden,5,Variant 5,ERP Bot,2025-03-21 11:15:00,2025-03-21 11:15:00
+10106,Solicitud de Compra,3,Variant 3,Solicitante B,2025-01-23 15:00:00,2025-01-23 15:00:00
+10106,Aprobación Jefe,3,Variant 3,Jefe Operaciones,2025-01-25 00:00:00,2025-01-25 02:15:00
+10106,Aprobación Jefe,3,Variant 3,Jefe Compras,2025-01-26 01:15:00,2025-01-26 01:59:00
+10106,Cotización,3,Variant 3,Analista Compras,2025-01-27 23:59:00,2025-01-28 01:09:00
+10106,Seleccionar Proveedor,3,Variant 3,Comprador Senior,2025-01-28 22:09:00,2025-01-28 22:18:00
+10106,Emitir Orden de Compra,3,Variant 3,ERP Bot,2025-01-29 15:18:00,2025-01-29 15:18:00
+10106,Recepción Material,3,Variant 3,Bodega Norte,2025-01-31 12:18:00,2025-01-31 13:27:00
+10106,Recepción Factura,3,Variant 3,Contabilidad,2025-02-01 18:27:00,2025-02-01 20:36:00
+10106,Validación Factura,3,Variant 3,Analista Finanzas,2025-02-03 03:36:00,2025-02-03 03:52:00
+10106,Pago Proveedor,3,Variant 3,Tesorería,2025-02-03 13:52:00,2025-02-03 15:28:00
+10106,Cerrar Orden,3,Variant 3,ERP Bot,2025-02-03 21:28:00,2025-02-03 21:28:00
+10107,Solicitud de Compra,4,Variant 4,Solicitante A,2025-04-22 08:00:00,2025-04-22 08:00:00
+10107,Aprobación Jefe,4,Variant 4,Jefe Operaciones,2025-04-23 14:00:00,2025-04-23 14:13:00
+10107,Cotización,4,Variant 4,Analista Compras,2025-04-23 23:13:00,2025-04-24 00:53:00
+10107,Seleccionar Proveedor,4,Variant 4,Comprador Senior,2025-04-25 11:53:00,2025-04-25 12:04:00
+10107,Emitir Orden de Compra,4,Variant 4,Analista Compras,2025-04-26 02:04:00,2025-04-26 02:04:00
+10107,Recepción Material,4,Variant 4,Bodega Sur,2025-04-27 04:04:00,2025-04-27 05:09:00
+10107,Recepción Factura,4,Variant 4,Contabilidad,2025-04-27 09:09:00,2025-04-27 10:20:00
+10107,Validación Factura,4,Variant 4,Analista Finanzas,2025-04-28 18:20:00,2025-04-28 18:52:00
+10107,Validación Factura,4,Variant 4,Analista Finanzas,2025-04-29 08:52:00,2025-04-29 09:39:00
+10107,Pago Proveedor,4,Variant 4,Tesorería,2025-04-29 13:39:00,2025-04-29 15:23:00
+10107,Cerrar Orden,4,Variant 4,ERP Bot,2025-04-30 09:23:00,2025-04-30 09:23:00
+10108,Solicitud de Compra,4,Variant 4,Solicitante B,2025-01-28 02:00:00,2025-01-28 02:00:00
+10108,Aprobación Jefe,4,Variant 4,Jefe Operaciones,2025-01-28 17:00:00,2025-01-28 19:41:00
+10108,Cotización,4,Variant 4,Comprador Senior,2025-01-30 08:41:00,2025-01-30 10:17:00
+10108,Seleccionar Proveedor,4,Variant 4,Comprador Senior,2025-02-01 08:17:00,2025-02-01 09:09:00
+10108,Emitir Orden de Compra,4,Variant 4,ERP Bot,2025-02-01 18:09:00,2025-02-01 18:09:00
+10108,Recepción Material,4,Variant 4,Bodega Norte,2025-02-01 19:09:00,2025-02-01 20:55:00
+10108,Recepción Factura,4,Variant 4,Contabilidad,2025-02-02 18:55:00,2025-02-02 21:15:00
+10108,Validación Factura,4,Variant 4,Supervisor Finanzas,2025-02-02 21:15:00,2025-02-02 22:42:00
+10108,Validación Factura,4,Variant 4,Analista Finanzas,2025-02-03 04:42:00,2025-02-03 06:02:00
+10108,Pago Proveedor,4,Variant 4,Tesorería,2025-02-03 21:02:00,2025-02-03 23:19:00
+10108,Cerrar Orden,4,Variant 4,ERP Bot,2025-02-05 06:19:00,2025-02-05 06:19:00
+10109,Solicitud de Compra,2,Variant 2,Solicitante B,2025-01-07 22:00:00,2025-01-07 22:00:00
+10109,Aprobación Jefe,2,Variant 2,Jefe Compras,2025-01-09 03:00:00,2025-01-09 04:37:00
+10109,Cotización,2,Variant 2,Analista Compras,2025-01-09 10:37:00,2025-01-09 13:07:00
+10109,Seleccionar Proveedor,2,Variant 2,Comprador Senior,2025-01-10 14:07:00,2025-01-10 16:52:00
+10109,Emitir Orden de Compra,2,Variant 2,ERP Bot,2025-01-12 05:52:00,2025-01-12 05:52:00
+10109,Recepción Material,2,Variant 2,Bodega Norte,2025-01-13 23:52:00,2025-01-14 01:45:00
+10109,Recepción Factura,2,Variant 2,Contabilidad,2025-01-14 19:45:00,2025-01-14 20:47:00
+10109,Validación Factura,2,Variant 2,Supervisor Finanzas,2025-01-15 21:47:00,2025-01-15 23:09:00
+10109,Pago Proveedor,2,Variant 2,Tesorería,2025-01-17 03:09:00,2025-01-17 04:32:00
+10109,Cerrar Orden,2,Variant 2,ERP Bot,2025-01-17 18:32:00,2025-01-17 18:32:00
+10110,Solicitud de Compra,2,Variant 2,Solicitante A,2025-01-15 17:00:00,2025-01-15 17:00:00
+10110,Aprobación Jefe,2,Variant 2,Jefe Operaciones,2025-01-16 21:00:00,2025-01-16 21:44:00
+10110,Cotización,2,Variant 2,Analista Compras,2025-01-17 23:44:00,2025-01-18 01:06:00
+10110,Seleccionar Proveedor,2,Variant 2,Comprador Senior,2025-01-18 23:06:00,2025-01-19 01:25:00
+10110,Emitir Orden de Compra,2,Variant 2,Analista Compras,2025-01-20 05:25:00,2025-01-20 05:25:00
+10110,Recepción Material,2,Variant 2,Bodega Norte,2025-01-20 21:25:00,2025-01-20 23:25:00
+10110,Recepción Factura,2,Variant 2,Contabilidad,2025-01-21 09:25:00,2025-01-21 09:50:00
+10110,Validación Factura,2,Variant 2,Analista Finanzas,2025-01-22 23:50:00,2025-01-23 02:50:00
+10110,Pago Proveedor,2,Variant 2,Tesorería,2025-01-23 22:50:00,2025-01-23 23:47:00
+10110,Cerrar Orden,2,Variant 2,ERP Bot,2025-01-24 04:47:00,2025-01-24 04:47:00
+10111,Solicitud de Compra,4,Variant 4,Solicitante A,2025-02-10 00:00:00,2025-02-10 00:00:00
+10111,Aprobación Jefe,4,Variant 4,Jefe Operaciones,2025-02-11 01:00:00,2025-02-11 01:09:00
+10111,Cotización,4,Variant 4,Analista Compras,2025-02-13 00:09:00,2025-02-13 02:33:00
+10111,Seleccionar Proveedor,4,Variant 4,Comprador Senior,2025-02-14 07:33:00,2025-02-14 07:59:00
+10111,Emitir Orden de Compra,4,Variant 4,ERP Bot,2025-02-14 15:59:00,2025-02-14 15:59:00
+10111,Recepción Material,4,Variant 4,Bodega Norte,2025-02-14 18:59:00,2025-02-14 19:04:00
+10111,Recepción Factura,4,Variant 4,Contabilidad,2025-02-15 07:04:00,2025-02-15 07:39:00
+10111,Validación Factura,4,Variant 4,Analista Finanzas,2025-02-17 02:39:00,2025-02-17 04:16:00
+10111,Validación Factura,4,Variant 4,Supervisor Finanzas,2025-02-18 17:16:00,2025-02-18 19:47:00
+10111,Pago Proveedor,4,Variant 4,Tesorería,2025-02-18 20:47:00,2025-02-18 21:08:00
+10111,Cerrar Orden,4,Variant 4,ERP Bot,2025-02-19 09:08:00,2025-02-19 09:08:00
+10112,Solicitud de Compra,2,Variant 2,Solicitante A,2025-04-16 05:00:00,2025-04-16 05:00:00
+10112,Aprobación Jefe,2,Variant 2,Jefe Compras,2025-04-17 10:00:00,2025-04-17 10:12:00
+10112,Cotización,2,Variant 2,Comprador Senior,2025-04-18 22:12:00,2025-04-18 22:57:00
+10112,Seleccionar Proveedor,2,Variant 2,Comprador Senior,2025-04-20 05:57:00,2025-04-20 07:40:00
+10112,Emitir Orden de Compra,2,Variant 2,Analista Compras,2025-04-21 07:40:00,2025-04-21 07:40:00
+10112,Recepción Material,2,Variant 2,Bodega Norte,2025-04-22 05:40:00,2025-04-22 06:26:00
+10112,Recepción Factura,2,Variant 2,Contabilidad,2025-04-22 23:26:00,2025-04-23 00:15:00
+10112,Validación Factura,2,Variant 2,Analista Finanzas,2025-04-23 09:15:00,2025-04-23 11:11:00
+10112,Pago Proveedor,2,Variant 2,Tesorería,2025-04-25 02:11:00,2025-04-25 04:50:00
+10112,Cerrar Orden,2,Variant 2,ERP Bot,2025-04-26 21:50:00,2025-04-26 21:50:00
+10113,Solicitud de Compra,2,Variant 2,Solicitante B,2025-01-14 01:00:00,2025-01-14 01:00:00
+10113,Aprobación Jefe,2,Variant 2,Jefe Compras,2025-01-15 03:00:00,2025-01-15 03:37:00
+10113,Cotización,2,Variant 2,Analista Compras,2025-01-16 12:37:00,2025-01-16 15:23:00
+10113,Seleccionar Proveedor,2,Variant 2,Comprador Senior,2025-01-18 01:23:00,2025-01-18 04:06:00
+10113,Emitir Orden de Compra,2,Variant 2,Analista Compras,2025-01-19 04:06:00,2025-01-19 04:06:00
+10113,Recepción Material,2,Variant 2,Bodega Sur,2025-01-20 14:06:00,2025-01-20 16:10:00
+10113,Recepción Factura,2,Variant 2,Contabilidad,2025-01-22 04:10:00,2025-01-22 05:40:00
+10113,Validación Factura,2,Variant 2,Analista Finanzas,2025-01-22 22:40:00,2025-01-23 00:21:00
+10113,Pago Proveedor,2,Variant 2,Tesorería,2025-01-23 20:21:00,2025-01-23 20:29:00
+10113,Cerrar Orden,2,Variant 2,ERP Bot,2025-01-23 21:29:00,2025-01-23 21:29:00
+10114,Solicitud de Compra,3,Variant 3,Solicitante A,2025-04-11 21:00:00,2025-04-11 21:00:00
+10114,Aprobación Jefe,3,Variant 3,Jefe Compras,2025-04-12 03:00:00,2025-04-12 03:42:00
+10114,Aprobación Jefe,3,Variant 3,Jefe Operaciones,2025-04-12 18:42:00,2025-04-12 21:32:00
+10114,Cotización,3,Variant 3,Analista Compras,2025-04-14 20:32:00,2025-04-14 22:50:00
+10114,Seleccionar Proveedor,3,Variant 3,Comprador Senior,2025-04-16 10:50:00,2025-04-16 11:48:00
+10114,Emitir Orden de Compra,3,Variant 3,ERP Bot,2025-04-17 09:48:00,2025-04-17 09:48:00
+10114,Recepción Material,3,Variant 3,Bodega Sur,2025-04-18 00:48:00,2025-04-18 01:35:00
+10114,Recepción Factura,3,Variant 3,Contabilidad,2025-04-18 23:35:00,2025-04-19 02:35:00
+10114,Validación Factura,3,Variant 3,Analista Finanzas,2025-04-20 14:35:00,2025-04-20 16:07:00
+10114,Pago Proveedor,3,Variant 3,Tesorería,2025-04-21 04:07:00,2025-04-21 06:33:00
+10114,Cerrar Orden,3,Variant 3,ERP Bot,2025-04-22 16:33:00,2025-04-22 16:33:00
+10115,Solicitud de Compra,1,Variant 1,Solicitante A,2025-03-20 22:00:00,2025-03-20 22:00:00
+10115,Aprobación Jefe,1,Variant 1,Jefe Compras,2025-03-22 04:00:00,2025-03-22 06:16:00
+10115,Cotización,1,Variant 1,Analista Compras,2025-03-23 21:16:00,2025-03-23 22:42:00
+10115,Seleccionar Proveedor,1,Variant 1,Comprador Senior,2025-03-24 19:42:00,2025-03-24 20:17:00
+10115,Cotización,1,Variant 1,Analista Compras,2025-03-24 23:17:00,2025-03-25 00:41:00
+10115,Emitir Orden de Compra,1,Variant 1,ERP Bot,2025-03-25 09:41:00,2025-03-25 09:41:00
+10115,Recepción Material,1,Variant 1,Bodega Sur,2025-03-26 18:41:00,2025-03-26 19:11:00
+10115,Recepción Factura,1,Variant 1,Contabilidad,2025-03-27 18:11:00,2025-03-27 18:31:00
+10115,Validación Factura,1,Variant 1,Supervisor Finanzas,2025-03-28 00:31:00,2025-03-28 03:03:00
+10115,Pago Proveedor,1,Variant 1,Tesorería,2025-03-28 23:03:00,2025-03-29 00:22:00
+10115,Cerrar Orden,1,Variant 1,ERP Bot,2025-03-29 10:22:00,2025-03-29 10:22:00
+10116,Solicitud de Compra,2,Variant 2,Solicitante B,2025-01-26 05:00:00,2025-01-26 05:00:00
+10116,Aprobación Jefe,2,Variant 2,Jefe Compras,2025-01-27 23:00:00,2025-01-27 23:59:00
+10116,Cotización,2,Variant 2,Comprador Senior,2025-01-28 18:59:00,2025-01-28 20:37:00
+10116,Seleccionar Proveedor,2,Variant 2,Comprador Senior,2025-01-29 07:37:00,2025-01-29 08:11:00
+10116,Emitir Orden de Compra,2,Variant 2,Analista Compras,2025-01-31 04:11:00,2025-01-31 04:11:00
+10116,Recepción Material,2,Variant 2,Bodega Norte,2025-01-31 06:11:00,2025-01-31 08:38:00
+10116,Recepción Factura,2,Variant 2,Contabilidad,2025-02-01 04:38:00,2025-02-01 07:14:00
+10116,Validación Factura,2,Variant 2,Analista Finanzas,2025-02-02 19:14:00,2025-02-02 21:59:00
+10116,Pago Proveedor,2,Variant 2,Tesorería,2025-02-03 06:59:00,2025-02-03 09:08:00
+10116,Cerrar Orden,2,Variant 2,ERP Bot,2025-02-05 08:08:00,2025-02-05 08:08:00
+10117,Solicitud de Compra,2,Variant 2,Solicitante B,2025-04-25 13:00:00,2025-04-25 13:00:00
+10117,Aprobación Jefe,2,Variant 2,Jefe Operaciones,2025-04-25 13:00:00,2025-04-25 14:56:00
+10117,Cotización,2,Variant 2,Analista Compras,2025-04-26 05:56:00,2025-04-26 06:51:00
+10117,Seleccionar Proveedor,2,Variant 2,Comprador Senior,2025-04-26 22:51:00,2025-04-27 00:22:00
+10117,Emitir Orden de Compra,2,Variant 2,ERP Bot,2025-04-28 22:22:00,2025-04-28 22:22:00
+10117,Recepción Material,2,Variant 2,Bodega Sur,2025-04-29 22:22:00,2025-04-29 22:36:00
+10117,Recepción Factura,2,Variant 2,Contabilidad,2025-04-30 08:36:00,2025-04-30 10:25:00
+10117,Validación Factura,2,Variant 2,Supervisor Finanzas,2025-05-01 10:25:00,2025-05-01 12:33:00
+10117,Pago Proveedor,2,Variant 2,Tesorería,2025-05-02 12:33:00,2025-05-02 14:54:00
+10117,Cerrar Orden,2,Variant 2,ERP Bot,2025-05-03 20:54:00,2025-05-03 20:54:00
+10118,Solicitud de Compra,1,Variant 1,Solicitante B,2025-02-08 09:00:00,2025-02-08 09:00:00
+10118,Aprobación Jefe,1,Variant 1,Jefe Compras,2025-02-08 15:00:00,2025-02-08 16:08:00
+10118,Cotización,1,Variant 1,Comprador Senior,2025-02-09 02:08:00,2025-02-09 03:37:00
+10118,Seleccionar Proveedor,1,Variant 1,Comprador Senior,2025-02-11 01:37:00,2025-02-11 02:20:00
+10118,Cotización,1,Variant 1,Comprador Senior,2025-02-11 07:20:00,2025-02-11 09:42:00
+10118,Emitir Orden de Compra,1,Variant 1,Analista Compras,2025-02-12 23:42:00,2025-02-12 23:42:00
+10118,Recepción Material,1,Variant 1,Bodega Norte,2025-02-14 02:42:00,2025-02-14 02:51:00
+10118,Recepción Factura,1,Variant 1,Contabilidad,2025-02-15 05:51:00,2025-02-15 08:28:00
+10118,Validación Factura,1,Variant 1,Supervisor Finanzas,2025-02-15 14:28:00,2025-02-15 14:43:00
+10118,Pago Proveedor,1,Variant 1,Tesorería,2025-02-16 02:43:00,2025-02-16 03:37:00
+10118,Cerrar Orden,1,Variant 1,ERP Bot,2025-02-17 23:37:00,2025-02-17 23:37:00
+10119,Solicitud de Compra,2,Variant 2,Solicitante B,2025-02-22 20:00:00,2025-02-22 20:00:00
+10119,Aprobación Jefe,2,Variant 2,Jefe Operaciones,2025-02-22 23:00:00,2025-02-22 23:41:00
+10119,Cotización,2,Variant 2,Analista Compras,2025-02-24 02:41:00,2025-02-24 02:43:00
+10119,Seleccionar Proveedor,2,Variant 2,Comprador Senior,2025-02-25 20:43:00,2025-02-25 22:00:00
+10119,Emitir Orden de Compra,2,Variant 2,ERP Bot,2025-02-26 10:00:00,2025-02-26 10:00:00
+10119,Recepción Material,2,Variant 2,Bodega Norte,2025-02-26 23:00:00,2025-02-26 23:08:00
+10119,Recepción Factura,2,Variant 2,Contabilidad,2025-02-27 17:08:00,2025-02-27 19:53:00
+10119,Validación Factura,2,Variant 2,Supervisor Finanzas,2025-02-28 02:53:00,2025-02-28 04:56:00
+10119,Pago Proveedor,2,Variant 2,Tesorería,2025-03-01 10:56:00,2025-03-01 12:39:00
+10119,Cerrar Orden,2,Variant 2,ERP Bot,2025-03-03 06:39:00,2025-03-03 06:39:00
+10120,Solicitud de Compra,3,Variant 3,Solicitante B,2025-04-26 08:00:00,2025-04-26 08:00:00
+10120,Aprobación Jefe,3,Variant 3,Jefe Compras,2025-04-27 12:00:00,2025-04-27 12:49:00
+10120,Aprobación Jefe,3,Variant 3,Jefe Operaciones,2025-04-28 16:49:00,2025-04-28 17:58:00
+10120,Cotización,3,Variant 3,Comprador Senior,2025-04-29 07:58:00,2025-04-29 09:07:00
+10120,Seleccionar Proveedor,3,Variant 3,Comprador Senior,2025-04-29 12:07:00,2025-04-29 14:33:00
+10120,Emitir Orden de Compra,3,Variant 3,ERP Bot,2025-05-01 14:33:00,2025-05-01 14:33:00
+10120,Recepción Material,3,Variant 3,Bodega Sur,2025-05-03 08:33:00,2025-05-03 08:56:00
+10120,Recepción Factura,3,Variant 3,Contabilidad,2025-05-04 10:56:00,2025-05-04 13:16:00
+10120,Validación Factura,3,Variant 3,Supervisor Finanzas,2025-05-04 16:16:00,2025-05-04 18:39:00
+10120,Pago Proveedor,3,Variant 3,Tesorería,2025-05-05 20:39:00,2025-05-05 22:54:00
+10120,Cerrar Orden,3,Variant 3,ERP Bot,2025-05-07 10:54:00,2025-05-07 10:54:00
+10121,Solicitud de Compra,1,Variant 1,Solicitante A,2025-04-03 10:00:00,2025-04-03 10:00:00
+10121,Aprobación Jefe,1,Variant 1,Jefe Operaciones,2025-04-05 10:00:00,2025-04-05 10:32:00
+10121,Cotización,1,Variant 1,Analista Compras,2025-04-05 20:32:00,2025-04-05 21:18:00
+10121,Seleccionar Proveedor,1,Variant 1,Comprador Senior,2025-04-06 05:18:00,2025-04-06 06:09:00
+10121,Cotización,1,Variant 1,Comprador Senior,2025-04-06 11:09:00,2025-04-06 12:59:00
+10121,Emitir Orden de Compra,1,Variant 1,ERP Bot,2025-04-07 00:59:00,2025-04-07 00:59:00
+10121,Recepción Material,1,Variant 1,Bodega Sur,2025-04-07 16:59:00,2025-04-07 19:33:00
+10121,Recepción Factura,1,Variant 1,Contabilidad,2025-04-08 00:33:00,2025-04-08 00:52:00
+10121,Validación Factura,1,Variant 1,Supervisor Finanzas,2025-04-09 01:52:00,2025-04-09 04:16:00
+10121,Pago Proveedor,1,Variant 1,Tesorería,2025-04-10 13:16:00,2025-04-10 14:28:00
+10121,Cerrar Orden,1,Variant 1,ERP Bot,2025-04-10 14:28:00,2025-04-10 14:28:00
+10122,Solicitud de Compra,3,Variant 3,Solicitante A,2025-03-19 08:00:00,2025-03-19 08:00:00
+10122,Aprobación Jefe,3,Variant 3,Jefe Compras,2025-03-20 20:00:00,2025-03-20 20:29:00
+10122,Aprobación Jefe,3,Variant 3,Jefe Operaciones,2025-03-22 06:29:00,2025-03-22 07:44:00
+10122,Cotización,3,Variant 3,Comprador Senior,2025-03-22 23:44:00,2025-03-23 01:31:00
+10122,Seleccionar Proveedor,3,Variant 3,Comprador Senior,2025-03-24 08:31:00,2025-03-24 11:20:00
+10122,Emitir Orden de Compra,3,Variant 3,ERP Bot,2025-03-24 13:20:00,2025-03-24 13:20:00
+10122,Recepción Material,3,Variant 3,Bodega Norte,2025-03-25 14:20:00,2025-03-25 15:32:00
+10122,Recepción Factura,3,Variant 3,Contabilidad,2025-03-27 05:32:00,2025-03-27 08:12:00
+10122,Validación Factura,3,Variant 3,Supervisor Finanzas,2025-03-28 09:12:00,2025-03-28 09:23:00
+10122,Pago Proveedor,3,Variant 3,Tesorería,2025-03-29 00:23:00,2025-03-29 03:21:00
+10122,Cerrar Orden,3,Variant 3,ERP Bot,2025-03-31 02:21:00,2025-03-31 02:21:00
+10123,Solicitud de Compra,4,Variant 4,Solicitante B,2025-04-17 03:00:00,2025-04-17 03:00:00
+10123,Aprobación Jefe,4,Variant 4,Jefe Compras,2025-04-18 10:00:00,2025-04-18 11:13:00
+10123,Cotización,4,Variant 4,Comprador Senior,2025-04-18 19:13:00,2025-04-18 20:13:00
+10123,Seleccionar Proveedor,4,Variant 4,Comprador Senior,2025-04-19 16:13:00,2025-04-19 18:08:00
+10123,Emitir Orden de Compra,4,Variant 4,Analista Compras,2025-04-21 16:08:00,2025-04-21 16:08:00
+10123,Recepción Material,4,Variant 4,Bodega Norte,2025-04-23 09:08:00,2025-04-23 11:44:00
+10123,Recepción Factura,4,Variant 4,Contabilidad,2025-04-24 15:44:00,2025-04-24 16:34:00
+10123,Validación Factura,4,Variant 4,Supervisor Finanzas,2025-04-26 15:34:00,2025-04-26 17:20:00
+10123,Validación Factura,4,Variant 4,Analista Finanzas,2025-04-27 16:20:00,2025-04-27 18:34:00
+10123,Pago Proveedor,4,Variant 4,Tesorería,2025-04-28 04:34:00,2025-04-28 06:47:00
+10123,Cerrar Orden,4,Variant 4,ERP Bot,2025-04-29 01:47:00,2025-04-29 01:47:00
+10124,Solicitud de Compra,3,Variant 3,Solicitante A,2025-01-05 19:00:00,2025-01-05 19:00:00
+10124,Aprobación Jefe,3,Variant 3,Jefe Compras,2025-01-05 22:00:00,2025-01-05 22:53:00
+10124,Aprobación Jefe,3,Variant 3,Jefe Compras,2025-01-07 03:53:00,2025-01-07 04:03:00
+10124,Cotización,3,Variant 3,Analista Compras,2025-01-09 01:03:00,2025-01-09 02:37:00
+10124,Seleccionar Proveedor,3,Variant 3,Comprador Senior,2025-01-10 01:37:00,2025-01-10 02:49:00
+10124,Emitir Orden de Compra,3,Variant 3,Analista Compras,2025-01-11 10:49:00,2025-01-11 10:49:00
+10124,Recepción Material,3,Variant 3,Bodega Norte,2025-01-11 17:49:00,2025-01-11 20:33:00
+10124,Recepción Factura,3,Variant 3,Contabilidad,2025-01-12 19:33:00,2025-01-12 20:36:00
+10124,Validación Factura,3,Variant 3,Analista Finanzas,2025-01-14 00:36:00,2025-01-14 03:10:00
+10124,Pago Proveedor,3,Variant 3,Tesorería,2025-01-15 16:10:00,2025-01-15 18:13:00
+10124,Cerrar Orden,3,Variant 3,ERP Bot,2025-01-16 16:13:00,2025-01-16 16:13:00
+10125,Solicitud de Compra,2,Variant 2,Solicitante A,2025-01-14 02:00:00,2025-01-14 02:00:00
+10125,Aprobación Jefe,2,Variant 2,Jefe Compras,2025-01-14 05:00:00,2025-01-14 06:40:00
+10125,Cotización,2,Variant 2,Analista Compras,2025-01-14 19:40:00,2025-01-14 22:08:00
+10125,Seleccionar Proveedor,2,Variant 2,Comprador Senior,2025-01-15 12:08:00,2025-01-15 14:55:00
+10125,Emitir Orden de Compra,2,Variant 2,Analista Compras,2025-01-16 07:55:00,2025-01-16 07:55:00
+10125,Recepción Material,2,Variant 2,Bodega Norte,2025-01-16 08:55:00,2025-01-16 11:08:00
+10125,Recepción Factura,2,Variant 2,Contabilidad,2025-01-16 19:08:00,2025-01-16 21:11:00
+10125,Validación Factura,2,Variant 2,Analista Finanzas,2025-01-16 21:11:00,2025-01-16 23:46:00
+10125,Pago Proveedor,2,Variant 2,Tesorería,2025-01-18 13:46:00,2025-01-18 14:52:00
+10125,Cerrar Orden,2,Variant 2,ERP Bot,2025-01-20 11:52:00,2025-01-20 11:52:00
+10126,Solicitud de Compra,2,Variant 2,Solicitante B,2025-02-03 21:00:00,2025-02-03 21:00:00
+10126,Aprobación Jefe,2,Variant 2,Jefe Operaciones,2025-02-05 16:00:00,2025-02-05 17:19:00
+10126,Cotización,2,Variant 2,Analista Compras,2025-02-05 23:19:00,2025-02-06 01:50:00
+10126,Seleccionar Proveedor,2,Variant 2,Comprador Senior,2025-02-07 19:50:00,2025-02-07 22:02:00
+10126,Emitir Orden de Compra,2,Variant 2,Analista Compras,2025-02-09 09:02:00,2025-02-09 09:02:00
+10126,Recepción Material,2,Variant 2,Bodega Norte,2025-02-11 04:02:00,2025-02-11 05:20:00
+10126,Recepción Factura,2,Variant 2,Contabilidad,2025-02-11 09:20:00,2025-02-11 11:25:00
+10126,Validación Factura,2,Variant 2,Supervisor Finanzas,2025-02-13 03:25:00,2025-02-13 04:37:00
+10126,Pago Proveedor,2,Variant 2,Tesorería,2025-02-13 20:37:00,2025-02-13 21:49:00
+10126,Cerrar Orden,2,Variant 2,ERP Bot,2025-02-14 09:49:00,2025-02-14 09:49:00
+10127,Solicitud de Compra,2,Variant 2,Solicitante B,2025-04-22 22:00:00,2025-04-22 22:00:00
+10127,Aprobación Jefe,2,Variant 2,Jefe Compras,2025-04-23 18:00:00,2025-04-23 20:51:00
+10127,Cotización,2,Variant 2,Comprador Senior,2025-04-25 13:51:00,2025-04-25 13:59:00
+10127,Seleccionar Proveedor,2,Variant 2,Comprador Senior,2025-04-26 05:59:00,2025-04-26 07:16:00
+10127,Emitir Orden de Compra,2,Variant 2,Analista Compras,2025-04-27 08:16:00,2025-04-27 08:16:00
+10127,Recepción Material,2,Variant 2,Bodega Norte,2025-04-28 21:16:00,2025-04-28 21:27:00
+10127,Recepción Factura,2,Variant 2,Contabilidad,2025-04-30 19:27:00,2025-04-30 20:56:00
+10127,Validación Factura,2,Variant 2,Supervisor Finanzas,2025-05-02 06:56:00,2025-05-02 09:53:00
+10127,Pago Proveedor,2,Variant 2,Tesorería,2025-05-03 07:53:00,2025-05-03 10:46:00
+10127,Cerrar Orden,2,Variant 2,ERP Bot,2025-05-03 20:46:00,2025-05-03 20:46:00
+10128,Solicitud de Compra,2,Variant 2,Solicitante A,2025-04-05 19:00:00,2025-04-05 19:00:00
+10128,Aprobación Jefe,2,Variant 2,Jefe Compras,2025-04-06 16:00:00,2025-04-06 18:56:00
+10128,Cotización,2,Variant 2,Analista Compras,2025-04-07 16:56:00,2025-04-07 17:54:00
+10128,Seleccionar Proveedor,2,Variant 2,Comprador Senior,2025-04-08 19:54:00,2025-04-08 21:14:00
+10128,Emitir Orden de Compra,2,Variant 2,Analista Compras,2025-04-09 20:14:00,2025-04-09 20:14:00
+10128,Recepción Material,2,Variant 2,Bodega Sur,2025-04-10 14:14:00,2025-04-10 16:45:00
+10128,Recepción Factura,2,Variant 2,Contabilidad,2025-04-11 22:45:00,2025-04-11 23:17:00
+10128,Validación Factura,2,Variant 2,Analista Finanzas,2025-04-13 12:17:00,2025-04-13 15:01:00
+10128,Pago Proveedor,2,Variant 2,Tesorería,2025-04-14 03:01:00,2025-04-14 05:03:00
+10128,Cerrar Orden,2,Variant 2,ERP Bot,2025-04-16 00:03:00,2025-04-16 00:03:00
+10129,Solicitud de Compra,2,Variant 2,Solicitante A,2025-01-21 16:00:00,2025-01-21 16:00:00
+10129,Aprobación Jefe,2,Variant 2,Jefe Operaciones,2025-01-22 18:00:00,2025-01-22 19:29:00
+10129,Cotización,2,Variant 2,Analista Compras,2025-01-23 15:29:00,2025-01-23 16:07:00
+10129,Seleccionar Proveedor,2,Variant 2,Comprador Senior,2025-01-24 23:07:00,2025-01-24 23:29:00
+10129,Emitir Orden de Compra,2,Variant 2,ERP Bot,2025-01-26 15:29:00,2025-01-26 15:29:00
+10129,Recepción Material,2,Variant 2,Bodega Norte,2025-01-28 07:29:00,2025-01-28 08:51:00
+10129,Recepción Factura,2,Variant 2,Contabilidad,2025-01-29 12:51:00,2025-01-29 12:54:00
+10129,Validación Factura,2,Variant 2,Analista Finanzas,2025-01-31 12:54:00,2025-01-31 13:49:00
+10129,Pago Proveedor,2,Variant 2,Tesorería,2025-02-02 13:49:00,2025-02-02 16:18:00
+10129,Cerrar Orden,2,Variant 2,ERP Bot,2025-02-03 23:18:00,2025-02-03 23:18:00
+10130,Solicitud de Compra,3,Variant 3,Solicitante B,2025-02-26 14:00:00,2025-02-26 14:00:00
+10130,Aprobación Jefe,3,Variant 3,Jefe Compras,2025-02-26 16:00:00,2025-02-26 16:03:00
+10130,Aprobación Jefe,3,Variant 3,Jefe Operaciones,2025-02-26 16:03:00,2025-02-26 17:40:00
+10130,Cotización,3,Variant 3,Analista Compras,2025-02-27 05:40:00,2025-02-27 07:57:00
+10130,Seleccionar Proveedor,3,Variant 3,Comprador Senior,2025-02-27 07:57:00,2025-02-27 10:52:00
+10130,Emitir Orden de Compra,3,Variant 3,Analista Compras,2025-02-28 00:52:00,2025-02-28 00:52:00
+10130,Recepción Material,3,Variant 3,Bodega Norte,2025-02-28 08:52:00,2025-02-28 10:13:00
+10130,Recepción Factura,3,Variant 3,Contabilidad,2025-03-01 18:13:00,2025-03-01 19:53:00
+10130,Validación Factura,3,Variant 3,Analista Finanzas,2025-03-01 23:53:00,2025-03-02 00:37:00
+10130,Pago Proveedor,3,Variant 3,Tesorería,2025-03-02 18:37:00,2025-03-02 19:55:00
+10130,Cerrar Orden,3,Variant 3,ERP Bot,2025-03-04 17:55:00,2025-03-04 17:55:00
+10131,Solicitud de Compra,2,Variant 2,Solicitante B,2025-04-28 15:00:00,2025-04-28 15:00:00
+10131,Aprobación Jefe,2,Variant 2,Jefe Operaciones,2025-04-29 01:00:00,2025-04-29 01:50:00
+10131,Cotización,2,Variant 2,Analista Compras,2025-04-29 15:50:00,2025-04-29 15:56:00
+10131,Seleccionar Proveedor,2,Variant 2,Comprador Senior,2025-04-30 04:56:00,2025-04-30 05:31:00
+10131,Emitir Orden de Compra,2,Variant 2,ERP Bot,2025-05-01 18:31:00,2025-05-01 18:31:00
+10131,Recepción Material,2,Variant 2,Bodega Norte,2025-05-02 17:31:00,2025-05-02 18:04:00
+10131,Recepción Factura,2,Variant 2,Contabilidad,2025-05-04 10:04:00,2025-05-04 11:42:00
+10131,Validación Factura,2,Variant 2,Analista Finanzas,2025-05-06 02:42:00,2025-05-06 05:00:00
+10131,Pago Proveedor,2,Variant 2,Tesorería,2025-05-06 08:00:00,2025-05-06 10:34:00
+10131,Cerrar Orden,2,Variant 2,ERP Bot,2025-05-08 03:34:00,2025-05-08 03:34:00
+10132,Solicitud de Compra,3,Variant 3,Solicitante B,2025-01-18 19:00:00,2025-01-18 19:00:00
+10132,Aprobación Jefe,3,Variant 3,Jefe Compras,2025-01-20 15:00:00,2025-01-20 17:03:00
+10132,Aprobación Jefe,3,Variant 3,Jefe Compras,2025-01-22 13:03:00,2025-01-22 13:57:00
+10132,Cotización,3,Variant 3,Analista Compras,2025-01-23 15:57:00,2025-01-23 17:16:00
+10132,Seleccionar Proveedor,3,Variant 3,Comprador Senior,2025-01-25 02:16:00,2025-01-25 05:07:00
+10132,Emitir Orden de Compra,3,Variant 3,ERP Bot,2025-01-26 20:07:00,2025-01-26 20:07:00
+10132,Recepción Material,3,Variant 3,Bodega Norte,2025-01-27 02:07:00,2025-01-27 03:56:00
+10132,Recepción Factura,3,Variant 3,Contabilidad,2025-01-27 10:56:00,2025-01-27 12:10:00
+10132,Validación Factura,3,Variant 3,Analista Finanzas,2025-01-28 00:10:00,2025-01-28 02:19:00
+10132,Pago Proveedor,3,Variant 3,Tesorería,2025-01-29 11:19:00,2025-01-29 12:28:00
+10132,Cerrar Orden,3,Variant 3,ERP Bot,2025-01-30 10:28:00,2025-01-30 10:28:00
+10133,Solicitud de Compra,1,Variant 1,Solicitante B,2025-01-30 04:00:00,2025-01-30 04:00:00
+10133,Aprobación Jefe,1,Variant 1,Jefe Compras,2025-01-30 19:00:00,2025-01-30 20:26:00
+10133,Cotización,1,Variant 1,Analista Compras,2025-02-01 14:26:00,2025-02-01 14:31:00
+10133,Seleccionar Proveedor,1,Variant 1,Comprador Senior,2025-02-03 02:31:00,2025-02-03 03:01:00
+10133,Cotización,1,Variant 1,Analista Compras,2025-02-03 08:01:00,2025-02-03 08:41:00
+10133,Emitir Orden de Compra,1,Variant 1,ERP Bot,2025-02-05 06:41:00,2025-02-05 06:41:00
+10133,Recepción Material,1,Variant 1,Bodega Norte,2025-02-06 23:41:00,2025-02-07 00:48:00
+10133,Recepción Factura,1,Variant 1,Contabilidad,2025-02-07 18:48:00,2025-02-07 20:46:00
+10133,Validación Factura,1,Variant 1,Analista Finanzas,2025-02-07 23:46:00,2025-02-08 01:46:00
+10133,Pago Proveedor,1,Variant 1,Tesorería,2025-02-08 03:46:00,2025-02-08 04:32:00
+10133,Cerrar Orden,1,Variant 1,ERP Bot,2025-02-09 03:32:00,2025-02-09 03:32:00
+10134,Solicitud de Compra,2,Variant 2,Solicitante A,2025-04-25 10:00:00,2025-04-25 10:00:00
+10134,Aprobación Jefe,2,Variant 2,Jefe Compras,2025-04-27 04:00:00,2025-04-27 04:37:00
+10134,Cotización,2,Variant 2,Comprador Senior,2025-04-28 02:37:00,2025-04-28 04:03:00
+10134,Seleccionar Proveedor,2,Variant 2,Comprador Senior,2025-04-28 21:03:00,2025-04-28 23:44:00
+10134,Emitir Orden de Compra,2,Variant 2,Analista Compras,2025-04-29 22:44:00,2025-04-29 22:44:00
+10134,Recepción Material,2,Variant 2,Bodega Sur,2025-04-30 05:44:00,2025-04-30 06:32:00
+10134,Recepción Factura,2,Variant 2,Contabilidad,2025-05-01 11:32:00,2025-05-01 13:16:00
+10134,Validación Factura,2,Variant 2,Supervisor Finanzas,2025-05-03 09:16:00,2025-05-03 10:56:00
+10134,Pago Proveedor,2,Variant 2,Tesorería,2025-05-05 03:56:00,2025-05-05 05:45:00
+10134,Cerrar Orden,2,Variant 2,ERP Bot,2025-05-05 12:45:00,2025-05-05 12:45:00
+10135,Solicitud de Compra,1,Variant 1,Solicitante B,2025-01-22 14:00:00,2025-01-22 14:00:00
+10135,Aprobación Jefe,1,Variant 1,Jefe Operaciones,2025-01-23 20:00:00,2025-01-23 22:33:00
+10135,Cotización,1,Variant 1,Comprador Senior,2025-01-25 13:33:00,2025-01-25 14:21:00
+10135,Seleccionar Proveedor,1,Variant 1,Comprador Senior,2025-01-27 05:21:00,2025-01-27 06:54:00
+10135,Cotización,1,Variant 1,Analista Compras,2025-01-29 04:54:00,2025-01-29 07:51:00
+10135,Emitir Orden de Compra,1,Variant 1,Analista Compras,2025-01-30 13:51:00,2025-01-30 13:51:00
+10135,Recepción Material,1,Variant 1,Bodega Sur,2025-01-31 15:51:00,2025-01-31 16:21:00
+10135,Recepción Factura,1,Variant 1,Contabilidad,2025-01-31 20:21:00,2025-01-31 20:34:00
+10135,Validación Factura,1,Variant 1,Analista Finanzas,2025-02-01 16:34:00,2025-02-01 19:23:00
+10135,Pago Proveedor,1,Variant 1,Tesorería,2025-02-03 04:23:00,2025-02-03 07:18:00
+10135,Cerrar Orden,1,Variant 1,ERP Bot,2025-02-05 01:18:00,2025-02-05 01:18:00
+10136,Solicitud de Compra,2,Variant 2,Solicitante A,2025-02-28 02:00:00,2025-02-28 02:00:00
+10136,Aprobación Jefe,2,Variant 2,Jefe Operaciones,2025-03-01 00:00:00,2025-03-01 02:05:00
+10136,Cotización,2,Variant 2,Analista Compras,2025-03-02 13:05:00,2025-03-02 13:45:00
+10136,Seleccionar Proveedor,2,Variant 2,Comprador Senior,2025-03-04 06:45:00,2025-03-04 06:49:00
+10136,Emitir Orden de Compra,2,Variant 2,Analista Compras,2025-03-05 14:49:00,2025-03-05 14:49:00
+10136,Recepción Material,2,Variant 2,Bodega Norte,2025-03-06 00:49:00,2025-03-06 02:57:00
+10136,Recepción Factura,2,Variant 2,Contabilidad,2025-03-06 22:57:00,2025-03-07 01:04:00
+10136,Validación Factura,2,Variant 2,Analista Finanzas,2025-03-07 18:04:00,2025-03-07 19:30:00
+10136,Pago Proveedor,2,Variant 2,Tesorería,2025-03-08 09:30:00,2025-03-08 11:41:00
+10136,Cerrar Orden,2,Variant 2,ERP Bot,2025-03-09 12:41:00,2025-03-09 12:41:00
+10137,Solicitud de Compra,3,Variant 3,Solicitante B,2025-01-14 15:00:00,2025-01-14 15:00:00
+10137,Aprobación Jefe,3,Variant 3,Jefe Operaciones,2025-01-14 22:00:00,2025-01-14 23:22:00
+10137,Aprobación Jefe,3,Variant 3,Jefe Compras,2025-01-15 00:22:00,2025-01-15 03:11:00
+10137,Cotización,3,Variant 3,Analista Compras,2025-01-16 05:11:00,2025-01-16 06:56:00
+10137,Seleccionar Proveedor,3,Variant 3,Comprador Senior,2025-01-17 17:56:00,2025-01-17 20:20:00
+10137,Emitir Orden de Compra,3,Variant 3,Analista Compras,2025-01-18 01:20:00,2025-01-18 01:20:00
+10137,Recepción Material,3,Variant 3,Bodega Norte,2025-01-19 12:20:00,2025-01-19 14:32:00
+10137,Recepción Factura,3,Variant 3,Contabilidad,2025-01-21 08:32:00,2025-01-21 11:21:00
+10137,Validación Factura,3,Variant 3,Analista Finanzas,2025-01-22 10:21:00,2025-01-22 11:50:00
+10137,Pago Proveedor,3,Variant 3,Tesorería,2025-01-23 16:50:00,2025-01-23 17:49:00
+10137,Cerrar Orden,3,Variant 3,ERP Bot,2025-01-25 04:49:00,2025-01-25 04:49:00
+10138,Solicitud de Compra,2,Variant 2,Solicitante A,2025-01-16 08:00:00,2025-01-16 08:00:00
+10138,Aprobación Jefe,2,Variant 2,Jefe Operaciones,2025-01-17 05:00:00,2025-01-17 05:02:00
+10138,Cotización,2,Variant 2,Comprador Senior,2025-01-17 23:02:00,2025-01-18 01:46:00
+10138,Seleccionar Proveedor,2,Variant 2,Comprador Senior,2025-01-18 03:46:00,2025-01-18 04:15:00
+10138,Emitir Orden de Compra,2,Variant 2,ERP Bot,2025-01-19 11:15:00,2025-01-19 11:15:00
+10138,Recepción Material,2,Variant 2,Bodega Sur,2025-01-19 17:15:00,2025-01-19 19:01:00
+10138,Recepción Factura,2,Variant 2,Contabilidad,2025-01-20 07:01:00,2025-01-20 09:39:00
+10138,Validación Factura,2,Variant 2,Analista Finanzas,2025-01-21 10:39:00,2025-01-21 11:11:00
+10138,Pago Proveedor,2,Variant 2,Tesorería,2025-01-21 23:11:00,2025-01-22 01:10:00
+10138,Cerrar Orden,2,Variant 2,ERP Bot,2025-01-22 07:10:00,2025-01-22 07:10:00
+10139,Solicitud de Compra,3,Variant 3,Solicitante B,2025-01-18 12:00:00,2025-01-18 12:00:00
+10139,Aprobación Jefe,3,Variant 3,Jefe Compras,2025-01-20 01:00:00,2025-01-20 03:50:00
+10139,Aprobación Jefe,3,Variant 3,Jefe Compras,2025-01-20 03:50:00,2025-01-20 05:59:00
+10139,Cotización,3,Variant 3,Comprador Senior,2025-01-21 08:59:00,2025-01-21 11:22:00
+10139,Seleccionar Proveedor,3,Variant 3,Comprador Senior,2025-01-21 22:22:00,2025-01-22 00:34:00
+10139,Emitir Orden de Compra,3,Variant 3,ERP Bot,2025-01-23 22:34:00,2025-01-23 22:34:00
+10139,Recepción Material,3,Variant 3,Bodega Sur,2025-01-24 22:34:00,2025-01-24 23:02:00
+10139,Recepción Factura,3,Variant 3,Contabilidad,2025-01-25 23:02:00,2025-01-26 01:13:00
+10139,Validación Factura,3,Variant 3,Analista Finanzas,2025-01-27 21:13:00,2025-01-27 23:50:00
+10139,Pago Proveedor,3,Variant 3,Tesorería,2025-01-29 00:50:00,2025-01-29 02:02:00
+10139,Cerrar Orden,3,Variant 3,ERP Bot,2025-01-29 20:02:00,2025-01-29 20:02:00
+10140,Solicitud de Compra,2,Variant 2,Solicitante B,2025-04-27 07:00:00,2025-04-27 07:00:00
+10140,Aprobación Jefe,2,Variant 2,Jefe Compras,2025-04-28 03:00:00,2025-04-28 05:22:00
+10140,Cotización,2,Variant 2,Comprador Senior,2025-04-28 18:22:00,2025-04-28 19:15:00
+10140,Seleccionar Proveedor,2,Variant 2,Comprador Senior,2025-04-29 17:15:00,2025-04-29 20:12:00
+10140,Emitir Orden de Compra,2,Variant 2,ERP Bot,2025-05-01 17:12:00,2025-05-01 17:12:00
+10140,Recepción Material,2,Variant 2,Bodega Sur,2025-05-03 03:12:00,2025-05-03 05:22:00
+10140,Recepción Factura,2,Variant 2,Contabilidad,2025-05-05 05:22:00,2025-05-05 05:53:00
+10140,Validación Factura,2,Variant 2,Supervisor Finanzas,2025-05-06 11:53:00,2025-05-06 14:18:00
+10140,Pago Proveedor,2,Variant 2,Tesorería,2025-05-08 13:18:00,2025-05-08 16:12:00
+10140,Cerrar Orden,2,Variant 2,ERP Bot,2025-05-09 19:12:00,2025-05-09 19:12:00
+10141,Solicitud de Compra,1,Variant 1,Solicitante A,2025-03-28 11:00:00,2025-03-28 11:00:00
+10141,Aprobación Jefe,1,Variant 1,Jefe Compras,2025-03-30 11:00:00,2025-03-30 12:10:00
+10141,Cotización,1,Variant 1,Comprador Senior,2025-04-01 07:10:00,2025-04-01 08:25:00
+10141,Seleccionar Proveedor,1,Variant 1,Comprador Senior,2025-04-01 11:25:00,2025-04-01 12:04:00
+10141,Cotización,1,Variant 1,Analista Compras,2025-04-03 12:04:00,2025-04-03 12:58:00
+10141,Emitir Orden de Compra,1,Variant 1,Analista Compras,2025-04-04 10:58:00,2025-04-04 10:58:00
+10141,Recepción Material,1,Variant 1,Bodega Norte,2025-04-06 01:58:00,2025-04-06 02:26:00
+10141,Recepción Factura,1,Variant 1,Contabilidad,2025-04-07 13:26:00,2025-04-07 16:13:00
+10141,Validación Factura,1,Variant 1,Supervisor Finanzas,2025-04-09 00:13:00,2025-04-09 01:15:00
+10141,Pago Proveedor,1,Variant 1,Tesorería,2025-04-10 19:15:00,2025-04-10 22:14:00
+10141,Cerrar Orden,1,Variant 1,ERP Bot,2025-04-11 22:14:00,2025-04-11 22:14:00
+10142,Solicitud de Compra,2,Variant 2,Solicitante A,2025-03-13 11:00:00,2025-03-13 11:00:00
+10142,Aprobación Jefe,2,Variant 2,Jefe Operaciones,2025-03-13 23:00:00,2025-03-14 00:06:00
+10142,Cotización,2,Variant 2,Comprador Senior,2025-03-15 16:06:00,2025-03-15 17:05:00
+10142,Seleccionar Proveedor,2,Variant 2,Comprador Senior,2025-03-17 03:05:00,2025-03-17 05:37:00
+10142,Emitir Orden de Compra,2,Variant 2,ERP Bot,2025-03-19 03:37:00,2025-03-19 03:37:00
+10142,Recepción Material,2,Variant 2,Bodega Norte,2025-03-20 07:37:00,2025-03-20 08:54:00
+10142,Recepción Factura,2,Variant 2,Contabilidad,2025-03-20 12:54:00,2025-03-20 15:50:00
+10142,Validación Factura,2,Variant 2,Analista Finanzas,2025-03-22 14:50:00,2025-03-22 15:36:00
+10142,Pago Proveedor,2,Variant 2,Tesorería,2025-03-22 17:36:00,2025-03-22 19:14:00
+10142,Cerrar Orden,2,Variant 2,ERP Bot,2025-03-23 12:14:00,2025-03-23 12:14:00
+10143,Solicitud de Compra,3,Variant 3,Solicitante A,2025-02-14 13:00:00,2025-02-14 13:00:00
+10143,Aprobación Jefe,3,Variant 3,Jefe Operaciones,2025-02-14 22:00:00,2025-02-14 22:12:00
+10143,Aprobación Jefe,3,Variant 3,Jefe Operaciones,2025-02-15 01:12:00,2025-02-15 03:46:00
+10143,Cotización,3,Variant 3,Comprador Senior,2025-02-16 15:46:00,2025-02-16 17:53:00
+10143,Seleccionar Proveedor,3,Variant 3,Comprador Senior,2025-02-18 14:53:00,2025-02-18 15:13:00
+10143,Emitir Orden de Compra,3,Variant 3,ERP Bot,2025-02-20 00:13:00,2025-02-20 00:13:00
+10143,Recepción Material,3,Variant 3,Bodega Norte,2025-02-21 09:13:00,2025-02-21 10:02:00
+10143,Recepción Factura,3,Variant 3,Contabilidad,2025-02-21 20:02:00,2025-02-21 22:13:00
+10143,Validación Factura,3,Variant 3,Supervisor Finanzas,2025-02-23 08:13:00,2025-02-23 10:34:00
+10143,Pago Proveedor,3,Variant 3,Tesorería,2025-02-24 08:34:00,2025-02-24 08:59:00
+10143,Cerrar Orden,3,Variant 3,ERP Bot,2025-02-24 21:59:00,2025-02-24 21:59:00
+10144,Solicitud de Compra,2,Variant 2,Solicitante B,2025-03-23 17:00:00,2025-03-23 17:00:00
+10144,Aprobación Jefe,2,Variant 2,Jefe Compras,2025-03-25 17:00:00,2025-03-25 19:25:00
+10144,Cotización,2,Variant 2,Comprador Senior,2025-03-27 13:25:00,2025-03-27 13:56:00
+10144,Seleccionar Proveedor,2,Variant 2,Comprador Senior,2025-03-28 04:56:00,2025-03-28 06:52:00
+10144,Emitir Orden de Compra,2,Variant 2,Analista Compras,2025-03-28 08:52:00,2025-03-28 08:52:00
+10144,Recepción Material,2,Variant 2,Bodega Sur,2025-03-28 15:52:00,2025-03-28 17:31:00
+10144,Recepción Factura,2,Variant 2,Contabilidad,2025-03-30 03:31:00,2025-03-30 04:38:00
+10144,Validación Factura,2,Variant 2,Supervisor Finanzas,2025-03-31 13:38:00,2025-03-31 13:46:00
+10144,Pago Proveedor,2,Variant 2,Tesorería,2025-04-01 21:46:00,2025-04-01 23:59:00
+10144,Cerrar Orden,2,Variant 2,ERP Bot,2025-04-03 06:59:00,2025-04-03 06:59:00
+10145,Solicitud de Compra,2,Variant 2,Solicitante A,2025-01-12 14:00:00,2025-01-12 14:00:00
+10145,Aprobación Jefe,2,Variant 2,Jefe Compras,2025-01-14 00:00:00,2025-01-14 02:19:00
+10145,Cotización,2,Variant 2,Analista Compras,2025-01-14 06:19:00,2025-01-14 09:01:00
+10145,Seleccionar Proveedor,2,Variant 2,Comprador Senior,2025-01-16 01:01:00,2025-01-16 03:54:00
+10145,Emitir Orden de Compra,2,Variant 2,Analista Compras,2025-01-17 22:54:00,2025-01-17 22:54:00
+10145,Recepción Material,2,Variant 2,Bodega Sur,2025-01-18 11:54:00,2025-01-18 12:22:00
+10145,Recepción Factura,2,Variant 2,Contabilidad,2025-01-18 16:22:00,2025-01-18 19:09:00
+10145,Validación Factura,2,Variant 2,Supervisor Finanzas,2025-01-20 00:09:00,2025-01-20 00:17:00
+10145,Pago Proveedor,2,Variant 2,Tesorería,2025-01-20 05:17:00,2025-01-20 05:28:00
+10145,Cerrar Orden,2,Variant 2,ERP Bot,2025-01-20 08:28:00,2025-01-20 08:28:00
+10146,Solicitud de Compra,2,Variant 2,Solicitante B,2025-02-01 00:00:00,2025-02-01 00:00:00
+10146,Aprobación Jefe,2,Variant 2,Jefe Operaciones,2025-02-02 04:00:00,2025-02-02 05:41:00
+10146,Cotización,2,Variant 2,Analista Compras,2025-02-03 01:41:00,2025-02-03 03:33:00
+10146,Seleccionar Proveedor,2,Variant 2,Comprador Senior,2025-02-04 22:33:00,2025-02-05 00:14:00
+10146,Emitir Orden de Compra,2,Variant 2,ERP Bot,2025-02-06 10:14:00,2025-02-06 10:14:00
+10146,Recepción Material,2,Variant 2,Bodega Norte,2025-02-08 08:14:00,2025-02-08 11:00:00
+10146,Recepción Factura,2,Variant 2,Contabilidad,2025-02-08 13:00:00,2025-02-08 15:31:00
+10146,Validación Factura,2,Variant 2,Analista Finanzas,2025-02-09 23:31:00,2025-02-10 01:04:00
+10146,Pago Proveedor,2,Variant 2,Tesorería,2025-02-11 20:04:00,2025-02-11 21:20:00
+10146,Cerrar Orden,2,Variant 2,ERP Bot,2025-02-13 11:20:00,2025-02-13 11:20:00
+10147,Solicitud de Compra,2,Variant 2,Solicitante A,2025-04-19 02:00:00,2025-04-19 02:00:00
+10147,Aprobación Jefe,2,Variant 2,Jefe Compras,2025-04-19 12:00:00,2025-04-19 14:03:00
+10147,Cotización,2,Variant 2,Comprador Senior,2025-04-21 13:03:00,2025-04-21 13:39:00
+10147,Seleccionar Proveedor,2,Variant 2,Comprador Senior,2025-04-22 07:39:00,2025-04-22 10:00:00
+10147,Emitir Orden de Compra,2,Variant 2,Analista Compras,2025-04-23 05:00:00,2025-04-23 05:00:00
+10147,Recepción Material,2,Variant 2,Bodega Norte,2025-04-24 16:00:00,2025-04-24 16:04:00
+10147,Recepción Factura,2,Variant 2,Contabilidad,2025-04-24 18:04:00,2025-04-24 18:37:00
+10147,Validación Factura,2,Variant 2,Supervisor Finanzas,2025-04-26 08:37:00,2025-04-26 11:05:00
+10147,Pago Proveedor,2,Variant 2,Tesorería,2025-04-27 22:05:00,2025-04-28 00:24:00
+10147,Cerrar Orden,2,Variant 2,ERP Bot,2025-04-28 19:24:00,2025-04-28 19:24:00
+10148,Solicitud de Compra,2,Variant 2,Solicitante A,2025-02-25 01:00:00,2025-02-25 01:00:00
+10148,Aprobación Jefe,2,Variant 2,Jefe Compras,2025-02-25 12:00:00,2025-02-25 12:43:00
+10148,Cotización,2,Variant 2,Analista Compras,2025-02-26 04:43:00,2025-02-26 07:22:00
+10148,Seleccionar Proveedor,2,Variant 2,Comprador Senior,2025-02-26 18:22:00,2025-02-26 18:53:00
+10148,Emitir Orden de Compra,2,Variant 2,Analista Compras,2025-02-28 18:53:00,2025-02-28 18:53:00
+10148,Recepción Material,2,Variant 2,Bodega Norte,2025-03-02 05:53:00,2025-03-02 08:40:00
+10148,Recepción Factura,2,Variant 2,Contabilidad,2025-03-04 02:40:00,2025-03-04 03:56:00
+10148,Validación Factura,2,Variant 2,Analista Finanzas,2025-03-04 09:56:00,2025-03-04 11:02:00
+10148,Pago Proveedor,2,Variant 2,Tesorería,2025-03-05 18:02:00,2025-03-05 20:32:00
+10148,Cerrar Orden,2,Variant 2,ERP Bot,2025-03-06 18:32:00,2025-03-06 18:32:00
+10149,Solicitud de Compra,2,Variant 2,Solicitante B,2025-01-10 20:00:00,2025-01-10 20:00:00
+10149,Aprobación Jefe,2,Variant 2,Jefe Operaciones,2025-01-12 00:00:00,2025-01-12 02:06:00
+10149,Cotización,2,Variant 2,Comprador Senior,2025-01-13 20:06:00,2025-01-13 22:45:00
+10149,Seleccionar Proveedor,2,Variant 2,Comprador Senior,2025-01-15 11:45:00,2025-01-15 14:44:00
+10149,Emitir Orden de Compra,2,Variant 2,Analista Compras,2025-01-17 02:44:00,2025-01-17 02:44:00
+10149,Recepción Material,2,Variant 2,Bodega Norte,2025-01-18 05:44:00,2025-01-18 07:06:00
+10149,Recepción Factura,2,Variant 2,Contabilidad,2025-01-19 03:06:00,2025-01-19 03:09:00
+10149,Validación Factura,2,Variant 2,Supervisor Finanzas,2025-01-21 00:09:00,2025-01-21 01:07:00
+10149,Pago Proveedor,2,Variant 2,Tesorería,2025-01-22 00:07:00,2025-01-22 01:19:00
+10149,Cerrar Orden,2,Variant 2,ERP Bot,2025-01-23 20:19:00,2025-01-23 20:19:00
+10150,Solicitud de Compra,2,Variant 2,Solicitante A,2025-02-11 15:00:00,2025-02-11 15:00:00
+10150,Aprobación Jefe,2,Variant 2,Jefe Compras,2025-02-13 08:00:00,2025-02-13 08:46:00
+10150,Cotización,2,Variant 2,Analista Compras,2025-02-13 16:46:00,2025-02-13 17:59:00
+10150,Seleccionar Proveedor,2,Variant 2,Comprador Senior,2025-02-15 15:59:00,2025-02-15 17:08:00
+10150,Emitir Orden de Compra,2,Variant 2,ERP Bot,2025-02-17 15:08:00,2025-02-17 15:08:00
+10150,Recepción Material,2,Variant 2,Bodega Norte,2025-02-18 23:08:00,2025-02-18 23:14:00
+10150,Recepción Factura,2,Variant 2,Contabilidad,2025-02-20 12:14:00,2025-02-20 14:44:00
+10150,Validación Factura,2,Variant 2,Analista Finanzas,2025-02-21 03:44:00,2025-02-21 06:17:00
+10150,Pago Proveedor,2,Variant 2,Tesorería,2025-02-21 22:17:00,2025-02-22 00:40:00
+10150,Cerrar Orden,2,Variant 2,ERP Bot,2025-02-23 17:40:00,2025-02-23 17:40:00
+10151,Solicitud de Compra,2,Variant 2,Solicitante A,2025-04-06 02:00:00,2025-04-06 02:00:00
+10151,Aprobación Jefe,2,Variant 2,Jefe Compras,2025-04-07 10:00:00,2025-04-07 12:00:00
+10151,Cotización,2,Variant 2,Analista Compras,2025-04-08 11:00:00,2025-04-08 12:43:00
+10151,Seleccionar Proveedor,2,Variant 2,Comprador Senior,2025-04-09 03:43:00,2025-04-09 06:34:00
+10151,Emitir Orden de Compra,2,Variant 2,ERP Bot,2025-04-11 06:34:00,2025-04-11 06:34:00
+10151,Recepción Material,2,Variant 2,Bodega Norte,2025-04-11 16:34:00,2025-04-11 18:30:00
+10151,Recepción Factura,2,Variant 2,Contabilidad,2025-04-13 06:30:00,2025-04-13 08:56:00
+10151,Validación Factura,2,Variant 2,Analista Finanzas,2025-04-14 06:56:00,2025-04-14 09:01:00
+10151,Pago Proveedor,2,Variant 2,Tesorería,2025-04-16 09:01:00,2025-04-16 09:59:00
+10151,Cerrar Orden,2,Variant 2,ERP Bot,2025-04-16 23:59:00,2025-04-16 23:59:00
+10152,Solicitud de Compra,2,Variant 2,Solicitante B,2025-03-10 07:00:00,2025-03-10 07:00:00
+10152,Aprobación Jefe,2,Variant 2,Jefe Compras,2025-03-11 12:00:00,2025-03-11 14:02:00
+10152,Cotización,2,Variant 2,Comprador Senior,2025-03-13 07:02:00,2025-03-13 07:14:00
+10152,Seleccionar Proveedor,2,Variant 2,Comprador Senior,2025-03-15 04:14:00,2025-03-15 04:42:00
+10152,Emitir Orden de Compra,2,Variant 2,Analista Compras,2025-03-17 03:42:00,2025-03-17 03:42:00
+10152,Recepción Material,2,Variant 2,Bodega Norte,2025-03-18 13:42:00,2025-03-18 16:12:00
+10152,Recepción Factura,2,Variant 2,Contabilidad,2025-03-20 09:12:00,2025-03-20 10:50:00
+10152,Validación Factura,2,Variant 2,Analista Finanzas,2025-03-21 23:50:00,2025-03-22 01:25:00
+10152,Pago Proveedor,2,Variant 2,Tesorería,2025-03-22 17:25:00,2025-03-22 19:39:00
+10152,Cerrar Orden,2,Variant 2,ERP Bot,2025-03-23 09:39:00,2025-03-23 09:39:00
+10153,Solicitud de Compra,2,Variant 2,Solicitante A,2025-03-05 22:00:00,2025-03-05 22:00:00
+10153,Aprobación Jefe,2,Variant 2,Jefe Operaciones,2025-03-06 06:00:00,2025-03-06 08:10:00
+10153,Cotización,2,Variant 2,Analista Compras,2025-03-06 22:10:00,2025-03-06 22:54:00
+10153,Seleccionar Proveedor,2,Variant 2,Comprador Senior,2025-03-08 15:54:00,2025-03-08 18:07:00
+10153,Emitir Orden de Compra,2,Variant 2,ERP Bot,2025-03-09 07:07:00,2025-03-09 07:07:00
+10153,Recepción Material,2,Variant 2,Bodega Sur,2025-03-09 17:07:00,2025-03-09 17:56:00
+10153,Recepción Factura,2,Variant 2,Contabilidad,2025-03-11 14:56:00,2025-03-11 17:32:00
+10153,Validación Factura,2,Variant 2,Supervisor Finanzas,2025-03-12 07:32:00,2025-03-12 10:23:00
+10153,Pago Proveedor,2,Variant 2,Tesorería,2025-03-14 08:23:00,2025-03-14 09:49:00
+10153,Cerrar Orden,2,Variant 2,ERP Bot,2025-03-15 15:49:00,2025-03-15 15:49:00
+10154,Solicitud de Compra,2,Variant 2,Solicitante A,2025-02-23 09:00:00,2025-02-23 09:00:00
+10154,Aprobación Jefe,2,Variant 2,Jefe Compras,2025-02-23 17:00:00,2025-02-23 17:13:00
+10154,Cotización,2,Variant 2,Analista Compras,2025-02-25 09:13:00,2025-02-25 09:49:00
+10154,Seleccionar Proveedor,2,Variant 2,Comprador Senior,2025-02-25 18:49:00,2025-02-25 21:17:00
+10154,Emitir Orden de Compra,2,Variant 2,Analista Compras,2025-02-26 07:17:00,2025-02-26 07:17:00
+10154,Recepción Material,2,Variant 2,Bodega Sur,2025-02-27 16:17:00,2025-02-27 17:05:00
+10154,Recepción Factura,2,Variant 2,Contabilidad,2025-03-01 05:05:00,2025-03-01 07:40:00
+10154,Validación Factura,2,Variant 2,Analista Finanzas,2025-03-02 01:40:00,2025-03-02 04:31:00
+10154,Pago Proveedor,2,Variant 2,Tesorería,2025-03-03 08:31:00,2025-03-03 09:28:00
+10154,Cerrar Orden,2,Variant 2,ERP Bot,2025-03-04 15:28:00,2025-03-04 15:28:00
+10155,Solicitud de Compra,2,Variant 2,Solicitante B,2025-03-17 19:00:00,2025-03-17 19:00:00
+10155,Aprobación Jefe,2,Variant 2,Jefe Operaciones,2025-03-19 17:00:00,2025-03-19 17:44:00
+10155,Cotización,2,Variant 2,Analista Compras,2025-03-21 07:44:00,2025-03-21 09:42:00
+10155,Seleccionar Proveedor,2,Variant 2,Comprador Senior,2025-03-22 09:42:00,2025-03-22 10:42:00
+10155,Emitir Orden de Compra,2,Variant 2,ERP Bot,2025-03-22 18:42:00,2025-03-22 18:42:00
+10155,Recepción Material,2,Variant 2,Bodega Sur,2025-03-23 06:42:00,2025-03-23 06:48:00
+10155,Recepción Factura,2,Variant 2,Contabilidad,2025-03-24 20:48:00,2025-03-24 21:28:00
+10155,Validación Factura,2,Variant 2,Analista Finanzas,2025-03-26 03:28:00,2025-03-26 04:15:00
+10155,Pago Proveedor,2,Variant 2,Tesorería,2025-03-27 12:15:00,2025-03-27 14:33:00
+10155,Cerrar Orden,2,Variant 2,ERP Bot,2025-03-27 19:33:00,2025-03-27 19:33:00
+10156,Solicitud de Compra,2,Variant 2,Solicitante B,2025-01-04 03:00:00,2025-01-04 03:00:00
+10156,Aprobación Jefe,2,Variant 2,Jefe Operaciones,2025-01-05 05:00:00,2025-01-05 07:15:00
+10156,Cotización,2,Variant 2,Comprador Senior,2025-01-07 03:15:00,2025-01-07 03:28:00
+10156,Seleccionar Proveedor,2,Variant 2,Comprador Senior,2025-01-08 09:28:00,2025-01-08 10:28:00
+10156,Emitir Orden de Compra,2,Variant 2,ERP Bot,2025-01-09 08:28:00,2025-01-09 08:28:00
+10156,Recepción Material,2,Variant 2,Bodega Sur,2025-01-09 16:28:00,2025-01-09 18:18:00
+10156,Recepción Factura,2,Variant 2,Contabilidad,2025-01-10 08:18:00,2025-01-10 10:22:00
+10156,Validación Factura,2,Variant 2,Supervisor Finanzas,2025-01-12 00:22:00,2025-01-12 01:36:00
+10156,Pago Proveedor,2,Variant 2,Tesorería,2025-01-12 13:36:00,2025-01-12 14:43:00
+10156,Cerrar Orden,2,Variant 2,ERP Bot,2025-01-14 11:43:00,2025-01-14 11:43:00
+10157,Solicitud de Compra,4,Variant 4,Solicitante B,2025-03-26 21:00:00,2025-03-26 21:00:00
+10157,Aprobación Jefe,4,Variant 4,Jefe Compras,2025-03-27 20:00:00,2025-03-27 21:46:00
+10157,Cotización,4,Variant 4,Comprador Senior,2025-03-29 00:46:00,2025-03-29 01:27:00
+10157,Seleccionar Proveedor,4,Variant 4,Comprador Senior,2025-03-30 11:27:00,2025-03-30 12:35:00
+10157,Emitir Orden de Compra,4,Variant 4,Analista Compras,2025-04-01 00:35:00,2025-04-01 00:35:00
+10157,Recepción Material,4,Variant 4,Bodega Sur,2025-04-01 17:35:00,2025-04-01 20:13:00
+10157,Recepción Factura,4,Variant 4,Contabilidad,2025-04-02 22:13:00,2025-04-02 23:07:00
+10157,Validación Factura,4,Variant 4,Supervisor Finanzas,2025-04-03 22:07:00,2025-04-03 22:54:00
+10157,Validación Factura,4,Variant 4,Supervisor Finanzas,2025-04-04 17:54:00,2025-04-04 19:00:00
+10157,Pago Proveedor,4,Variant 4,Tesorería,2025-04-06 18:00:00,2025-04-06 19:43:00
+10157,Cerrar Orden,4,Variant 4,ERP Bot,2025-04-08 13:43:00,2025-04-08 13:43:00
+10158,Solicitud de Compra,2,Variant 2,Solicitante A,2025-01-22 14:00:00,2025-01-22 14:00:00
+10158,Aprobación Jefe,2,Variant 2,Jefe Operaciones,2025-01-23 15:00:00,2025-01-23 17:12:00
+10158,Cotización,2,Variant 2,Analista Compras,2025-01-25 08:12:00,2025-01-25 10:34:00
+10158,Seleccionar Proveedor,2,Variant 2,Comprador Senior,2025-01-26 10:34:00,2025-01-26 11:17:00
+10158,Emitir Orden de Compra,2,Variant 2,ERP Bot,2025-01-26 16:17:00,2025-01-26 16:17:00
+10158,Recepción Material,2,Variant 2,Bodega Sur,2025-01-28 06:17:00,2025-01-28 08:19:00
+10158,Recepción Factura,2,Variant 2,Contabilidad,2025-01-28 12:19:00,2025-01-28 12:43:00
+10158,Validación Factura,2,Variant 2,Analista Finanzas,2025-01-29 11:43:00,2025-01-29 12:41:00
+10158,Pago Proveedor,2,Variant 2,Tesorería,2025-01-29 14:41:00,2025-01-29 17:18:00
+10158,Cerrar Orden,2,Variant 2,ERP Bot,2025-01-30 18:18:00,2025-01-30 18:18:00
+10159,Solicitud de Compra,2,Variant 2,Solicitante B,2025-04-16 19:00:00,2025-04-16 19:00:00
+10159,Aprobación Jefe,2,Variant 2,Jefe Compras,2025-04-16 19:00:00,2025-04-16 20:54:00
+10159,Cotización,2,Variant 2,Comprador Senior,2025-04-18 05:54:00,2025-04-18 08:44:00
+10159,Seleccionar Proveedor,2,Variant 2,Comprador Senior,2025-04-18 10:44:00,2025-04-18 11:35:00
+10159,Emitir Orden de Compra,2,Variant 2,ERP Bot,2025-04-20 02:35:00,2025-04-20 02:35:00
+10159,Recepción Material,2,Variant 2,Bodega Sur,2025-04-20 04:35:00,2025-04-20 07:29:00
+10159,Recepción Factura,2,Variant 2,Contabilidad,2025-04-22 00:29:00,2025-04-22 01:32:00
+10159,Validación Factura,2,Variant 2,Supervisor Finanzas,2025-04-22 06:32:00,2025-04-22 07:14:00
+10159,Pago Proveedor,2,Variant 2,Tesorería,2025-04-23 05:14:00,2025-04-23 06:58:00
+10159,Cerrar Orden,2,Variant 2,ERP Bot,2025-04-24 07:58:00,2025-04-24 07:58:00
+10160,Solicitud de Compra,2,Variant 2,Solicitante B,2025-01-14 19:00:00,2025-01-14 19:00:00
+10160,Aprobación Jefe,2,Variant 2,Jefe Operaciones,2025-01-16 08:00:00,2025-01-16 10:25:00
+10160,Cotización,2,Variant 2,Analista Compras,2025-01-17 03:25:00,2025-01-17 04:55:00
+10160,Seleccionar Proveedor,2,Variant 2,Comprador Senior,2025-01-17 16:55:00,2025-01-17 19:32:00
+10160,Emitir Orden de Compra,2,Variant 2,ERP Bot,2025-01-18 20:32:00,2025-01-18 20:32:00
+10160,Recepción Material,2,Variant 2,Bodega Sur,2025-01-19 07:32:00,2025-01-19 08:40:00
+10160,Recepción Factura,2,Variant 2,Contabilidad,2025-01-19 14:40:00,2025-01-19 16:51:00
+10160,Validación Factura,2,Variant 2,Supervisor Finanzas,2025-01-20 10:51:00,2025-01-20 13:01:00
+10160,Pago Proveedor,2,Variant 2,Tesorería,2025-01-21 21:01:00,2025-01-21 21:32:00
+10160,Cerrar Orden,2,Variant 2,ERP Bot,2025-01-23 07:32:00,2025-01-23 07:32:00
+10161,Solicitud de Compra,2,Variant 2,Solicitante B,2025-04-10 23:00:00,2025-04-10 23:00:00
+10161,Aprobación Jefe,2,Variant 2,Jefe Operaciones,2025-04-12 18:00:00,2025-04-12 19:59:00
+10161,Cotización,2,Variant 2,Comprador Senior,2025-04-12 20:59:00,2025-04-12 23:31:00
+10161,Seleccionar Proveedor,2,Variant 2,Comprador Senior,2025-04-13 15:31:00,2025-04-13 16:02:00
+10161,Emitir Orden de Compra,2,Variant 2,ERP Bot,2025-04-14 16:02:00,2025-04-14 16:02:00
+10161,Recepción Material,2,Variant 2,Bodega Norte,2025-04-16 12:02:00,2025-04-16 14:57:00
+10161,Recepción Factura,2,Variant 2,Contabilidad,2025-04-17 16:57:00,2025-04-17 18:19:00
+10161,Validación Factura,2,Variant 2,Analista Finanzas,2025-04-19 04:19:00,2025-04-19 06:33:00
+10161,Pago Proveedor,2,Variant 2,Tesorería,2025-04-19 21:33:00,2025-04-19 22:42:00
+10161,Cerrar Orden,2,Variant 2,ERP Bot,2025-04-20 03:42:00,2025-04-20 03:42:00
+10162,Solicitud de Compra,2,Variant 2,Solicitante B,2025-05-01 19:00:00,2025-05-01 19:00:00
+10162,Aprobación Jefe,2,Variant 2,Jefe Compras,2025-05-02 17:00:00,2025-05-02 18:22:00
+10162,Cotización,2,Variant 2,Analista Compras,2025-05-03 11:22:00,2025-05-03 13:50:00
+10162,Seleccionar Proveedor,2,Variant 2,Comprador Senior,2025-05-04 01:50:00,2025-05-04 04:46:00
+10162,Emitir Orden de Compra,2,Variant 2,ERP Bot,2025-05-06 03:46:00,2025-05-06 03:46:00
+10162,Recepción Material,2,Variant 2,Bodega Norte,2025-05-08 02:46:00,2025-05-08 03:48:00
+10162,Recepción Factura,2,Variant 2,Contabilidad,2025-05-08 16:48:00,2025-05-08 17:57:00
+10162,Validación Factura,2,Variant 2,Supervisor Finanzas,2025-05-09 08:57:00,2025-05-09 09:50:00
+10162,Pago Proveedor,2,Variant 2,Tesorería,2025-05-09 15:50:00,2025-05-09 16:31:00
+10162,Cerrar Orden,2,Variant 2,ERP Bot,2025-05-09 21:31:00,2025-05-09 21:31:00
+10163,Solicitud de Compra,2,Variant 2,Solicitante B,2025-01-08 14:00:00,2025-01-08 14:00:00
+10163,Aprobación Jefe,2,Variant 2,Jefe Operaciones,2025-01-09 10:00:00,2025-01-09 12:40:00
+10163,Cotización,2,Variant 2,Comprador Senior,2025-01-10 05:40:00,2025-01-10 08:09:00
+10163,Seleccionar Proveedor,2,Variant 2,Comprador Senior,2025-01-12 08:09:00,2025-01-12 08:57:00
+10163,Emitir Orden de Compra,2,Variant 2,ERP Bot,2025-01-13 09:57:00,2025-01-13 09:57:00
+10163,Recepción Material,2,Variant 2,Bodega Norte,2025-01-13 17:57:00,2025-01-13 20:26:00
+10163,Recepción Factura,2,Variant 2,Contabilidad,2025-01-14 23:26:00,2025-01-15 01:42:00
+10163,Validación Factura,2,Variant 2,Supervisor Finanzas,2025-01-15 03:42:00,2025-01-15 06:02:00
+10163,Pago Proveedor,2,Variant 2,Tesorería,2025-01-17 01:02:00,2025-01-17 02:44:00
+10163,Cerrar Orden,2,Variant 2,ERP Bot,2025-01-18 07:44:00,2025-01-18 07:44:00
+10164,Solicitud de Compra,2,Variant 2,Solicitante A,2025-01-05 03:00:00,2025-01-05 03:00:00
+10164,Aprobación Jefe,2,Variant 2,Jefe Compras,2025-01-06 16:00:00,2025-01-06 17:39:00
+10164,Cotización,2,Variant 2,Comprador Senior,2025-01-07 16:39:00,2025-01-07 18:04:00
+10164,Seleccionar Proveedor,2,Variant 2,Comprador Senior,2025-01-09 05:04:00,2025-01-09 05:53:00
+10164,Emitir Orden de Compra,2,Variant 2,Analista Compras,2025-01-09 20:53:00,2025-01-09 20:53:00
+10164,Recepción Material,2,Variant 2,Bodega Sur,2025-01-11 11:53:00,2025-01-11 13:55:00
+10164,Recepción Factura,2,Variant 2,Contabilidad,2025-01-12 00:55:00,2025-01-12 02:30:00
+10164,Validación Factura,2,Variant 2,Supervisor Finanzas,2025-01-12 15:30:00,2025-01-12 17:20:00
+10164,Pago Proveedor,2,Variant 2,Tesorería,2025-01-13 16:20:00,2025-01-13 17:57:00
+10164,Cerrar Orden,2,Variant 2,ERP Bot,2025-01-14 10:57:00,2025-01-14 10:57:00
+10165,Solicitud de Compra,2,Variant 2,Solicitante B,2025-01-31 14:00:00,2025-01-31 14:00:00
+10165,Aprobación Jefe,2,Variant 2,Jefe Operaciones,2025-02-02 01:00:00,2025-02-02 02:02:00
+10165,Cotización,2,Variant 2,Analista Compras,2025-02-02 14:02:00,2025-02-02 15:41:00
+10165,Seleccionar Proveedor,2,Variant 2,Comprador Senior,2025-02-03 21:41:00,2025-02-03 22:21:00
+10165,Emitir Orden de Compra,2,Variant 2,Analista Compras,2025-02-04 09:21:00,2025-02-04 09:21:00
+10165,Recepción Material,2,Variant 2,Bodega Sur,2025-02-04 17:21:00,2025-02-04 19:30:00
+10165,Recepción Factura,2,Variant 2,Contabilidad,2025-02-05 14:30:00,2025-02-05 16:36:00
+10165,Validación Factura,2,Variant 2,Analista Finanzas,2025-02-07 04:36:00,2025-02-07 07:01:00
+10165,Pago Proveedor,2,Variant 2,Tesorería,2025-02-07 13:01:00,2025-02-07 14:44:00
+10165,Cerrar Orden,2,Variant 2,ERP Bot,2025-02-07 17:44:00,2025-02-07 17:44:00
+10166,Solicitud de Compra,2,Variant 2,Solicitante B,2025-03-02 07:00:00,2025-03-02 07:00:00
+10166,Aprobación Jefe,2,Variant 2,Jefe Operaciones,2025-03-03 06:00:00,2025-03-03 07:08:00
+10166,Cotización,2,Variant 2,Comprador Senior,2025-03-04 18:08:00,2025-03-04 20:33:00
+10166,Seleccionar Proveedor,2,Variant 2,Comprador Senior,2025-03-04 21:33:00,2025-03-04 23:03:00
+10166,Emitir Orden de Compra,2,Variant 2,Analista Compras,2025-03-05 06:03:00,2025-03-05 06:03:00
+10166,Recepción Material,2,Variant 2,Bodega Norte,2025-03-06 20:03:00,2025-03-06 22:58:00
+10166,Recepción Factura,2,Variant 2,Contabilidad,2025-03-08 10:58:00,2025-03-08 13:27:00
+10166,Validación Factura,2,Variant 2,Supervisor Finanzas,2025-03-09 11:27:00,2025-03-09 12:41:00
+10166,Pago Proveedor,2,Variant 2,Tesorería,2025-03-10 20:41:00,2025-03-10 23:35:00
+10166,Cerrar Orden,2,Variant 2,ERP Bot,2025-03-12 22:35:00,2025-03-12 22:35:00
+10167,Solicitud de Compra,2,Variant 2,Solicitante A,2025-03-23 17:00:00,2025-03-23 17:00:00
+10167,Aprobación Jefe,2,Variant 2,Jefe Operaciones,2025-03-24 14:00:00,2025-03-24 16:45:00
+10167,Cotización,2,Variant 2,Comprador Senior,2025-03-26 07:45:00,2025-03-26 10:28:00
+10167,Seleccionar Proveedor,2,Variant 2,Comprador Senior,2025-03-26 15:28:00,2025-03-26 15:48:00
+10167,Emitir Orden de Compra,2,Variant 2,ERP Bot,2025-03-27 12:48:00,2025-03-27 12:48:00
+10167,Recepción Material,2,Variant 2,Bodega Sur,2025-03-28 08:48:00,2025-03-28 10:10:00
+10167,Recepción Factura,2,Variant 2,Contabilidad,2025-03-30 00:10:00,2025-03-30 01:20:00
+10167,Validación Factura,2,Variant 2,Supervisor Finanzas,2025-03-31 05:20:00,2025-03-31 06:31:00
+10167,Pago Proveedor,2,Variant 2,Tesorería,2025-04-01 15:31:00,2025-04-01 18:03:00
+10167,Cerrar Orden,2,Variant 2,ERP Bot,2025-04-02 20:03:00,2025-04-02 20:03:00
+10168,Solicitud de Compra,1,Variant 1,Solicitante A,2025-03-28 00:00:00,2025-03-28 00:00:00
+10168,Aprobación Jefe,1,Variant 1,Jefe Operaciones,2025-03-28 10:00:00,2025-03-28 10:55:00
+10168,Cotización,1,Variant 1,Analista Compras,2025-03-28 16:55:00,2025-03-28 17:23:00
+10168,Seleccionar Proveedor,1,Variant 1,Comprador Senior,2025-03-30 04:23:00,2025-03-30 06:26:00
+10168,Cotización,1,Variant 1,Analista Compras,2025-03-31 07:26:00,2025-03-31 07:34:00
+10168,Emitir Orden de Compra,1,Variant 1,Analista Compras,2025-03-31 13:34:00,2025-03-31 13:34:00
+10168,Recepción Material,1,Variant 1,Bodega Norte,2025-03-31 22:34:00,2025-04-01 01:14:00
+10168,Recepción Factura,1,Variant 1,Contabilidad,2025-04-02 01:14:00,2025-04-02 04:03:00
+10168,Validación Factura,1,Variant 1,Supervisor Finanzas,2025-04-02 19:03:00,2025-04-02 20:03:00
+10168,Pago Proveedor,1,Variant 1,Tesorería,2025-04-04 12:03:00,2025-04-04 13:58:00
+10168,Cerrar Orden,1,Variant 1,ERP Bot,2025-04-04 21:58:00,2025-04-04 21:58:00
+10169,Solicitud de Compra,3,Variant 3,Solicitante B,2025-02-13 14:00:00,2025-02-13 14:00:00
+10169,Aprobación Jefe,3,Variant 3,Jefe Operaciones,2025-02-14 07:00:00,2025-02-14 09:20:00
+10169,Aprobación Jefe,3,Variant 3,Jefe Compras,2025-02-16 05:20:00,2025-02-16 05:56:00
+10169,Cotización,3,Variant 3,Comprador Senior,2025-02-17 19:56:00,2025-02-17 22:29:00
+10169,Seleccionar Proveedor,3,Variant 3,Comprador Senior,2025-02-19 21:29:00,2025-02-20 00:12:00
+10169,Emitir Orden de Compra,3,Variant 3,Analista Compras,2025-02-21 09:12:00,2025-02-21 09:12:00
+10169,Recepción Material,3,Variant 3,Bodega Norte,2025-02-22 15:12:00,2025-02-22 16:42:00
+10169,Recepción Factura,3,Variant 3,Contabilidad,2025-02-23 20:42:00,2025-02-23 21:06:00
+10169,Validación Factura,3,Variant 3,Supervisor Finanzas,2025-02-24 23:06:00,2025-02-25 00:41:00
+10169,Pago Proveedor,3,Variant 3,Tesorería,2025-02-25 19:41:00,2025-02-25 20:22:00
+10169,Cerrar Orden,3,Variant 3,ERP Bot,2025-02-25 20:22:00,2025-02-25 20:22:00
+10170,Solicitud de Compra,4,Variant 4,Solicitante B,2025-05-01 15:00:00,2025-05-01 15:00:00
+10170,Aprobación Jefe,4,Variant 4,Jefe Operaciones,2025-05-01 15:00:00,2025-05-01 16:18:00
+10170,Cotización,4,Variant 4,Analista Compras,2025-05-03 06:18:00,2025-05-03 07:34:00
+10170,Seleccionar Proveedor,4,Variant 4,Comprador Senior,2025-05-04 18:34:00,2025-05-04 18:37:00
+10170,Emitir Orden de Compra,4,Variant 4,Analista Compras,2025-05-05 06:37:00,2025-05-05 06:37:00
+10170,Recepción Material,4,Variant 4,Bodega Sur,2025-05-06 09:37:00,2025-05-06 12:02:00
+10170,Recepción Factura,4,Variant 4,Contabilidad,2025-05-06 22:02:00,2025-05-06 23:07:00
+10170,Validación Factura,4,Variant 4,Supervisor Finanzas,2025-05-07 13:07:00,2025-05-07 14:45:00
+10170,Validación Factura,4,Variant 4,Analista Finanzas,2025-05-08 17:45:00,2025-05-08 18:07:00
+10170,Pago Proveedor,4,Variant 4,Tesorería,2025-05-10 18:07:00,2025-05-10 20:21:00
+10170,Cerrar Orden,4,Variant 4,ERP Bot,2025-05-11 14:21:00,2025-05-11 14:21:00
+10171,Solicitud de Compra,2,Variant 2,Solicitante B,2025-02-08 15:00:00,2025-02-08 15:00:00
+10171,Aprobación Jefe,2,Variant 2,Jefe Operaciones,2025-02-09 19:00:00,2025-02-09 21:40:00
+10171,Cotización,2,Variant 2,Analista Compras,2025-02-11 04:40:00,2025-02-11 07:21:00
+10171,Seleccionar Proveedor,2,Variant 2,Comprador Senior,2025-02-11 08:21:00,2025-02-11 09:45:00
+10171,Emitir Orden de Compra,2,Variant 2,ERP Bot,2025-02-11 12:45:00,2025-02-11 12:45:00
+10171,Recepción Material,2,Variant 2,Bodega Sur,2025-02-11 18:45:00,2025-02-11 19:34:00
+10171,Recepción Factura,2,Variant 2,Contabilidad,2025-02-12 03:34:00,2025-02-12 04:44:00
+10171,Validación Factura,2,Variant 2,Analista Finanzas,2025-02-12 18:44:00,2025-02-12 18:48:00
+10171,Pago Proveedor,2,Variant 2,Tesorería,2025-02-12 18:48:00,2025-02-12 19:28:00
+10171,Cerrar Orden,2,Variant 2,ERP Bot,2025-02-13 08:28:00,2025-02-13 08:28:00
+10172,Solicitud de Compra,2,Variant 2,Solicitante A,2025-02-19 13:00:00,2025-02-19 13:00:00
+10172,Aprobación Jefe,2,Variant 2,Jefe Compras,2025-02-19 18:00:00,2025-02-19 19:26:00
+10172,Cotización,2,Variant 2,Comprador Senior,2025-02-20 12:26:00,2025-02-20 12:42:00
+10172,Seleccionar Proveedor,2,Variant 2,Comprador Senior,2025-02-21 22:42:00,2025-02-21 23:02:00
+10172,Emitir Orden de Compra,2,Variant 2,ERP Bot,2025-02-22 10:02:00,2025-02-22 10:02:00
+10172,Recepción Material,2,Variant 2,Bodega Norte,2025-02-23 10:02:00,2025-02-23 11:08:00
+10172,Recepción Factura,2,Variant 2,Contabilidad,2025-02-25 08:08:00,2025-02-25 08:41:00
+10172,Validación Factura,2,Variant 2,Analista Finanzas,2025-02-26 12:41:00,2025-02-26 14:21:00
+10172,Pago Proveedor,2,Variant 2,Tesorería,2025-02-27 02:21:00,2025-02-27 02:31:00
+10172,Cerrar Orden,2,Variant 2,ERP Bot,2025-03-01 01:31:00,2025-03-01 01:31:00
+10173,Solicitud de Compra,2,Variant 2,Solicitante B,2025-03-31 03:00:00,2025-03-31 03:00:00
+10173,Aprobación Jefe,2,Variant 2,Jefe Compras,2025-04-01 19:00:00,2025-04-01 19:42:00
+10173,Cotización,2,Variant 2,Analista Compras,2025-04-03 04:42:00,2025-04-03 07:04:00
+10173,Seleccionar Proveedor,2,Variant 2,Comprador Senior,2025-04-04 13:04:00,2025-04-04 14:10:00
+10173,Emitir Orden de Compra,2,Variant 2,Analista Compras,2025-04-05 02:10:00,2025-04-05 02:10:00
+10173,Recepción Material,2,Variant 2,Bodega Norte,2025-04-06 20:10:00,2025-04-06 20:25:00
+10173,Recepción Factura,2,Variant 2,Contabilidad,2025-04-07 11:25:00,2025-04-07 11:55:00
+10173,Validación Factura,2,Variant 2,Analista Finanzas,2025-04-07 11:55:00,2025-04-07 13:20:00
+10173,Pago Proveedor,2,Variant 2,Tesorería,2025-04-09 02:20:00,2025-04-09 03:32:00
+10173,Cerrar Orden,2,Variant 2,ERP Bot,2025-04-10 04:32:00,2025-04-10 04:32:00
+10174,Solicitud de Compra,5,Variant 5,Solicitante A,2025-03-05 04:00:00,2025-03-05 04:00:00
+10174,Aprobación Jefe,5,Variant 5,Jefe Compras,2025-03-05 09:00:00,2025-03-05 10:37:00
+10174,Aprobación Jefe,5,Variant 5,Jefe Compras,2025-03-06 17:37:00,2025-03-06 18:19:00
+10174,Cotización,5,Variant 5,Comprador Senior,2025-03-08 09:19:00,2025-03-08 12:16:00
+10174,Cotización,5,Variant 5,Analista Compras,2025-03-08 15:16:00,2025-03-08 17:58:00
+10174,Seleccionar Proveedor,5,Variant 5,Comprador Senior,2025-03-10 10:58:00,2025-03-10 12:31:00
+10174,Emitir Orden de Compra,5,Variant 5,ERP Bot,2025-03-12 08:31:00,2025-03-12 08:31:00
+10174,Recepción Material,5,Variant 5,Bodega Norte,2025-03-13 15:31:00,2025-03-13 16:05:00
+10174,Recepción Factura,5,Variant 5,Contabilidad,2025-03-15 03:05:00,2025-03-15 04:28:00
+10174,Validación Factura,5,Variant 5,Analista Finanzas,2025-03-17 02:28:00,2025-03-17 04:22:00
+10174,Pago Proveedor,5,Variant 5,Tesorería,2025-03-19 00:22:00,2025-03-19 00:29:00
+10174,Cerrar Orden,5,Variant 5,ERP Bot,2025-03-19 22:29:00,2025-03-19 22:29:00
+10175,Solicitud de Compra,1,Variant 1,Solicitante B,2025-03-15 02:00:00,2025-03-15 02:00:00
+10175,Aprobación Jefe,1,Variant 1,Jefe Compras,2025-03-16 14:00:00,2025-03-16 14:50:00
+10175,Cotización,1,Variant 1,Comprador Senior,2025-03-17 12:50:00,2025-03-17 15:11:00
+10175,Seleccionar Proveedor,1,Variant 1,Comprador Senior,2025-03-18 08:11:00,2025-03-18 10:12:00
+10175,Cotización,1,Variant 1,Analista Compras,2025-03-19 19:12:00,2025-03-19 19:31:00
+10175,Emitir Orden de Compra,1,Variant 1,Analista Compras,2025-03-20 23:31:00,2025-03-20 23:31:00
+10175,Recepción Material,1,Variant 1,Bodega Sur,2025-03-22 09:31:00,2025-03-22 10:40:00
+10175,Recepción Factura,1,Variant 1,Contabilidad,2025-03-22 10:40:00,2025-03-22 12:38:00
+10175,Validación Factura,1,Variant 1,Supervisor Finanzas,2025-03-22 13:38:00,2025-03-22 14:27:00
+10175,Pago Proveedor,1,Variant 1,Tesorería,2025-03-23 05:27:00,2025-03-23 08:07:00
+10175,Cerrar Orden,1,Variant 1,ERP Bot,2025-03-25 06:07:00,2025-03-25 06:07:00
+10176,Solicitud de Compra,2,Variant 2,Solicitante B,2025-03-12 03:00:00,2025-03-12 03:00:00
+10176,Aprobación Jefe,2,Variant 2,Jefe Operaciones,2025-03-12 12:00:00,2025-03-12 14:23:00
+10176,Cotización,2,Variant 2,Comprador Senior,2025-03-13 16:23:00,2025-03-13 17:47:00
+10176,Seleccionar Proveedor,2,Variant 2,Comprador Senior,2025-03-13 23:47:00,2025-03-14 00:17:00
+10176,Emitir Orden de Compra,2,Variant 2,ERP Bot,2025-03-14 02:17:00,2025-03-14 02:17:00
+10176,Recepción Material,2,Variant 2,Bodega Norte,2025-03-14 04:17:00,2025-03-14 05:04:00
+10176,Recepción Factura,2,Variant 2,Contabilidad,2025-03-15 12:04:00,2025-03-15 12:33:00
+10176,Validación Factura,2,Variant 2,Supervisor Finanzas,2025-03-15 14:33:00,2025-03-15 15:00:00
+10176,Pago Proveedor,2,Variant 2,Tesorería,2025-03-16 22:00:00,2025-03-17 00:50:00
+10176,Cerrar Orden,2,Variant 2,ERP Bot,2025-03-17 03:50:00,2025-03-17 03:50:00
+10177,Solicitud de Compra,4,Variant 4,Solicitante B,2025-04-29 21:00:00,2025-04-29 21:00:00
+10177,Aprobación Jefe,4,Variant 4,Jefe Compras,2025-05-01 02:00:00,2025-05-01 02:22:00
+10177,Cotización,4,Variant 4,Comprador Senior,2025-05-02 13:22:00,2025-05-02 14:56:00
+10177,Seleccionar Proveedor,4,Variant 4,Comprador Senior,2025-05-04 11:56:00,2025-05-04 13:32:00
+10177,Emitir Orden de Compra,4,Variant 4,Analista Compras,2025-05-06 04:32:00,2025-05-06 04:32:00
+10177,Recepción Material,4,Variant 4,Bodega Norte,2025-05-06 06:32:00,2025-05-06 08:49:00
+10177,Recepción Factura,4,Variant 4,Contabilidad,2025-05-06 12:49:00,2025-05-06 14:08:00
+10177,Validación Factura,4,Variant 4,Analista Finanzas,2025-05-06 20:08:00,2025-05-06 22:22:00
+10177,Validación Factura,4,Variant 4,Supervisor Finanzas,2025-05-08 08:22:00,2025-05-08 09:23:00
+10177,Pago Proveedor,4,Variant 4,Tesorería,2025-05-08 21:23:00,2025-05-08 22:13:00
+10177,Cerrar Orden,4,Variant 4,ERP Bot,2025-05-10 10:13:00,2025-05-10 10:13:00
+10178,Solicitud de Compra,2,Variant 2,Solicitante B,2025-04-12 00:00:00,2025-04-12 00:00:00
+10178,Aprobación Jefe,2,Variant 2,Jefe Operaciones,2025-04-13 05:00:00,2025-04-13 07:54:00
+10178,Cotización,2,Variant 2,Analista Compras,2025-04-13 17:54:00,2025-04-13 18:22:00
+10178,Seleccionar Proveedor,2,Variant 2,Comprador Senior,2025-04-14 19:22:00,2025-04-14 21:44:00
+10178,Emitir Orden de Compra,2,Variant 2,ERP Bot,2025-04-16 15:44:00,2025-04-16 15:44:00
+10178,Recepción Material,2,Variant 2,Bodega Sur,2025-04-18 05:44:00,2025-04-18 08:02:00
+10178,Recepción Factura,2,Variant 2,Contabilidad,2025-04-19 04:02:00,2025-04-19 05:34:00
+10178,Validación Factura,2,Variant 2,Supervisor Finanzas,2025-04-20 07:34:00,2025-04-20 09:11:00
+10178,Pago Proveedor,2,Variant 2,Tesorería,2025-04-21 23:11:00,2025-04-22 00:35:00
+10178,Cerrar Orden,2,Variant 2,ERP Bot,2025-04-23 12:35:00,2025-04-23 12:35:00
+10179,Solicitud de Compra,2,Variant 2,Solicitante B,2025-02-18 12:00:00,2025-02-18 12:00:00
+10179,Aprobación Jefe,2,Variant 2,Jefe Compras,2025-02-18 12:00:00,2025-02-18 13:43:00
+10179,Cotización,2,Variant 2,Analista Compras,2025-02-20 03:43:00,2025-02-20 04:57:00
+10179,Seleccionar Proveedor,2,Variant 2,Comprador Senior,2025-02-20 12:57:00,2025-02-20 15:11:00
+10179,Emitir Orden de Compra,2,Variant 2,Analista Compras,2025-02-20 15:11:00,2025-02-20 15:11:00
+10179,Recepción Material,2,Variant 2,Bodega Sur,2025-02-21 04:11:00,2025-02-21 05:09:00
+10179,Recepción Factura,2,Variant 2,Contabilidad,2025-02-23 01:09:00,2025-02-23 01:16:00
+10179,Validación Factura,2,Variant 2,Analista Finanzas,2025-02-24 09:16:00,2025-02-24 11:39:00
+10179,Pago Proveedor,2,Variant 2,Tesorería,2025-02-24 13:39:00,2025-02-24 14:05:00
+10179,Cerrar Orden,2,Variant 2,ERP Bot,2025-02-25 12:05:00,2025-02-25 12:05:00
+10180,Solicitud de Compra,3,Variant 3,Solicitante B,2025-02-01 00:00:00,2025-02-01 00:00:00
+10180,Aprobación Jefe,3,Variant 3,Jefe Operaciones,2025-02-02 12:00:00,2025-02-02 12:25:00
+10180,Aprobación Jefe,3,Variant 3,Jefe Compras,2025-02-03 01:25:00,2025-02-03 03:52:00
+10180,Cotización,3,Variant 3,Analista Compras,2025-02-04 09:52:00,2025-02-04 11:17:00
+10180,Seleccionar Proveedor,3,Variant 3,Comprador Senior,2025-02-06 07:17:00,2025-02-06 09:23:00
+10180,Emitir Orden de Compra,3,Variant 3,Analista Compras,2025-02-07 23:23:00,2025-02-07 23:23:00
+10180,Recepción Material,3,Variant 3,Bodega Sur,2025-02-09 21:23:00,2025-02-09 21:34:00
+10180,Recepción Factura,3,Variant 3,Contabilidad,2025-02-10 00:34:00,2025-02-10 00:56:00
+10180,Validación Factura,3,Variant 3,Supervisor Finanzas,2025-02-11 03:56:00,2025-02-11 05:27:00
+10180,Pago Proveedor,3,Variant 3,Tesorería,2025-02-11 19:27:00,2025-02-11 19:59:00
+10180,Cerrar Orden,3,Variant 3,ERP Bot,2025-02-13 11:59:00,2025-02-13 11:59:00

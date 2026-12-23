@@ -1,0 +1,15 @@
+﻿traspaso;eventos;espera_media_h;espera_mediana_h;espera_total_h;% espera total;destino;responsable destino
+Aprobación Jefe → Cotización;180;26,06;27,0;4691,0;11,43;Cotización;Analista Compras / Comprador Senior
+Cotización → Seleccionar Proveedor;180;24,54;24,5;4418,0;10,76;Seleccionar Proveedor;Comprador Senior
+Recepción Material → Recepción Factura;180;24,51;26,0;4412,0;10,75;Recepción Factura;Contabilidad
+Emitir Orden de Compra → Recepción Material;180;24,42;24,5;4396,0;10,71;Recepción Material;Bodega Norte / Bodega Sur
+Recepción Factura → Validación Factura;180;24,37;26,0;4386,0;10,69;Validación Factura;Analista Finanzas / Supervisor Finanzas
+Solicitud de Compra → Aprobación Jefe;180;24,21;25,0;4357,0;10,62;Aprobación Jefe;Jefe Compras / Jefe Operaciones
+Pago Proveedor → Cerrar Orden;180;23,9;24,0;4302,0;10,48;Cerrar Orden;ERP Bot
+Seleccionar Proveedor → Emitir Orden de Compra;166;25,61;25,0;4252,0;10,36;Emitir Orden de Compra;Analista Compras / ERP Bot
+Validación Factura → Pago Proveedor;180;22,59;22,0;4067,0;9,91;Pago Proveedor;Tesorería
+Aprobación Jefe → Aprobación Jefe;30;25,37;28,0;761,0;1,85;Aprobación Jefe;Jefe Compras / Jefe Operaciones
+Seleccionar Proveedor → Cotización;14;25,21;29,5;353,0;0,86;Cotización;Analista Compras / Comprador Senior
+Cotización → Emitir Orden de Compra;14;24,86;25,0;348,0;0,85;Emitir Orden de Compra;Analista Compras / ERP Bot
+Validación Factura → Validación Factura;10;23,9;25,0;239,0;0,58;Validación Factura;Analista Finanzas / Supervisor Finanzas
+Cotización → Cotización;4;15,5;13,5;62,0;0,15;Cotización;Analista Compras / Comprador Senior
