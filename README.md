@@ -6,7 +6,13 @@ Este análisis reconstruye el proceso real de compras a partir de su *event log*
 
 > Datos **sintéticos**: 180 solicitudes de compra, 1.858 eventos, 10 actividades y 13 responsables, de enero a mayo de 2025.
 
+### ▶ [Abrir el tablero interactivo](https://bu-datacontrol.github.io/process-mining-compras/)
+
+Mapa del proceso, cuellos de botella, **simulador de mejoras** (cada palanca recalculada caso a caso) y explorador de solicitudes con su línea de tiempo.
+
 📓 **[Ver el notebook completo](process_mining_compras.ipynb)**
+
+![Simulador de mejoras del tablero](images/07_tablero_simulador.png)
 
 ---
 
@@ -66,6 +72,24 @@ Las palancas medibles (bot + reprocesos) bajan el lead time de **10,0 a 7,6 día
 5. **Desempeño.** Se miden el lead time, la eficiencia de flujo y la espera por traspaso.
 6. **Reprocesos y recursos.** Se usan pruebas estadísticas (Mann-Whitney, chi-cuadrado) antes de atribuir causas a personas.
 7. **Decisión.** Las palancas se cuantifican caso a caso y se combinan en un escenario sin doble conteo.
+
+## Tablero interactivo
+
+`index.html` es un solo archivo, sin librerías externas, que se genera desde las tablas de `output/`:
+
+```bash
+python dashboard/build_dashboard.py
+```
+
+| Pestaña | Qué muestra |
+|---|---|
+| Resumen | KPIs, distribución del lead time, trabajo vs. espera y hallazgos |
+| Mapa del proceso | Grafo de seguimiento directo con casos o espera mediana por flecha, rutas y actividades |
+| Cuellos de botella | Espera por traspaso, bot vs. analista, costo de los reprocesos y carga por responsable |
+| Simulador de mejoras | Activa las palancas (bot por evento, sin reprocesos, SLA) y recalcula el lead time caso a caso, sin doble conteo |
+| Explorador de casos | Búsqueda, filtros, línea de tiempo de cada solicitud y exportación a CSV |
+
+Los filtros por mes y por ruta recalculan todas las pestañas.
 
 ## Salida para Power BI
 

@@ -1,0 +1,377 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Process Mining · Proceso de Compras (Procure-to-Pay)</title>
+<style>
+:root{--navy:#1B2A41;--navy2:#2F4858;--gold:#A8894F;--txt:#191919;--gris:#666;--borde:#E1E4E8;--fondo:#F4F5F7;
+  --sombra:0 1px 2px rgba(20,30,45,.04),0 2px 6px rgba(20,30,45,.06);
+  --ok:#00b894;--ko:#dc3c3d;--azul:#257de0;--nar:#f47230;--ama:#f2a600;--rosa:#ee7fac;--cur:#9AA3B0}
+*{box-sizing:border-box}
+body{margin:0;background:var(--fondo);color:var(--txt);font:13.5px/1.45 'Segoe UI',Roboto,Arial,sans-serif;-webkit-font-smoothing:antialiased}
+.barra{background:var(--navy);color:#fff;padding:12px 22px;display:flex;justify-content:space-between;align-items:center;gap:14px;flex-wrap:wrap}
+.barra span{display:block;font-size:10px;letter-spacing:1px;text-transform:uppercase;color:#9AA3B8}
+.barra strong{font-size:16px;font-weight:600}
+.tabs{display:flex;gap:6px;flex-wrap:wrap}
+.tabs button{font:600 12.5px 'Segoe UI',Arial,sans-serif;color:#C9D1E0;background:rgba(255,255,255,.06);border:1px solid rgba(255,255,255,.16);border-radius:7px;padding:7px 13px;cursor:pointer}
+.tabs button[aria-selected="true"]{background:#fff;color:var(--navy);border-color:#fff}
+.filtros{background:#fff;border-bottom:1px solid var(--borde);padding:9px 22px;display:flex;gap:18px;flex-wrap:wrap;align-items:center;position:sticky;top:0;z-index:5}
+.filtros b{font-size:10.5px;text-transform:uppercase;letter-spacing:.7px;color:var(--gris);margin-right:4px}
+.chips{display:flex;gap:5px;flex-wrap:wrap;align-items:center}
+.chip{all:unset;cursor:pointer;font-size:12px;padding:4px 10px;border-radius:999px;border:1px solid var(--borde);background:#fff;display:inline-flex;align-items:center;gap:6px}
+.chip[aria-pressed="true"]{background:var(--navy);color:#fff;border-color:var(--navy)}
+.chip i{width:9px;height:9px;border-radius:50%;display:inline-block}
+.limpiar{all:unset;cursor:pointer;font-size:12px;color:var(--azul);text-decoration:underline}
+.resumen-filtro{font-size:12px;color:var(--gris);margin-left:auto}
+main{max-width:1440px;margin:0 auto;padding:14px 22px 30px}
+.intro{background:#fff;border:1px solid var(--borde);border-left:4px solid var(--gold);border-radius:9px;padding:10px 14px;margin-bottom:12px;box-shadow:var(--sombra)}
+.intro b{color:var(--navy)}
+.kpis{display:grid;grid-template-columns:repeat(5,minmax(0,1fr));gap:10px;margin-bottom:12px}
+.kpi{background:#fff;border:1px solid var(--borde);border-top:3px solid var(--navy2);border-radius:9px;padding:9px 12px;box-shadow:var(--sombra);min-width:0}
+.kpi h3{margin:0;font-size:9.5px;letter-spacing:.7px;text-transform:uppercase;color:var(--gris)}
+.kpi .v{font-size:1.4rem;font-weight:700;color:var(--navy);margin:2px 0;white-space:nowrap}
+.kpi .s{font-size:11px;color:var(--gris)}
+.grid{display:grid;grid-template-columns:repeat(12,minmax(0,1fr));gap:12px}
+.card{background:#fff;border:1px solid var(--borde);border-radius:9px;padding:12px 14px;box-shadow:var(--sombra);min-width:0}
+.card h2{margin:0 0 2px;font-size:13.5px;color:var(--navy)}
+.card .sub{margin:0 0 9px;font-size:11.5px;color:var(--gris)}
+.c4{grid-column:span 4}.c5{grid-column:span 5}.c6{grid-column:span 6}.c7{grid-column:span 7}.c8{grid-column:span 8}.c12{grid-column:span 12}
+svg{display:block;width:100%;overflow:visible}
+svg text{font-family:'Segoe UI',Roboto,Arial,sans-serif}
+.eje{font-size:10.5px;fill:#666}.lbl{font-size:11px;fill:#191919}.lblb{font-size:11px;fill:#191919;font-weight:700}.rej{stroke:#EEF0F2}
+table{width:100%;border-collapse:collapse;font-size:12px}
+th{font-size:10px;text-transform:uppercase;letter-spacing:.6px;color:var(--gris);text-align:right;padding:6px 7px;border-bottom:1px solid var(--borde);white-space:nowrap}
+td{padding:5px 7px;border-bottom:1px solid #F1F2F4;text-align:right;font-variant-numeric:tabular-nums;white-space:nowrap}
+th.l,td.l{text-align:left}td.w{white-space:normal}
+th.ord{cursor:pointer}tr.fila{cursor:pointer}tr.fila:hover td{background:#F6F8FB}tr.sel td{background:#EAF2FD}
+.tag{display:inline-flex;align-items:center;gap:5px;font-weight:600}.tag i{width:9px;height:9px;border-radius:2px;display:inline-block}
+.hall{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:10px}
+.hall div{border:1px solid var(--borde);border-left:4px solid var(--navy2);border-radius:8px;padding:9px 11px;font-size:12.5px}
+.hall b{display:block;color:var(--navy);margin-bottom:2px}
+.seg{display:inline-flex;border:1px solid var(--borde);border-radius:8px;overflow:hidden}
+.seg button{all:unset;cursor:pointer;font-size:12px;padding:5px 11px;border-right:1px solid var(--borde)}
+.seg button:last-child{border-right:0}.seg button[aria-pressed="true"]{background:var(--navy);color:#fff}
+.palanca{border:1px solid var(--borde);border-radius:9px;padding:10px 12px;margin-bottom:9px}
+.palanca h4{margin:0 0 3px;font-size:12.5px;color:var(--navy);display:flex;justify-content:space-between;gap:8px;align-items:center}
+.palanca p{margin:0 0 7px;font-size:11.5px;color:var(--gris)}
+.palanca input[type=range]{width:100%;accent-color:var(--navy)}
+.switch{display:inline-flex;gap:6px;align-items:center;font-size:12px;cursor:pointer}
+.switch input{accent-color:var(--navy);width:16px;height:16px}
+.big{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:8px;margin-bottom:10px}
+.big div{background:#F7F8FA;border-radius:8px;padding:8px 10px}
+.big span{display:block;font-size:10px;text-transform:uppercase;letter-spacing:.6px;color:var(--gris);font-weight:700}
+.big b{font-size:1.3rem;color:var(--navy)}
+.controles{display:flex;gap:10px;flex-wrap:wrap;align-items:center;margin-bottom:8px;font-size:12px}
+.controles input,.controles select{font:inherit;padding:5px 8px;border:1px solid var(--borde);border-radius:6px}
+.btn{all:unset;cursor:pointer;font-size:12px;font-weight:600;padding:6px 11px;border-radius:6px;background:#fff;color:var(--navy);border:1px solid var(--borde)}
+.pag{display:flex;gap:8px;align-items:center;justify-content:flex-end;margin-top:8px;font-size:12px}
+.det-kv{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:6px;margin-bottom:10px}
+.det-kv > div{background:#F7F8FA;border-radius:7px;padding:6px 8px}
+.det-kv > div > span{display:block;font-size:9.5px;text-transform:uppercase;letter-spacing:.6px;color:var(--gris);font-weight:700}
+.vacio{color:var(--gris);font-size:12.5px;padding:30px 0;text-align:center}
+.tip{position:fixed;pointer-events:none;background:#1B2A41;color:#fff;font-size:11.5px;padding:7px 9px;border-radius:6px;opacity:0;transition:opacity .08s;z-index:20;max-width:300px}
+.tip b{display:block}
+.nota{font-size:11px;color:var(--gris);margin-top:12px}
+.scroll{max-height:420px;overflow:auto}
+#t-matriz,#t-rutas,#t-casos,#t-recursos{overflow-x:auto}
+[hidden]{display:none!important}
+@media(max-width:1100px){.c4,.c5,.c6,.c7,.c8{grid-column:span 12}.kpis{grid-template-columns:repeat(2,minmax(0,1fr))}.hall{grid-template-columns:1fr}.big,.det-kv{grid-template-columns:repeat(2,minmax(0,1fr))}}
+</style>
+</head>
+<body>
+<header class="barra">
+  <div><span>Portafolio · Minería de procesos con PM4Py</span><strong>Proceso de Compras (Procure-to-Pay)</strong></div>
+  <nav class="tabs">
+    <button data-tab="resumen" aria-selected="true">Resumen</button>
+    <button data-tab="flujo" aria-selected="false">Mapa del proceso</button>
+    <button data-tab="cuellos" aria-selected="false">Cuellos de botella</button>
+    <button data-tab="simulador" aria-selected="false">Simulador de mejoras</button>
+    <button data-tab="casos" aria-selected="false">Explorador de casos</button>
+  </nav>
+</header>
+<div class="filtros">
+  <div class="chips" id="f-mes"><b>Mes</b></div>
+  <div class="chips" id="f-tipo"><b>Ruta</b></div>
+  <button class="limpiar" id="limpiar">Quitar filtros</button>
+  <div class="resumen-filtro" id="resumen-filtro"></div>
+</div>
+<main>
+<section id="tab-resumen">
+  <div class="intro"><b>Pregunta:</b> ¿por qué una solicitud de compra tarda 10 días en cerrarse si el trabajo efectivo suma menos de 12 horas?
+    Datos sintéticos de un ERP · 180 solicitudes · 1.858 eventos · enero a mayo de 2025.</div>
+  <div class="kpis" id="kpis"></div>
+  <div class="grid">
+    <div class="card c7"><h2>Distribución del lead time</h2><p class="sub">Días desde la solicitud hasta el cierre de la orden · línea = promedio</p><div id="g-hist"></div></div>
+    <div class="card c5"><h2>¿En qué se va el tiempo de una solicitud?</h2><p class="sub">Horas promedio por caso: trabajo efectivo vs. espera entre pasos</p><div id="g-flujo"></div></div>
+    <div class="card c12"><h2>Hallazgos principales</h2><p class="sub">Con todos los datos · detalle y pruebas estadísticas en el notebook</p><div class="hall" id="hallazgos"></div></div>
+  </div>
+</section>
+
+<section id="tab-flujo" hidden>
+  <div class="grid">
+    <div class="card c12"><h2>Mapa del proceso descubierto</h2><p class="sub">Directly-follows graph reconstruido desde el event log · los arcos sobre los nodos son reprocesos · pasa el mouse por un nodo o una flecha</p>
+      <div class="controles"><span>Mostrar en las flechas:</span><div class="seg" id="modo-mapa"><button aria-pressed="true" data-m="casos">Casos</button><button aria-pressed="false" data-m="espera">Espera mediana (h)</button></div></div>
+      <div id="g-mapa"></div></div>
+    <div class="card c7"><h2>Rutas (variantes)</h2><p class="sub">Haz clic en una ruta para ver sus casos</p><div id="t-rutas"></div></div>
+    <div class="card c5"><h2>Actividades</h2><p class="sub">Trabajo y espera previa (medianas, horas)</p><div class="scroll" id="t-act"></div></div>
+  </div>
+</section>
+
+<section id="tab-cuellos" hidden>
+  <div class="grid">
+    <div class="card c7"><h2>Espera antes de cada paso</h2><p class="sub">Horas promedio de cola por traspaso · dorado = paso que ejecuta (total o parcialmente) el ERP Bot</p><div id="g-traspaso"></div></div>
+    <div class="card c5"><h2>Emitir orden de compra: ¿bot o persona?</h2><p class="sub">El bot hace la tarea en 0 minutos, pero la solicitud espera lo mismo antes</p><div id="g-bot"></div><p class="sub" id="bot-nota" style="margin-top:8px"></p></div>
+    <div class="card c6"><h2>Costo de los reprocesos</h2><p class="sub">Lead time promedio según la ruta</p><div id="g-rep"></div></div>
+    <div class="card c6"><h2>Carga por responsable</h2><p class="sub">Eventos y horas de trabajo</p><div class="scroll" id="t-recursos"></div></div>
+  </div>
+</section>
+
+<section id="tab-simulador" hidden>
+  <div class="intro"><b>¿Qué pasa si…?</b> Activa las mejoras y observa el lead time. Cada una se recalcula <b>caso a caso</b> sobre el log real, eliminando solo el tiempo que esa mejora ataca, y sin doble conteo entre ellas.</div>
+  <div class="grid">
+    <div class="card c5">
+      <h2>Palancas de mejora</h2><p class="sub">Basadas en la matriz de decisión del análisis</p>
+      <div class="palanca"><h4>1 · ERP Bot por evento, no por lote <span class="tag" style="font-size:11px;color:var(--ok)">Quick win</span></h4>
+        <p>Hoy el bot procesa por lotes: la solicitud espera ~25 h antes de cada paso del bot, igual que con una persona.</p>
+        <div class="seg" id="p-bot"><button data-v="0" aria-pressed="true">Sin cambio</button><button data-v="1" aria-pressed="false">Bot actual por evento</button><button data-v="2" aria-pressed="false">Extender bot a todas las OC y cierres</button></div></div>
+      <div class="palanca"><h4>2 · Checklist de solicitud y criterios de aprobación</h4>
+        <p>Elimina los reprocesos (re-aprobación, re-cotización, re-validación): su trabajo y su espera.</p>
+        <label class="switch"><input type="checkbox" id="p-rep"> Aplicar</label></div>
+      <div class="palanca"><h4>3 · Plazo máximo (SLA) por traspaso entre áreas <span class="tag" style="font-size:11px;color:var(--gold)">Escenario</span></h4>
+        <p>Supuesto de gestión: ninguna solicitud espera más de este plazo antes de un paso hecho por personas. <b id="sla-v">Sin SLA</b></p>
+        <input type="range" id="p-sla" min="0" max="48" step="2" value="0" aria-label="SLA en horas"></div>
+      <button class="btn" id="p-reset">Volver a la situación actual</button>
+    </div>
+    <div class="card c7">
+      <h2>Resultado</h2><p class="sub" id="sim-sub"></p>
+      <div class="big" id="sim-big"></div>
+      <div id="g-sim"></div>
+      <h2 style="margin-top:12px">Distribución del lead time: actual vs. simulado</h2><p class="sub">Casos por rango de días</p>
+      <div id="g-simhist"></div>
+    </div>
+    <div class="card c12"><h2>Matriz de decisión</h2><p class="sub">Ahorro de cada palanca por separado (no se suman: el simulador las combina sin doble conteo)</p><div id="t-matriz"></div></div>
+  </div>
+</section>
+
+<section id="tab-casos" hidden>
+  <div class="grid">
+    <div class="card c7"><h2>Solicitudes</h2><p class="sub">Respeta los filtros de arriba · haz clic en una solicitud para ver su línea de tiempo</p>
+      <div class="controles"><label>Buscar <input id="c-buscar" type="search" placeholder="ej. 10001" size="9"></label>
+        <label>Lead time ≥ <input id="c-lt" type="number" min="0" value="0" style="width:60px"> días</label>
+        <span id="c-extra"></span><button class="btn" id="c-exportar">Exportar vista (CSV)</button></div>
+      <div id="t-casos"></div><div class="pag" id="c-pag"></div></div>
+    <div class="card c5" id="detalle"><div class="vacio">Selecciona una solicitud de la tabla</div></div>
+  </div>
+</section>
+<p class="nota" id="nota"></p>
+</main>
+<div class="tip" id="tip"></div>
+<script>
+const D = /*__DATA__*/null;
+const NS="http://www.w3.org/2000/svg", BASE=Date.UTC(2025,0,1);
+const COLT = {"Conforme (happy path)":"var(--ok)","Repite: Aprobación Jefe":"var(--nar)","Repite: Cotización":"var(--azul)","Repite: Validación Factura":"var(--rosa)","Repite: Aprobación Jefe + Cotización":"var(--ko)"};
+const nf=(v,d=0)=>(v==null||isNaN(v))?"—":v.toLocaleString("es-CL",{minimumFractionDigits:d,maximumFractionDigits:d});
+const pc=(v,d=0)=>nf(v*100,d)+" %";
+const fecha=m=>{const t=new Date(BASE+m*60000);return `${String(t.getUTCDate()).padStart(2,"0")}-${String(t.getUTCMonth()+1).padStart(2,"0")}-${t.getUTCFullYear()} ${String(t.getUTCHours()).padStart(2,"0")}:${String(t.getUTCMinutes()).padStart(2,"0")}`;};
+const mediana=a=>{if(!a.length)return null;const s=[...a].sort((x,y)=>x-y),m=s.length>>1;return s.length%2?s[m]:(s[m-1]+s[m])/2;};
+const cuantil=(a,q)=>{if(!a.length)return null;const s=[...a].sort((x,y)=>x-y),p=(s.length-1)*q,b=Math.floor(p);return s[b]+(s[Math.min(b+1,s.length-1)]-s[b])*(p-b);};
+const prom=a=>a.length?a.reduce((x,y)=>x+y,0)/a.length:null;
+const esc=s=>String(s).replace(/[&<>"]/g,c=>({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;"}[c]));
+const EV=Array.from({length:D.casos.length},()=>[]); D.ev.forEach(e=>EV[e[0]].push(e)); // [caso, act, rec, ini, fin, dur_h, espera_h|null, rep]
+const tip=document.getElementById("tip");
+const showTip=(e,h)=>{tip.innerHTML=h;tip.style.opacity=1;tip.style.left=Math.min(e.clientX+14,innerWidth-310)+"px";tip.style.top=(e.clientY+14)+"px";};
+const hideTip=()=>tip.style.opacity=0;
+function el(t,a={},p){const n=document.createElementNS(NS,t);for(const k in a)n.setAttribute(k,a[k]);if(p)p.appendChild(n);return n;}
+function svgIn(id,h){const host=document.getElementById(id);host.innerHTML="";const W=Math.max(host.clientWidth,200);return [el("svg",{viewBox:`0 0 ${W} ${h}`,height:h},host),W];}
+function txt(p,x,y,t,cls="eje",an="start",ex={}){const {fill,...r}=ex;const n=el("text",{x,y,class:cls,"text-anchor":an,...r},p);if(fill)n.style.fill=fill;n.textContent=t;return n;}
+function hover(n,h){n.addEventListener("mousemove",e=>showTip(e,h));n.addEventListener("mouseleave",hideTip);}
+function barrasH(id,filas,{fmt,color,labelW=190,rowH=24,max,reserva=80}){
+  const h=Math.max(filas.length,1)*rowH+8;const [s,W]=svgIn(id,h);
+  if(!filas.length){txt(s,W/2,20,"Sin datos para el filtro","eje","middle");return;}
+  const x0=labelW,x1=W-reserva,mx=max??Math.max(...filas.map(f=>f.v),1e-9),mc=Math.floor(labelW/6.3);
+  filas.forEach((f,i)=>{const y=i*rowH+4,w=Math.max((x1-x0)*f.v/mx,1);
+    txt(s,x0-8,y+rowH/2+2,f.k.length>mc?f.k.slice(0,mc-1)+"…":f.k,"lbl","end");
+    const r=el("rect",{x:x0,y:y+4,width:w,height:rowH-10,rx:4,fill:typeof color==="function"?color(f):color},s);
+    txt(s,x0+w+6,y+rowH/2+2,fmt(f.v,f),"lbl");hover(r,`<b>${esc(f.k)}</b>${f.tip??fmt(f.v,f)}`);});
+}
+
+/* ---------- filtros ---------- */
+const F={mes:new Set(),tipo:new Set(),ruta:null};
+function chips(id,vals,set,color){const host=document.getElementById(id);vals.forEach(v=>{const b=document.createElement("button");b.className="chip";b.setAttribute("aria-pressed","false");
+  b.innerHTML=(color?`<i style="background:${color(v)}"></i>`:"")+esc(v.replace("Repite: ","Repite "));b.onclick=()=>{set.has(v)?set.delete(v):set.add(v);b.setAttribute("aria-pressed",set.has(v));refrescar();};host.appendChild(b);});}
+chips("f-mes",D.meses,F.mes); chips("f-tipo",D.tipos,F.tipo,v=>COLT[v]);
+document.getElementById("limpiar").onclick=()=>{F.mes.clear();F.tipo.clear();F.ruta=null;document.querySelectorAll(".chip").forEach(b=>b.setAttribute("aria-pressed","false"));document.getElementById("c-buscar").value="";document.getElementById("c-lt").value=0;refrescar();};
+const filtrados=()=>D.casos.map((c,i)=>({...c,i})).filter(c=>(!F.mes.size||F.mes.has(c.m))&&(!F.tipo.size||F.tipo.has(D.tipos[c.t])));
+
+/* =================== RESUMEN =================== */
+function resumen(C){
+  const lt=C.map(c=>c.lt), tr=prom(C.map(c=>c.tr)), es=prom(C.map(c=>c.es)), rep=C.filter(c=>c.t>0).length;
+  const tiles=[["Solicitudes",nf(C.length),"en el filtro"],["Lead time promedio",nf(prom(lt),1)+" días","P90 "+nf(cuantil(lt,.9),1)+" días"],
+    ["Trabajo efectivo",nf(tr,1)+" h","por solicitud, en promedio"],["Eficiencia de flujo",C.length?pc(tr/(tr+es),1):"—","trabajo ÷ lead time"],
+    ["Con reproceso",C.length?pc(rep/C.length):"—",nf(rep)+" solicitudes repiten un paso"]];
+  document.getElementById("kpis").innerHTML=tiles.map(([h,v,s])=>`<div class="kpi"><h3>${h}</h3><div class="v">${v}</div><div class="s">${s}</div></div>`).join("");
+  histograma("g-hist",lt,null);
+  const [s,W]=svgIn("g-flujo",150);
+  if(C.length){const tot=tr+es,x0=10,x1=W-10,wt=Math.max((x1-x0)*tr/tot,6);
+    const a=el("rect",{x:x0,y:20,width:wt,height:44,rx:4,fill:"var(--ok)"},s),b=el("rect",{x:x0+wt+2,y:20,width:x1-x0-wt-2,height:44,rx:4,fill:"var(--cur)"},s);
+    hover(a,`<b>Trabajo efectivo</b>${nf(tr,1)} h promedio por solicitud`);hover(b,`<b>Espera entre pasos</b>${nf(es,1)} h promedio por solicitud`);
+    txt(s,x0+wt+12,47,`Espera: ${nf(es,0)} h (${pc(es/tot)})`,"lblb","start",{fill:"#fff"});
+    txt(s,x0,86,`Trabajo efectivo: ${nf(tr,1)} h (${pc(tr/tot,1)})`,"lblb","start",{fill:"var(--ok)"});
+    txt(s,x0,108,`De cada 100 horas que dura una solicitud, ${nf(tr/tot*100,0)} son de trabajo y ${nf(es/tot*100,0)} son de espera.`,"lbl");}
+}
+function histograma(id,a,b){
+  const [s,W]=svgIn(id,220); if(!a.length){txt(s,W/2,60,"Sin datos","eje","middle");return;}
+  const lo=Math.floor(Math.min(...a,...(b||a))), hi=Math.ceil(Math.max(...a,...(b||a))), bins=[]; for(let x=lo;x<hi;x++) bins.push(x);
+  const cnt=v=>bins.map(x=>v.filter(y=>y>=x&&(y<x+1||(x===hi-1&&y<=hi))).length);
+  const ca=cnt(a), cb=b?cnt(b):null, mx=Math.max(...ca,...(cb||[0])), m={l:34,b:26,t:34}, bw=(W-m.l)/bins.length, Y=v=>220-m.b-(220-m.t-m.b)*v/mx;
+  [0,.5,1].forEach(f=>{const v=Math.round(mx*f);el("line",{x1:m.l,x2:W,y1:Y(v),y2:Y(v),class:"rej"},s);txt(s,m.l-5,Y(v)+3,v,"eje","end");});
+  bins.forEach((x,i)=>{const X=m.l+i*bw;
+    if(cb){const r2=el("rect",{x:X+bw*.52,y:Y(cb[i]),width:bw*.4,height:Y(0)-Y(cb[i]),rx:2,fill:"var(--ok)"},s);hover(r2,`<b>${x}–${x+1} días (simulado)</b>${cb[i]} casos`);}
+    const r=el("rect",{x:X+bw*(cb?.08:.1),y:Y(ca[i]),width:bw*(cb?.4:.8),height:Y(0)-Y(ca[i]),rx:2,fill:"var(--navy2)"},s);hover(r,`<b>${x}–${x+1} días${cb?" (actual)":""}</b>${ca[i]} casos`);
+    if(bins.length<=20||i%2===0) txt(s,X+bw/2,220-8,x,"eje","middle");});
+  const mean=prom(a), xm=m.l+(mean-lo)*bw; el("line",{x1:xm,x2:xm,y1:16,y2:Y(0),stroke:"var(--gold)","stroke-dasharray":"5 4","stroke-width":2},s);
+  txt(s,xm+5,12,`promedio ${nf(mean,1)} d`,"lblb");
+  if(b){const mb=prom(b),xb=m.l+(mb-lo)*bw;el("line",{x1:xb,x2:xb,y1:16,y2:Y(0),stroke:"var(--ok)","stroke-dasharray":"5 4","stroke-width":2},s);txt(s,xb-5,12,`simulado ${nf(mb,1)} d`,"lblb","end",{fill:"var(--ok)"});}
+}
+document.getElementById("hallazgos").innerHTML=D.hallazgos.map(([t,d])=>`<div><b>${esc(t)}</b>${esc(d)}</div>`).join("");
+
+/* =================== MAPA =================== */
+let modoMapa="casos";
+document.querySelectorAll("#modo-mapa button").forEach(b=>b.onclick=()=>{modoMapa=b.dataset.m;document.querySelectorAll("#modo-mapa button").forEach(x=>x.setAttribute("aria-pressed",x===b));mapa(filtrados());});
+function mapa(C){
+  const host=document.getElementById("g-mapa"); host.innerHTML="";
+  const s=el("svg",{viewBox:"0 0 1120 330",height:Math.max(260,host.clientWidth*.29)},host);
+  const defs=el("defs",{},s), mk=el("marker",{id:"fl",viewBox:"0 0 10 10",refX:9,refY:5,markerWidth:10,markerHeight:10,markerUnits:"userSpaceOnUse",orient:"auto"},defs); el("path",{d:"M0,0L10,5L0,10z",fill:"#5B6B82"},mk);
+  const POS={}; D.acts.forEach((a,i)=>{ const fila=i<5?0:1, col=fila?9-i:i; POS[i]=[90+col*235,fila?250:90]; });
+  const T={}, ESP={}, n=C.length; const NC={}, TRB={}, EPR={};
+  C.forEach(c=>{const E=EV[c.i]; const vis=new Set();
+    E.forEach((e,j)=>{ vis.add(e[1]); (TRB[e[1]] ||= []).push(e[5]); if(e[6]!=null)(EPR[e[1]] ||= []).push(e[6]);
+      if(j<E.length-1){const k=e[1]+"|"+E[j+1][1]; T[k]=(T[k]||0)+1; if(E[j+1][6]!=null)(ESP[k] ||= []).push(E[j+1][6]);} });
+    vis.forEach(a=>NC[a]=(NC[a]||0)+1); });
+  const maxEsp=Math.max(...Object.values(ESP).map(v=>mediana(v)),1);
+  const borde=(nx,ny,tx,ty)=>{const vx=tx-nx,vy=ty-ny,t=Math.min(78/Math.abs(vx||1e-9),24/Math.abs(vy||1e-9));return [nx+vx*t,ny+vy*t];};
+  const g=el("g",{},s);
+  Object.entries(T).forEach(([k,v])=>{const [a,b]=k.split("|").map(Number); const [x1,y1]=POS[a],[x2,y2]=POS[b]; const med=ESP[k]?mediana(ESP[k]):0;
+    const col = modoMapa==="espera" ? `rgba(220,60,61,${.25+.75*med/maxEsp})` : "#5B6B82";
+    const lab = modoMapa==="espera" ? nf(med,0)+" h" : nf(v);
+    let d, lx, ly;
+    if(a===b){ d=`M${x1-28},${y1-24} C${x1-40},${y1-80} ${x1+40},${y1-80} ${x1+28},${y1-24}`; lx=x1; ly=y1-70; }
+    else { const dx=x2-x1, dy=y2-y1, L=Math.hypot(dx,dy), atras=(dx<0&&y1===y2&&y1<150)||(dx>0&&y1===y2&&y1>150);
+      const salto=!atras&&y1===y2&&Math.abs(dx)>300; const off=atras?70:salto?60:0;
+      const cx=(x1+x2)/2 - (y1===y2?0:dy/L*off), cy=(y1+y2)/2 + (atras?(y1<150?-off:off):salto?(y1<150?off:-off):0);
+      const [sx,sy]=borde(x1,y1,cx,cy), [ex,ey]=borde(x2,y2,cx,cy); d=`M${sx},${sy} Q${cx},${cy} ${ex},${ey}`; lx=(sx+2*cx+ex)/4; ly=(sy+2*cy+ey)/4-5; }
+    const p=el("path",{d,fill:"none",stroke:col,"stroke-width":1.2+7*v/Math.max(n,1),"marker-end":"url(#fl)"},g);
+    const hit=el("path",{d,fill:"none",stroke:"transparent","stroke-width":14},g);
+    hover(hit,`<b>${D.acts[a]} → ${D.acts[b]}</b>${nf(v)} veces (${pc(v/Math.max(n,1))} de los casos)<br>Espera mediana antes del paso: ${nf(med,1)} h`);
+    txt(g,lx,ly,lab,"lblb","middle",{style:"paint-order:stroke;stroke:#fff;stroke-width:3px"}); });
+  D.acts.forEach((a,i)=>{const [x,y]=POS[i]; const bot=D.act_bot[i];
+    const r=el("rect",{x:x-78,y:y-24,width:156,height:48,rx:9,fill:bot?"#F6EFE2":"#EEF3FA",stroke:bot?"var(--gold)":"#B7C3D6","stroke-width":1.3},s);
+    txt(s,x,y-4,a,"lblb","middle"); txt(s,x,y+12,`${nf(NC[i]||0)} casos${bot?" · bot":""}`,"eje","middle");
+    hover(r,`<b>${a}</b>${nf(NC[i]||0)} casos · trabajo mediano ${nf(mediana(TRB[i]||[]),1)} h · espera previa mediana ${nf(mediana(EPR[i]||[]),1)} h${bot?"<br>Lo ejecuta (en parte) el ERP Bot":""}`); });
+}
+function rutas(C){
+  const filas=D.tipos.map((t,i)=>({t,i,cs:C.filter(c=>c.t===i)})).filter(f=>f.cs.length);
+  document.getElementById("t-rutas").innerHTML=`<table><thead><tr><th class="l">Ruta</th><th>Casos</th><th>%</th><th>Lead time promedio</th><th>vs. conforme</th></tr></thead><tbody>${
+    filas.map(f=>{const lt=prom(f.cs.map(c=>c.lt)), base=prom(C.filter(c=>c.t===0).map(c=>c.lt));
+      return `<tr class="fila" data-t="${f.i}"><td class="l"><span class="tag"><i style="background:${COLT[f.t]}"></i>${esc(f.t)}</span></td><td>${f.cs.length}</td><td>${pc(f.cs.length/C.length,1)}</td><td>${nf(lt,1)} d</td><td>${f.i===0||base==null?"—":"+"+nf(lt-base,1)+" d"}</td></tr>`;}).join("")}</tbody></table>`;
+  document.querySelectorAll("#t-rutas tr.fila").forEach(tr=>tr.onclick=()=>{F.ruta=+tr.dataset.t;abrir("casos");});
+}
+function actividades(C){
+  const R=D.acts.map((a,i)=>{const tr=[],es=[];C.forEach(c=>EV[c.i].forEach(e=>{if(e[1]===i){tr.push(e[5]);if(e[6]!=null)es.push(e[6]);}}));return {a,n:tr.length,tr:mediana(tr),es:mediana(es)};});
+  document.getElementById("t-act").innerHTML=`<table><thead><tr><th class="l">Actividad</th><th>Eventos</th><th>Trabajo</th><th>Espera previa</th></tr></thead><tbody>${
+    R.map(r=>`<tr><td class="l">${esc(r.a)}</td><td>${r.n}</td><td>${nf(r.tr,1)} h</td><td>${r.es==null?"—":nf(r.es,1)+" h"}</td></tr>`).join("")}</tbody></table>`;
+}
+
+/* =================== CUELLOS =================== */
+function cuellos(C){
+  const acc={}; C.forEach(c=>{const E=EV[c.i];E.forEach((e,j)=>{if(j&&e[6]!=null){const k=D.acts[E[j-1][1]]+" → "+D.acts[e[1]]; (acc[k] ||= {v:[],bot:0}); acc[k].v.push(e[6]); acc[k].dest=e[1]; }});});
+  const filas=Object.entries(acc).filter(([,o])=>o.v.length>=Math.max(3,C.length*.05)).map(([k,o])=>({k,v:prom(o.v),bot:D.act_bot[o.dest],tip:`${nf(prom(o.v),1)} h promedio · mediana ${nf(mediana(o.v),1)} h · ${o.v.length} traspasos${D.act_bot[o.dest]?" · paso que ejecuta (total o parcialmente) el ERP Bot":""}`})).sort((a,b)=>b.v-a.v);
+  barrasH("g-traspaso",filas,{fmt:v=>nf(v,1)+" h",color:f=>f.bot?"var(--gold)":"var(--navy2)",labelW:290,rowH:23});
+  const bot=[],per=[]; C.forEach(c=>EV[c.i].forEach(e=>{if(D.acts[e[1]]==="Emitir Orden de Compra"&&e[6]!=null)(D.recursos[e[2]]==="ERP Bot"?bot:per).push(e);}));
+  const fil=[{k:"ERP Bot",v:prom(bot.map(e=>e[6]))||0,w:prom(bot.map(e=>e[5]))||0,n:bot.length},{k:"Analista Compras",v:prom(per.map(e=>e[6]))||0,w:prom(per.map(e=>e[5]))||0,n:per.length}];
+  barrasH("g-bot",fil.map(f=>({k:f.k,v:f.v,tip:`Espera previa ${nf(f.v,1)} h · trabajo ${nf(f.w*60,0)} min · ${f.n} órdenes`})),{fmt:(v,f)=>`${nf(v,1)} h de espera`,color:f=>f.k==="ERP Bot"?"var(--gold)":"var(--navy2)",labelW:120,rowH:34,reserva:120});
+  document.getElementById("bot-nota").innerHTML=(fil[0].w*60<1&&fil[1].w*60<1?`Bot y analista registran 0 minutos de trabajo: emitir la OC no requiere trabajo manual, por eso conviene extender el bot. `:`Trabajo promedio: bot ${nf(fil[0].w*60,0)} min vs. analista ${nf(fil[1].w*60,0)} min. `)+`Con todos los datos, la diferencia de espera <b>no es significativa</b> (Mann-Whitney p = 0,51): se automatizó la tarea, pero no el disparador.`;
+  const filasT=D.tipos.map((t,i)=>({k:t,cs:C.filter(c=>c.t===i)})).filter(f=>f.cs.length).map(f=>({k:f.k,v:prom(f.cs.map(c=>c.lt)),tip:`${f.cs.length} casos · ${nf(prom(f.cs.map(c=>c.lt)),1)} días promedio`}));
+  barrasH("g-rep",filasT,{fmt:v=>nf(v,1)+" días",color:f=>COLT[f.k],labelW:230,rowH:28});
+  const ev={},hh={},cs={}; C.forEach(c=>EV[c.i].forEach(e=>{ev[e[2]]=(ev[e[2]]||0)+1;hh[e[2]]=(hh[e[2]]||0)+e[5];(cs[e[2]] ||= new Set()).add(c.i);}));
+  const tot=Object.values(ev).reduce((a,b)=>a+b,0);
+  document.getElementById("t-recursos").innerHTML=`<table><thead><tr><th class="l">Responsable</th><th>Eventos</th><th>% eventos</th><th>Horas de trabajo</th><th>Solicitudes</th></tr></thead><tbody>${
+    Object.keys(ev).sort((a,b)=>ev[b]-ev[a]).map(r=>`<tr><td class="l">${esc(D.recursos[r])}</td><td>${ev[r]}</td><td>${pc(ev[r]/tot,1)}</td><td>${nf(hh[r],1)}</td><td>${cs[r].size}</td></tr>`).join("")}</tbody></table>`;
+}
+
+/* =================== SIMULADOR =================== */
+const SIM={bot:0,rep:false,sla:0};
+const OCC=new Set(D.acts.map((a,i)=>["Emitir Orden de Compra","Cerrar Orden"].includes(a)?i:-1).filter(i=>i>=0));
+function ahorroCaso(c){ // horas ahorradas, sin doble conteo (máximo por evento)
+  let h=0; EV[c.i].forEach(e=>{ const esp=e[6]||0; let a=0;
+    const esBotHoy=OCC.has(e[1])&&D.recursos[e[2]]==="ERP Bot";
+    if(SIM.bot===1&&esBotHoy) a=Math.max(a,esp);
+    if(SIM.bot===2&&OCC.has(e[1])) a=Math.max(a,esp);
+    if(SIM.rep&&e[7]) a=Math.max(a,esp+e[5]);
+    if(SIM.sla>0&&!OCC.has(e[1])&&!e[7]) a=Math.max(a,Math.max(esp-SIM.sla,0));
+    h+=a; }); return h; }
+function simulador(C){
+  document.getElementById("sla-v").textContent=SIM.sla?`${SIM.sla} h`:"Sin SLA";
+  const act=C.map(c=>c.lt), sim=C.map(c=>Math.max(c.lt-ahorroCaso(c)/24,0));
+  const a=prom(act), b=prom(sim);
+  document.getElementById("sim-sub").textContent=`${C.length} solicitudes del filtro`;
+  document.getElementById("sim-big").innerHTML=`<div><span>Lead time actual</span><b>${nf(a,1)} d</b></div><div><span>Lead time simulado</span><b style="color:var(--ok)">${nf(b,1)} d</b></div>
+    <div><span>Reducción</span><b>${a?pc((a-b)/a):"—"}</b></div><div><span>P90 simulado</span><b>${nf(cuantil(sim,.9),1)} d</b></div>`;
+  const [s,W]=svgIn("g-sim",70); const x0=110,x1=W-60,X=v=>x0+(x1-x0)*v/Math.max(a,1e-9);
+  [[`Actual`,a,"var(--navy2)",8],[`Simulado`,b,"var(--ok)",38]].forEach(([k,v,c,y])=>{txt(s,x0-8,y+15,k,"lbl","end");const r=el("rect",{x:x0,y,width:Math.max(X(v)-x0,1),height:22,rx:4,fill:c},s);txt(s,X(v)+6,y+15,nf(v,1)+" días","lblb");hover(r,`<b>${k}</b>${nf(v,2)} días promedio`);});
+  histograma("g-simhist",act,(SIM.bot||SIM.rep||SIM.sla)?sim:null);
+}
+document.querySelectorAll("#p-bot button").forEach(b=>b.onclick=()=>{SIM.bot=+b.dataset.v;document.querySelectorAll("#p-bot button").forEach(x=>x.setAttribute("aria-pressed",x===b));simulador(filtrados());});
+document.getElementById("p-rep").onchange=e=>{SIM.rep=e.target.checked;simulador(filtrados());};
+document.getElementById("p-sla").oninput=e=>{SIM.sla=+e.target.value;simulador(filtrados());};
+document.getElementById("p-reset").onclick=()=>{SIM.bot=0;SIM.rep=false;SIM.sla=0;document.getElementById("p-rep").checked=false;document.getElementById("p-sla").value=0;document.querySelectorAll("#p-bot button").forEach(x=>x.setAttribute("aria-pressed",x.dataset.v==="0"));simulador(filtrados());};
+document.getElementById("t-matriz").innerHTML=`<table><thead><tr><th class="l">Palanca</th><th class="l">Tipo</th><th class="l">Evidencia</th><th>Días ahorrados por caso</th><th>% del lead time</th><th class="l">Esfuerzo</th><th class="l">Prioridad</th></tr></thead><tbody>${
+  D.matriz.map(m=>`<tr><td class="l w"><b>${esc(m[0])}</b></td><td class="l">${esc(m[1])}</td><td class="l w">${esc(m[2])}</td><td>${nf(m[3],2)}</td><td>${nf(m[6],1)} %</td><td class="l">${esc(m[4])}</td><td class="l">${esc(m[5])}</td></tr>`).join("")}</tbody></table>`;
+
+/* =================== CASOS =================== */
+let orden={col:"lt",asc:false},pagina=0,sel=null;const PAG=40;
+const COLS=[["id","Solicitud","l"],["t","Ruta","l"],["m","Mes",""],["ev","Eventos",""],["tr","Trabajo (h)",""],["es","Espera (h)",""],["lt","Lead time (d)",""]];
+function casos(C){
+  const q=document.getElementById("c-buscar").value.trim(), lt=+document.getElementById("c-lt").value||0;
+  let V=C.filter(c=>(!q||String(c.id).includes(q))&&c.lt>=lt); if(F.ruta!=null) V=V.filter(c=>c.t===F.ruta);
+  document.getElementById("c-extra").innerHTML=F.ruta!=null?`<span class="chip" aria-pressed="true" id="qx">${esc(D.tipos[F.ruta])} ✕</span>`:"";
+  const qx=document.getElementById("qx"); if(qx) qx.onclick=()=>{F.ruta=null;refrescar();};
+  const k=orden.col; V.sort((a,b)=>{const x=k==="t"?D.tipos[a.t]:a[k],y=k==="t"?D.tipos[b.t]:b[k];return (x<y?-1:x>y?1:0)*(orden.asc?1:-1);});
+  const np=Math.max(1,Math.ceil(V.length/PAG)); pagina=Math.min(pagina,np-1); const vis=V.slice(pagina*PAG,(pagina+1)*PAG);
+  document.getElementById("t-casos").innerHTML=V.length?`<table><thead><tr>${COLS.map(([c,t,cl])=>`<th class="ord ${cl}" data-c="${c}">${t}${orden.col===c?(orden.asc?" ▲":" ▼"):""}</th>`).join("")}</tr></thead><tbody>${
+    vis.map(c=>`<tr class="fila ${sel===c.i?"sel":""}" data-i="${c.i}"><td class="l">${c.id}</td><td class="l"><span class="tag"><i style="background:${COLT[D.tipos[c.t]]}"></i>${esc(D.tipos[c.t])}</span></td><td>${c.m}</td><td>${c.ev}</td><td>${nf(c.tr,1)}</td><td>${nf(c.es,0)}</td><td>${nf(c.lt,1)}</td></tr>`).join("")}</tbody></table>`:`<div class="vacio">Ninguna solicitud cumple los filtros</div>`;
+  document.getElementById("c-pag").innerHTML=`${V.length} solicitudes · página ${pagina+1} de ${np} <button class="btn" id="ant">‹</button><button class="btn" id="sig">›</button>`;
+  document.getElementById("ant").onclick=()=>{if(pagina){pagina--;casos(filtrados());}}; document.getElementById("sig").onclick=()=>{if(pagina<np-1){pagina++;casos(filtrados());}};
+  document.querySelectorAll("#t-casos th.ord").forEach(th=>th.onclick=()=>{const c=th.dataset.c;orden=orden.col===c?{col:c,asc:!orden.asc}:{col:c,asc:c==="id"||c==="t"};casos(filtrados());});
+  document.querySelectorAll("#t-casos tr.fila").forEach(tr=>tr.onclick=()=>{sel=+tr.dataset.i;detalle(sel);casos(filtrados());});
+  document.getElementById("c-exportar").onclick=()=>{const l=["Solicitud;Ruta;Mes;Eventos;Trabajo h;Espera h;Lead time dias"].concat(V.map(c=>[c.id,D.tipos[c.t],c.m,c.ev,nf(c.tr,2),nf(c.es,1),nf(c.lt,2)].join(";")));
+    const a=document.createElement("a");a.href=URL.createObjectURL(new Blob(["\ufeff"+l.join("\n")],{type:"text/csv"}));a.download="solicitudes_filtradas.csv";a.click();};
+}
+function detalle(i){
+  const c=D.casos[i],E=EV[i],host=document.getElementById("detalle");
+  host.innerHTML=`<h2>Solicitud ${c.id}</h2><p class="sub"><span class="tag"><i style="background:${COLT[D.tipos[c.t]]}"></i>${esc(D.tipos[c.t])}</span></p>
+    <div class="det-kv"><div><span>Lead time</span><b>${nf(c.lt,1)} días</b></div><div><span>Trabajo</span><b>${nf(c.tr,1)} h</b></div><div><span>Espera</span><b>${nf(c.es,0)} h</b></div><div><span>Eficiencia</span><b>${pc(c.tr/(c.tr+c.es),1)}</b></div></div>
+    <div id="gantt"></div><div class="scroll" style="max-height:300px"><table><thead><tr><th>#</th><th class="l">Actividad</th><th class="l">Responsable</th><th>Inicio</th><th>Trabajo</th><th>Espera previa</th></tr></thead><tbody>${
+    E.map((e,j)=>`<tr><td>${j+1}</td><td class="l w">${esc(D.acts[e[1]])}${e[7]?' <b style="color:var(--ko)">(repite)</b>':""}</td><td class="l">${esc(D.recursos[e[2]])}</td><td>${fecha(e[3])}</td><td>${e[5]<1/60?"0 min":nf(e[5],1)+" h"}</td><td>${e[6]==null?"—":nf(e[6],0)+" h"}</td></tr>`).join("")}</tbody></table></div>`;
+  const [s,W]=svgIn("gantt",E.length*13+26), t0=E[0][3], t1=Math.max(...E.map(e=>e[4]),t0+1), X=t=>140+(W-150)*(t-t0)/(t1-t0);
+  E.forEach((e,j)=>{const y=j*13+3;txt(s,134,y+9,D.acts[e[1]].slice(0,24),"eje","end");
+    if(j){const p=E[j-1]; el("rect",{x:X(p[4]),y:y+3,width:Math.max(X(e[3])-X(p[4]),0),height:4,fill:"var(--cur)"},s);}
+    const r=el("rect",{x:X(e[3]),y,width:Math.max(X(e[4])-X(e[3]),3),height:10,rx:2,fill:e[7]?"var(--ko)":"var(--ok)"},s);hover(r,`<b>${esc(D.acts[e[1]])}</b>${fecha(e[3])} → ${fecha(e[4])}`);});
+  txt(s,140,E.length*13+20,fecha(t0).slice(0,10),"eje");txt(s,W-4,E.length*13+20,fecha(t1).slice(0,10)+"  · verde = trabajo, gris = espera","eje","end");
+}
+["c-buscar","c-lt"].forEach(id=>document.getElementById(id).addEventListener("input",()=>{pagina=0;casos(filtrados());}));
+
+/* ---------- orquestación ---------- */
+let actual="resumen";
+function abrir(t){actual=t;document.querySelectorAll(".tabs button").forEach(b=>b.setAttribute("aria-selected",b.dataset.tab===t));["resumen","flujo","cuellos","simulador","casos"].forEach(x=>document.getElementById("tab-"+x).hidden=x!==t);pagina=0;refrescar();}
+function refrescar(){const C=filtrados();const d=[];if(F.mes.size)d.push([...F.mes].join(", "));if(F.tipo.size)d.push([...F.tipo].join(", "));
+  document.getElementById("resumen-filtro").textContent=`${C.length} de ${D.casos.length} solicitudes${d.length?" · "+d.join(" · "):""}`;
+  if(actual==="resumen")resumen(C);if(actual==="flujo"){mapa(C);rutas(C);actividades(C);}if(actual==="cuellos")cuellos(C);if(actual==="simulador")simulador(C);if(actual==="casos")casos(C);}
+document.querySelectorAll(".tabs button").forEach(b=>b.onclick=()=>abrir(b.dataset.tab));
+let rt;addEventListener("resize",()=>{clearTimeout(rt);rt=setTimeout(refrescar,150);});
+document.getElementById("nota").innerHTML=D.nota;
+abrir("resumen");
+</script>
+</body>
+</html>
